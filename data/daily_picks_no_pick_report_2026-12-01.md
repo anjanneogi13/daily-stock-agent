@@ -20,15 +20,15 @@ Monitoring-only failure evidence. No official picks were generated.
 - hard_blocked_count: **4**
 - post_hard_block_pick_count: **1**
 - pre_hard_block_pick_count: **5**
-- scored_count: **41**
+- scored_count: **42**
 - scorer_workers: **4**
 - universe_count: **519**
 
 ## Market Data Health
-- yfinance: attempts=**2169**, successes=**2168**, errors=**1**, rate_limited=**0**, unauthorized=**0**
+- yfinance: attempts=**3254**, successes=**3253**, errors=**1**, rate_limited=**0**, unauthorized=**0**
 
 ## Hard-Blocked Finalists
+- SNDK: **penny_stock** — missing entry price (broken upstream pick)
 - MRSH: **sl_too_tight** — SL too tight (1.3% < 1.5% for $215 stock)
 - KHC: **sl_too_tight** — SL too tight (1.8% < 2.5% for $25 stock)
 - OMC: **sl_too_tight** — SL too tight (1.6% < 2.0% for $90 stock)
-- O: **sl_too_tight** — SL too tight (0.9% < 2.0% for $60 stock)

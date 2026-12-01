@@ -1,9 +1,39 @@
 {
   "artifact": "daily_picks_no_pick_report",
-  "artifact_bundle_name": "official-decision-artifacts-46659813262",
+  "artifact_bundle_name": "official-decision-artifacts-46665654940",
   "candidate_diagnostics": {
     "diagnostics_available": true,
     "hard_blocked_candidates": [
+      {
+        "block_type": "penny_stock",
+        "candidate": {
+          "company": "",
+          "day_score": null,
+          "days_to_earnings": 71,
+          "entry": null,
+          "news_action_window": null,
+          "news_boost": null,
+          "premarket_action": null,
+          "premarket_actionable": null,
+          "premarket_gap_pct": null,
+          "premarket_reason": "",
+          "quantity": null,
+          "risk_flags": [],
+          "risk_reward": null,
+          "score": null,
+          "sector": "",
+          "sector_tag": null,
+          "stop_loss": null,
+          "take_profit": null,
+          "ticker": "SNDK",
+          "trade_type": "swing",
+          "watch_only": false,
+          "watch_only_reason": ""
+        },
+        "reason": "missing entry price (broken upstream pick)",
+        "rejection_stage": "hard_block",
+        "ticker": "SNDK"
+      },
       {
         "block_type": "sl_too_tight",
         "candidate": {
@@ -93,36 +123,6 @@
         "reason": "SL too tight (1.6% < 2.0% for $90 stock)",
         "rejection_stage": "hard_block",
         "ticker": "OMC"
-      },
-      {
-        "block_type": "sl_too_tight",
-        "candidate": {
-          "company": "",
-          "day_score": null,
-          "days_to_earnings": 84,
-          "entry": null,
-          "news_action_window": null,
-          "news_boost": null,
-          "premarket_action": null,
-          "premarket_actionable": null,
-          "premarket_gap_pct": null,
-          "premarket_reason": "",
-          "quantity": null,
-          "risk_flags": [],
-          "risk_reward": null,
-          "score": null,
-          "sector": "",
-          "sector_tag": null,
-          "stop_loss": null,
-          "take_profit": null,
-          "ticker": "O",
-          "trade_type": "day",
-          "watch_only": false,
-          "watch_only_reason": ""
-        },
-        "reason": "SL too tight (0.9% < 2.0% for $60 stock)",
-        "rejection_stage": "hard_block",
-        "ticker": "O"
       }
     ],
     "missing_data_blocked_candidates": [],
@@ -136,13 +136,37 @@
       "hard_blocked_count": 4,
       "post_hard_block_pick_count": 1,
       "pre_hard_block_pick_count": 5,
-      "scored_count": 41,
+      "scored_count": 42,
       "scorer_workers": 4,
       "universe_count": 519
     },
     "portfolio_risk_blocked_candidates": [],
     "post_hard_block_candidates": [],
     "pre_hard_block_candidates": [
+      {
+        "company": "",
+        "day_score": 0.412,
+        "days_to_earnings": 71,
+        "entry": null,
+        "news_action_window": null,
+        "news_boost": null,
+        "premarket_action": null,
+        "premarket_actionable": null,
+        "premarket_gap_pct": null,
+        "premarket_reason": "",
+        "quantity": null,
+        "risk_flags": [],
+        "risk_reward": null,
+        "score": 0.808,
+        "sector": "Unknown",
+        "sector_tag": null,
+        "stop_loss": null,
+        "take_profit": null,
+        "ticker": "SNDK",
+        "trade_type": "swing",
+        "watch_only": false,
+        "watch_only_reason": ""
+      },
       {
         "company": "",
         "day_score": 0.755,
@@ -238,35 +262,41 @@
         "trade_type": "day",
         "watch_only": false,
         "watch_only_reason": ""
-      },
-      {
-        "company": "",
-        "day_score": 0.701,
-        "days_to_earnings": 84,
-        "entry": 59.62,
-        "news_action_window": null,
-        "news_boost": null,
-        "premarket_action": null,
-        "premarket_actionable": null,
-        "premarket_gap_pct": null,
-        "premarket_reason": "",
-        "quantity": 142,
-        "risk_flags": [],
-        "risk_reward": 1.66,
-        "score": 0.705,
-        "sector": "Unknown",
-        "sector_tag": null,
-        "stop_loss": 59.06,
-        "take_profit": 60.55,
-        "ticker": "O",
-        "trade_type": "day",
-        "watch_only": false,
-        "watch_only_reason": ""
       }
     ],
     "pre_premarket_sanity_candidates": [],
     "premarket_sanity_blocked_candidates": [],
     "rejected_candidates": [
+      {
+        "block_type": "penny_stock",
+        "candidate": {
+          "company": "",
+          "day_score": null,
+          "days_to_earnings": 71,
+          "entry": null,
+          "news_action_window": null,
+          "news_boost": null,
+          "premarket_action": null,
+          "premarket_actionable": null,
+          "premarket_gap_pct": null,
+          "premarket_reason": "",
+          "quantity": null,
+          "risk_flags": [],
+          "risk_reward": null,
+          "score": null,
+          "sector": "",
+          "sector_tag": null,
+          "stop_loss": null,
+          "take_profit": null,
+          "ticker": "SNDK",
+          "trade_type": "swing",
+          "watch_only": false,
+          "watch_only_reason": ""
+        },
+        "reason": "missing entry price (broken upstream pick)",
+        "rejection_stage": "hard_block",
+        "ticker": "SNDK"
+      },
       {
         "block_type": "sl_too_tight",
         "candidate": {
@@ -358,36 +388,6 @@
         "ticker": "OMC"
       },
       {
-        "block_type": "sl_too_tight",
-        "candidate": {
-          "company": "",
-          "day_score": null,
-          "days_to_earnings": 84,
-          "entry": null,
-          "news_action_window": null,
-          "news_boost": null,
-          "premarket_action": null,
-          "premarket_actionable": null,
-          "premarket_gap_pct": null,
-          "premarket_reason": "",
-          "quantity": null,
-          "risk_flags": [],
-          "risk_reward": null,
-          "score": null,
-          "sector": "",
-          "sector_tag": null,
-          "stop_loss": null,
-          "take_profit": null,
-          "ticker": "O",
-          "trade_type": "day",
-          "watch_only": false,
-          "watch_only_reason": ""
-        },
-        "reason": "SL too tight (0.9% < 2.0% for $60 stock)",
-        "rejection_stage": "hard_block",
-        "ticker": "O"
-      },
-      {
         "candidate": {
           "company": "",
           "day_score": 0.701,
@@ -425,15 +425,15 @@
       "pre_premarket_sanity_pick_count": 0,
       "premarket_sanity_blocked_count": 0,
       "rejected_candidate_count": 5,
-      "scored_count": 41,
-      "scored_not_filtered_count": 26,
+      "scored_count": 42,
+      "scored_not_filtered_count": 27,
       "selected_pick_count": 0,
       "selected_ticker_count": 0,
       "universe_count": 519
     }
   },
-  "commit_sha": "eeeabe8451f1c09f1b75a17347daeabf3fbb73f3",
-  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/eeeabe8451f1c09f1b75a17347daeabf3fbb73f3",
+  "commit_sha": "45b5bf43264eb33633d51660c3ca6ec7d1ffe146",
+  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/45b5bf43264eb33633d51660c3ca6ec7d1ffe146",
   "config_version": "sha256:42af212f30764fb01869759af731596a143c221352be23cdd228fb2a1823745d",
   "contract_version": "premarket_decision_contract_v1",
   "data_readiness_status": "readiness_uncertain",
@@ -443,6 +443,36 @@
     "diagnostics_available": true,
     "hard_blocked_candidates": [
       {
+        "block_type": "penny_stock",
+        "candidate": {
+          "company": "",
+          "day_score": null,
+          "days_to_earnings": 71,
+          "entry": null,
+          "news_action_window": null,
+          "news_boost": null,
+          "premarket_action": null,
+          "premarket_actionable": null,
+          "premarket_gap_pct": null,
+          "premarket_reason": "",
+          "quantity": null,
+          "risk_flags": [],
+          "risk_reward": null,
+          "score": null,
+          "sector": "",
+          "sector_tag": null,
+          "stop_loss": null,
+          "take_profit": null,
+          "ticker": "SNDK",
+          "trade_type": "swing",
+          "watch_only": false,
+          "watch_only_reason": ""
+        },
+        "reason": "missing entry price (broken upstream pick)",
+        "rejection_stage": "hard_block",
+        "ticker": "SNDK"
+      },
+      {
         "block_type": "sl_too_tight",
         "candidate": {
           "company": "",
@@ -531,36 +561,6 @@
         "reason": "SL too tight (1.6% < 2.0% for $90 stock)",
         "rejection_stage": "hard_block",
         "ticker": "OMC"
-      },
-      {
-        "block_type": "sl_too_tight",
-        "candidate": {
-          "company": "",
-          "day_score": null,
-          "days_to_earnings": 84,
-          "entry": null,
-          "news_action_window": null,
-          "news_boost": null,
-          "premarket_action": null,
-          "premarket_actionable": null,
-          "premarket_gap_pct": null,
-          "premarket_reason": "",
-          "quantity": null,
-          "risk_flags": [],
-          "risk_reward": null,
-          "score": null,
-          "sector": "",
-          "sector_tag": null,
-          "stop_loss": null,
-          "take_profit": null,
-          "ticker": "O",
-          "trade_type": "day",
-          "watch_only": false,
-          "watch_only_reason": ""
-        },
-        "reason": "SL too tight (0.9% < 2.0% for $60 stock)",
-        "rejection_stage": "hard_block",
-        "ticker": "O"
       }
     ],
     "missing_data_blocked_candidates": [],
@@ -574,13 +574,37 @@
       "hard_blocked_count": 4,
       "post_hard_block_pick_count": 1,
       "pre_hard_block_pick_count": 5,
-      "scored_count": 41,
+      "scored_count": 42,
       "scorer_workers": 4,
       "universe_count": 519
     },
     "portfolio_risk_blocked_candidates": [],
     "post_hard_block_candidates": [],
     "pre_hard_block_candidates": [
+      {
+        "company": "",
+        "day_score": 0.412,
+        "days_to_earnings": 71,
+        "entry": null,
+        "news_action_window": null,
+        "news_boost": null,
+        "premarket_action": null,
+        "premarket_actionable": null,
+        "premarket_gap_pct": null,
+        "premarket_reason": "",
+        "quantity": null,
+        "risk_flags": [],
+        "risk_reward": null,
+        "score": 0.808,
+        "sector": "Unknown",
+        "sector_tag": null,
+        "stop_loss": null,
+        "take_profit": null,
+        "ticker": "SNDK",
+        "trade_type": "swing",
+        "watch_only": false,
+        "watch_only_reason": ""
+      },
       {
         "company": "",
         "day_score": 0.755,
@@ -676,35 +700,41 @@
         "trade_type": "day",
         "watch_only": false,
         "watch_only_reason": ""
-      },
-      {
-        "company": "",
-        "day_score": 0.701,
-        "days_to_earnings": 84,
-        "entry": 59.62,
-        "news_action_window": null,
-        "news_boost": null,
-        "premarket_action": null,
-        "premarket_actionable": null,
-        "premarket_gap_pct": null,
-        "premarket_reason": "",
-        "quantity": 142,
-        "risk_flags": [],
-        "risk_reward": 1.66,
-        "score": 0.705,
-        "sector": "Unknown",
-        "sector_tag": null,
-        "stop_loss": 59.06,
-        "take_profit": 60.55,
-        "ticker": "O",
-        "trade_type": "day",
-        "watch_only": false,
-        "watch_only_reason": ""
       }
     ],
     "pre_premarket_sanity_candidates": [],
     "premarket_sanity_blocked_candidates": [],
     "rejected_candidates": [
+      {
+        "block_type": "penny_stock",
+        "candidate": {
+          "company": "",
+          "day_score": null,
+          "days_to_earnings": 71,
+          "entry": null,
+          "news_action_window": null,
+          "news_boost": null,
+          "premarket_action": null,
+          "premarket_actionable": null,
+          "premarket_gap_pct": null,
+          "premarket_reason": "",
+          "quantity": null,
+          "risk_flags": [],
+          "risk_reward": null,
+          "score": null,
+          "sector": "",
+          "sector_tag": null,
+          "stop_loss": null,
+          "take_profit": null,
+          "ticker": "SNDK",
+          "trade_type": "swing",
+          "watch_only": false,
+          "watch_only_reason": ""
+        },
+        "reason": "missing entry price (broken upstream pick)",
+        "rejection_stage": "hard_block",
+        "ticker": "SNDK"
+      },
       {
         "block_type": "sl_too_tight",
         "candidate": {
@@ -796,36 +826,6 @@
         "ticker": "OMC"
       },
       {
-        "block_type": "sl_too_tight",
-        "candidate": {
-          "company": "",
-          "day_score": null,
-          "days_to_earnings": 84,
-          "entry": null,
-          "news_action_window": null,
-          "news_boost": null,
-          "premarket_action": null,
-          "premarket_actionable": null,
-          "premarket_gap_pct": null,
-          "premarket_reason": "",
-          "quantity": null,
-          "risk_flags": [],
-          "risk_reward": null,
-          "score": null,
-          "sector": "",
-          "sector_tag": null,
-          "stop_loss": null,
-          "take_profit": null,
-          "ticker": "O",
-          "trade_type": "day",
-          "watch_only": false,
-          "watch_only_reason": ""
-        },
-        "reason": "SL too tight (0.9% < 2.0% for $60 stock)",
-        "rejection_stage": "hard_block",
-        "ticker": "O"
-      },
-      {
         "candidate": {
           "company": "",
           "day_score": 0.701,
@@ -863,8 +863,8 @@
       "pre_premarket_sanity_pick_count": 0,
       "premarket_sanity_blocked_count": 0,
       "rejected_candidate_count": 5,
-      "scored_count": 41,
-      "scored_not_filtered_count": 26,
+      "scored_count": 42,
+      "scored_not_filtered_count": 27,
       "selected_pick_count": 0,
       "selected_ticker_count": 0,
       "universe_count": 519
@@ -876,28 +876,28 @@
     "artifact": "market_data_health",
     "by_stage": {
       "info": {
-        "attempts": 1038,
+        "attempts": 1557,
         "empty": 0,
         "errors": 0,
-        "successes": 1038
+        "successes": 1557
       },
       "monster_info": {
-        "attempts": 83,
+        "attempts": 125,
         "empty": 0,
         "errors": 1,
-        "successes": 82
+        "successes": 124
       },
       "ohlcv": {
-        "attempts": 1048,
+        "attempts": 1572,
         "empty": 0,
         "errors": 0,
-        "successes": 1048
+        "successes": 1572
       }
     },
     "date": "2026-12-01",
     "providers": {
       "yfinance": {
-        "attempts": 2169,
+        "attempts": 3254,
         "empty": 0,
         "errors": 1,
         "failure_types": {
@@ -916,7 +916,7 @@
         "not_found": 0,
         "provider_error": 1,
         "rate_limited": 0,
-        "successes": 2168,
+        "successes": 3253,
         "timeout": 0,
         "unauthorized": 0
       }
@@ -924,7 +924,7 @@
     "run": {
       "fetched_count": 519,
       "final_pick_count": 0,
-      "scored_count": 41,
+      "scored_count": 42,
       "universe_count": 519
     },
     "samples": [
@@ -938,7 +938,7 @@
         "ticker": "A"
       }
     ],
-    "timestamp_utc": "2026-12-01T13:54:47Z"
+    "timestamp_utc": "2026-12-01T14:22:30Z"
   },
   "market_session_status": "premarket",
   "mode": "monitoring_only",
@@ -955,7 +955,7 @@
     "hard_blocked_count": 4,
     "post_hard_block_pick_count": 1,
     "pre_hard_block_pick_count": 5,
-    "scored_count": 41,
+    "scored_count": 42,
     "scorer_workers": 4,
     "universe_count": 519
   },
@@ -965,11 +965,11 @@
   "reason": "No official picks generated after scoring/filtering/gating. This is not safe to treat as a successful daily-picks run; check data-provider/rate-limit/no-candidate logs and use watch-only fallback if needed.",
   "scoring_version": "legacy_composite_v1",
   "secondary_causes": [],
-  "selection_time_et": "2026-12-01T08:54:47-05:00",
+  "selection_time_et": "2026-12-01T09:22:30-05:00",
   "strategy_lane": "premarket_official_daily_pick",
   "strategy_version": "premarket_official_v1",
-  "timestamp_utc": "2026-12-01T13:54:47Z",
+  "timestamp_utc": "2026-12-01T14:22:30Z",
   "watch_only_available": false,
-  "workflow_run_id": "46659813262",
-  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/46659813262"
+  "workflow_run_id": "46665654940",
+  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/46665654940"
 }
