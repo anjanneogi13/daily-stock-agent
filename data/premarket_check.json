@@ -1,45 +1,35 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "market": {
-    "spy_change_pct": 1.62,
-    "qqq_change_pct": 2.69,
-    "soxx_change_pct": 4.76,
-    "vix": 23.51,
-    "warnings": [
-      "\u26a0\ufe0f VIX at 23.5 \u2014 elevated volatility"
-    ],
-    "global_action": "half"
+    "spy_change_pct": 0.84,
+    "qqq_change_pct": 1.8,
+    "soxx_change_pct": 5.04,
+    "vix": 19.43,
+    "warnings": [],
+    "global_action": "normal"
   },
   "picks": [
     {
-      "ticker": "FRT",
-      "tag": "\u26a0\ufe0f HALF SIZE",
-      "reason": "market caution \u2014 reduce size",
-      "current_price": 114.49,
-      "gap_pct": -0.0,
-      "actionable": true
-    },
-    {
-      "ticker": "AMCR",
-      "tag": "\u26a0\ufe0f HALF SIZE",
-      "reason": "market caution \u2014 reduce size",
-      "current_price": 45.56,
+      "ticker": "MGM",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 34.34,
       "gap_pct": 0.0,
       "actionable": true
     },
     {
-      "ticker": "LYV",
-      "tag": "\u26a0\ufe0f HALF SIZE",
-      "reason": "market caution \u2014 reduce size",
-      "current_price": 182.39,
+      "ticker": "MMM",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 190.81,
       "gap_pct": -0.0,
       "actionable": true
     },
     {
-      "ticker": "GIS",
-      "tag": "\u26a0\ufe0f HALF SIZE",
-      "reason": "market caution \u2014 reduce size",
-      "current_price": 35.85,
+      "ticker": "LYV",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 189.09,
       "gap_pct": -0.0,
       "actionable": true
     }
