@@ -8,15 +8,6 @@
     "expires": "2027-05-15T13:49:29.962944+00:00",
     "hard_block": true
   },
-  "HYPD": {
-    "ticker": "HYPD",
-    "score_delta": -1.0,
-    "catalyst": "BANKRUPTCY_RISK",
-    "headline": "Hyperion DeFi Agreed With Felix To Wind Down HAUS Agreement Associated With Their HIP-3 Perpetual Futures Market; Intends To Reposition ~800,000 HYPE Tokens To Strategies That Expect To Be More Profit",
-    "added_at": "2026-06-05T20:49:45.099528+00:00",
-    "expires": "2026-12-02T20:49:45.099537+00:00",
-    "hard_block": true
-  },
   "CUPR": {
     "ticker": "CUPR",
     "score_delta": -1.0,
@@ -744,6 +735,24 @@
     "headline": "Globa Terra Acquisition Corp. Receives Nasdaq Delisting Notice",
     "added_at": "2026-12-01T15:05:55.395815+00:00",
     "expires": "2027-05-30T15:05:55.395824+00:00",
+    "hard_block": true
+  },
+  "NORSE": {
+    "ticker": "NORSE",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Norse Atlantic Shares Suspended on Euronext Oslo B\u00f8rs After Bankruptcy Filing Decision",
+    "added_at": "2026-12-03T08:07:37.307900+00:00",
+    "expires": "2027-06-01T08:07:37.307908+00:00",
+    "hard_block": true
+  },
+  "HYPRO": {
+    "ticker": "HYPRO",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "HydrogenPro to File for Bankruptcy",
+    "added_at": "2026-12-03T08:07:37.309053+00:00",
+    "expires": "2027-06-01T08:07:37.309063+00:00",
     "hard_block": true
   }
 }
