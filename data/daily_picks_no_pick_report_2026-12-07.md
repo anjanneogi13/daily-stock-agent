@@ -20,12 +20,12 @@ Monitoring-only failure evidence. No official picks were generated.
 - hard_blocked_count: **1**
 - post_hard_block_pick_count: **4**
 - pre_hard_block_pick_count: **5**
-- scored_count: **33**
+- scored_count: **34**
 - scorer_workers: **4**
 - universe_count: **519**
 
 ## Market Data Health
-- yfinance: attempts=**2152**, successes=**2152**, errors=**0**, rate_limited=**0**, unauthorized=**0**
+- yfinance: attempts=**3229**, successes=**3229**, errors=**0**, rate_limited=**0**, unauthorized=**0**
 
 ## Hard-Blocked Finalists
 - PEG: **sl_too_tight** — SL too tight (0.9% < 2.0% for $76 stock)

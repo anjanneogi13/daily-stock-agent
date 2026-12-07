@@ -46,7 +46,7 @@
       "hard_blocked_count": 1,
       "post_hard_block_pick_count": 4,
       "pre_hard_block_pick_count": 5,
-      "scored_count": 33,
+      "scored_count": 34,
       "scorer_workers": 4,
       "universe_count": 519
     },
@@ -222,8 +222,8 @@
       "pre_premarket_sanity_pick_count": 0,
       "premarket_sanity_blocked_count": 0,
       "rejected_candidate_count": 1,
-      "scored_count": 33,
-      "scored_not_filtered_count": 18,
+      "scored_count": 34,
+      "scored_not_filtered_count": 19,
       "selected_pick_count": 0,
       "selected_ticker_count": 0,
       "universe_count": 519
@@ -244,10 +244,10 @@
     "hard_blocked_count": 1,
     "post_hard_block_pick_count": 4,
     "pre_hard_block_pick_count": 5,
-    "scored_count": 33,
+    "scored_count": 34,
     "scorer_workers": 4,
     "universe_count": 519
   },
   "ready_for_paper_trading": false,
-  "timestamp_utc": "2026-12-07T13:56:14Z"
+  "timestamp_utc": "2026-12-07T14:19:31Z"
 }
