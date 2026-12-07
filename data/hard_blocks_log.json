@@ -2864,5 +2864,20 @@
         "block_type": "sl_too_tight"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-07 13:56:14",
+    "weak_sectors": {
+      "SEMI": -6.59
+    },
+    "blocked_count": 1,
+    "passed_count": 4,
+    "blocked": [
+      {
+        "ticker": "PEG",
+        "reason": "SL too tight (0.9% < 2.0% for $76 stock)",
+        "block_type": "sl_too_tight"
+      }
+    ]
   }
 ]

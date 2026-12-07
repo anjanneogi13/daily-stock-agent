@@ -25,7 +25,7 @@ Monitoring-only failure evidence. No official picks were generated.
 - universe_count: **519**
 
 ## Market Data Health
-- yfinance: attempts=**1076**, successes=**1076**, errors=**0**, rate_limited=**0**, unauthorized=**0**
+- yfinance: attempts=**2152**, successes=**2152**, errors=**0**, rate_limited=**0**, unauthorized=**0**
 
 ## Hard-Blocked Finalists
 - PEG: **sl_too_tight** — SL too tight (0.9% < 2.0% for $76 stock)
