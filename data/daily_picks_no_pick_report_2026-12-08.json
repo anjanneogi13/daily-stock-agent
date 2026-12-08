@@ -1,6 +1,6 @@
 {
   "artifact": "daily_picks_no_pick_report",
-  "artifact_bundle_name": "official-decision-artifacts-48069743202",
+  "artifact_bundle_name": "official-decision-artifacts-48078835473",
   "candidate_diagnostics": {
     "diagnostics_available": true,
     "hard_blocked_candidates": [],
@@ -15,7 +15,7 @@
       "hard_blocked_count": 0,
       "post_hard_block_pick_count": 5,
       "pre_hard_block_pick_count": 5,
-      "scored_count": 47,
+      "scored_count": 44,
       "scorer_workers": 4,
       "universe_count": 519
     },
@@ -122,22 +122,22 @@
         "company": "",
         "day_score": 0.58,
         "days_to_earnings": 49,
-        "entry": 575.09,
+        "entry": 203.16,
         "news_action_window": null,
         "news_boost": null,
         "premarket_action": null,
         "premarket_actionable": null,
         "premarket_gap_pct": null,
         "premarket_reason": "",
-        "quantity": 2,
+        "quantity": 9,
         "risk_flags": [],
         "risk_reward": 1.25,
         "score": 0.699,
         "sector": "Unknown",
         "sector_tag": null,
-        "stop_loss": 547.72,
-        "take_profit": 609.3,
-        "ticker": "NOC",
+        "stop_loss": 194.72,
+        "take_profit": 213.72,
+        "ticker": "RTX",
         "trade_type": "swing",
         "watch_only": false,
         "watch_only_reason": ""
@@ -160,15 +160,15 @@
       "pre_premarket_sanity_pick_count": 0,
       "premarket_sanity_blocked_count": 0,
       "rejected_candidate_count": 0,
-      "scored_count": 47,
-      "scored_not_filtered_count": 32,
+      "scored_count": 44,
+      "scored_not_filtered_count": 29,
       "selected_pick_count": 0,
       "selected_ticker_count": 0,
       "universe_count": 519
     }
   },
-  "commit_sha": "97c117f2729a719dc673d7708f6aecc46b12b7d5",
-  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/97c117f2729a719dc673d7708f6aecc46b12b7d5",
+  "commit_sha": "f4e31a91913df009c262f8ec8401f20fd25ff103",
+  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/f4e31a91913df009c262f8ec8401f20fd25ff103",
   "config_version": "sha256:42af212f30764fb01869759af731596a143c221352be23cdd228fb2a1823745d",
   "contract_version": "premarket_decision_contract_v1",
   "data_readiness_status": "readiness_uncertain",
@@ -188,7 +188,7 @@
       "hard_blocked_count": 0,
       "post_hard_block_pick_count": 5,
       "pre_hard_block_pick_count": 5,
-      "scored_count": 47,
+      "scored_count": 44,
       "scorer_workers": 4,
       "universe_count": 519
     },
@@ -295,22 +295,22 @@
         "company": "",
         "day_score": 0.58,
         "days_to_earnings": 49,
-        "entry": 575.09,
+        "entry": 203.16,
         "news_action_window": null,
         "news_boost": null,
         "premarket_action": null,
         "premarket_actionable": null,
         "premarket_gap_pct": null,
         "premarket_reason": "",
-        "quantity": 2,
+        "quantity": 9,
         "risk_flags": [],
         "risk_reward": 1.25,
         "score": 0.699,
         "sector": "Unknown",
         "sector_tag": null,
-        "stop_loss": 547.72,
-        "take_profit": 609.3,
-        "ticker": "NOC",
+        "stop_loss": 194.72,
+        "take_profit": 213.72,
+        "ticker": "RTX",
         "trade_type": "swing",
         "watch_only": false,
         "watch_only_reason": ""
@@ -333,8 +333,8 @@
       "pre_premarket_sanity_pick_count": 0,
       "premarket_sanity_blocked_count": 0,
       "rejected_candidate_count": 0,
-      "scored_count": 47,
-      "scored_not_filtered_count": 32,
+      "scored_count": 44,
+      "scored_not_filtered_count": 29,
       "selected_pick_count": 0,
       "selected_ticker_count": 0,
       "universe_count": 519
@@ -346,28 +346,28 @@
     "artifact": "market_data_health",
     "by_stage": {
       "info": {
-        "attempts": 1038,
+        "attempts": 1557,
         "empty": 0,
         "errors": 0,
-        "successes": 1038
+        "successes": 1557
       },
       "monster_info": {
-        "attempts": 94,
+        "attempts": 138,
         "empty": 0,
         "errors": 0,
-        "successes": 94
+        "successes": 138
       },
       "ohlcv": {
-        "attempts": 1048,
+        "attempts": 1572,
         "empty": 0,
         "errors": 0,
-        "successes": 1048
+        "successes": 1572
       }
     },
     "date": "2026-12-08",
     "providers": {
       "yfinance": {
-        "attempts": 2180,
+        "attempts": 3267,
         "empty": 0,
         "errors": 0,
         "failure_types": {
@@ -386,7 +386,7 @@
         "not_found": 0,
         "provider_error": 0,
         "rate_limited": 0,
-        "successes": 2180,
+        "successes": 3267,
         "timeout": 0,
         "unauthorized": 0
       }
@@ -394,11 +394,11 @@
     "run": {
       "fetched_count": 519,
       "final_pick_count": 0,
-      "scored_count": 47,
+      "scored_count": 44,
       "universe_count": 519
     },
     "samples": [],
-    "timestamp_utc": "2026-12-08T13:28:54Z"
+    "timestamp_utc": "2026-12-08T14:19:23Z"
   },
   "market_session_status": "premarket",
   "mode": "monitoring_only",
@@ -415,7 +415,7 @@
     "hard_blocked_count": 0,
     "post_hard_block_pick_count": 5,
     "pre_hard_block_pick_count": 5,
-    "scored_count": 47,
+    "scored_count": 44,
     "scorer_workers": 4,
     "universe_count": 519
   },
@@ -425,11 +425,11 @@
   "reason": "No official picks generated after scoring/filtering/gating. This is not safe to treat as a successful daily-picks run; check data-provider/rate-limit/no-candidate logs and use watch-only fallback if needed.",
   "scoring_version": "legacy_composite_v1",
   "secondary_causes": [],
-  "selection_time_et": "2026-12-08T08:28:54-05:00",
+  "selection_time_et": "2026-12-08T09:19:23-05:00",
   "strategy_lane": "premarket_official_daily_pick",
   "strategy_version": "premarket_official_v1",
-  "timestamp_utc": "2026-12-08T13:28:54Z",
+  "timestamp_utc": "2026-12-08T14:19:23Z",
   "watch_only_available": false,
-  "workflow_run_id": "48069743202",
-  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/48069743202"
+  "workflow_run_id": "48078835473",
+  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/48078835473"
 }

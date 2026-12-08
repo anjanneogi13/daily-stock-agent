@@ -20,9 +20,9 @@ Monitoring-only failure evidence. No official picks were generated.
 - hard_blocked_count: **0**
 - post_hard_block_pick_count: **5**
 - pre_hard_block_pick_count: **5**
-- scored_count: **47**
+- scored_count: **44**
 - scorer_workers: **4**
 - universe_count: **519**
 
 ## Market Data Health
-- yfinance: attempts=**2180**, successes=**2180**, errors=**0**, rate_limited=**0**, unauthorized=**0**
+- yfinance: attempts=**3267**, successes=**3267**, errors=**0**, rate_limited=**0**, unauthorized=**0**
