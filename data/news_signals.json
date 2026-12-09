@@ -781,5 +781,14 @@
     "added_at": "2026-12-09T13:04:55.874464+00:00",
     "expires": "2027-06-07T13:04:55.874471+00:00",
     "hard_block": true
+  },
+  "ALVDM": {
+    "ticker": "ALVDM",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Voyageurs du Monde Completes Public Buyout and Delisting",
+    "added_at": "2026-12-09T16:36:33.207454+00:00",
+    "expires": "2027-06-07T16:36:33.207462+00:00",
+    "hard_block": true
   }
 }
