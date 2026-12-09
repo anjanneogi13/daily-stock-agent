@@ -741,18 +741,18 @@
     "ticker": "NORSE",
     "score_delta": -1.0,
     "catalyst": "BANKRUPTCY_RISK",
-    "headline": "Norse Atlantic Shares Suspended on Euronext Oslo B\u00f8rs After Bankruptcy Filing Decision",
-    "added_at": "2026-12-03T08:07:37.307900+00:00",
-    "expires": "2027-06-01T08:07:37.307908+00:00",
+    "headline": "Norse Atlantic ASA Bankruptcy and Fleet Lease Terminations",
+    "added_at": "2026-12-09T08:06:32.153312+00:00",
+    "expires": "2027-06-07T08:06:32.153318+00:00",
     "hard_block": true
   },
   "HYPRO": {
     "ticker": "HYPRO",
     "score_delta": -1.0,
     "catalyst": "BANKRUPTCY_RISK",
-    "headline": "HydrogenPro to File for Bankruptcy",
-    "added_at": "2026-12-03T08:07:37.309053+00:00",
-    "expires": "2027-06-01T08:07:37.309063+00:00",
+    "headline": "HydrogenPro to Cease Trading on Euronext Oslo B\u00f8rs",
+    "added_at": "2026-12-09T08:06:32.151686+00:00",
+    "expires": "2027-06-07T08:06:32.151692+00:00",
     "hard_block": true
   },
   "BBAI": {
@@ -762,6 +762,15 @@
     "headline": "NYSE Files to Delist BigBear.ai Redeemable Warrants",
     "added_at": "2026-12-07T22:32:32.113872+00:00",
     "expires": "2027-06-05T22:32:32.113882+00:00",
+    "hard_block": true
+  },
+  "SUBGEN": {
+    "ticker": "SUBGEN",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Nasdaq Refers Subgen AI to Disciplinary Committee with Motion to Delist",
+    "added_at": "2026-12-09T08:06:32.152602+00:00",
+    "expires": "2027-06-07T08:06:32.152607+00:00",
     "hard_block": true
   }
 }
