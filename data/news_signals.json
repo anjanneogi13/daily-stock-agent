@@ -772,5 +772,14 @@
     "added_at": "2026-12-09T08:06:32.152602+00:00",
     "expires": "2027-06-07T08:06:32.152607+00:00",
     "hard_block": true
+  },
+  "BPE": {
+    "ticker": "BPE",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Intesa Sanpaolo Increases Cash Offer for MPS to Accelerate Integration with BPER",
+    "added_at": "2026-12-09T13:04:55.874464+00:00",
+    "expires": "2027-06-07T13:04:55.874471+00:00",
+    "hard_block": true
   }
 }
