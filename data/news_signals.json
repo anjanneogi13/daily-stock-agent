@@ -8,15 +8,6 @@
     "expires": "2027-05-15T13:49:29.962944+00:00",
     "hard_block": true
   },
-  "CUPR": {
-    "ticker": "CUPR",
-    "score_delta": -1.0,
-    "catalyst": "BANKRUPTCY_RISK",
-    "headline": "Why Cuprina Holdings Stock Is Surging Today?",
-    "added_at": "2026-06-12T17:35:21.457861+00:00",
-    "expires": "2026-12-09T17:35:21.457868+00:00",
-    "hard_block": true
-  },
   "SDM": {
     "ticker": "SDM",
     "score_delta": -1.0,
@@ -789,6 +780,15 @@
     "headline": "Voyageurs du Monde Completes Public Buyout and Delisting",
     "added_at": "2026-12-09T16:36:33.207454+00:00",
     "expires": "2027-06-07T16:36:33.207462+00:00",
+    "hard_block": true
+  },
+  "HOG": {
+    "ticker": "HOG",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "LiveWire Group Files for Chapter 11 Bankruptcy; Harley-Davidson to Support Asset Sale Process",
+    "added_at": "2026-12-10T12:43:01.052212+00:00",
+    "expires": "2027-06-08T12:43:01.052220+00:00",
     "hard_block": true
   }
 }
