@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "market": {
-    "spy_change_pct": 0.45,
-    "qqq_change_pct": 0.86,
-    "soxx_change_pct": -0.69,
-    "vix": 22.14,
+    "spy_change_pct": 0.0,
+    "qqq_change_pct": 0.61,
+    "soxx_change_pct": 3.51,
+    "vix": 21.25,
     "warnings": [
-      "\u26a0\ufe0f VIX at 22.1 \u2014 elevated volatility"
+      "\u26a0\ufe0f VIX at 21.2 \u2014 elevated volatility"
     ],
     "global_action": "half"
   },
   "picks": [
     {
-      "ticker": "CASY",
+      "ticker": "HAS",
       "tag": "\u26a0\ufe0f HALF SIZE",
       "reason": "market caution \u2014 reduce size",
-      "current_price": 720.5,
-      "gap_pct": 0.0,
+      "current_price": 120.2,
+      "gap_pct": -0.0,
       "actionable": true
     }
   ]
