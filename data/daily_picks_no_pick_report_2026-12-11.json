@@ -1,6 +1,6 @@
 {
   "artifact": "daily_picks_no_pick_report",
-  "artifact_bundle_name": "official-decision-artifacts-48802755079",
+  "artifact_bundle_name": "official-decision-artifacts-48804849408",
   "artifact_filename": "daily_picks_no_pick_report_2026-12-11.json",
   "artifact_id": "daily_picks_no_pick_report:2026-12-11:NO_PICK_WINDOW_MISSED",
   "artifact_path": "data/daily_picks_no_pick_report_2026-12-11.json",
@@ -8,21 +8,21 @@
     "guard_cause": "NO_PICK_WINDOW_MISSED",
     "guard_reason": "No official premarket pick was generated because the workflow ran after the 09:20 ET official cutoff. The system must not fabricate a normal daily pick after the official window is missed.",
     "guard_skip": true,
-    "workflow_run_id": "48802755079"
+    "workflow_run_id": "48804849408"
   },
-  "commit_sha": "2beae990674903caaeb136ddbe9f5339edf50a61",
-  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/2beae990674903caaeb136ddbe9f5339edf50a61",
+  "commit_sha": "9ac5652a5c1830f105de3a41aed0ea1eb0b59b99",
+  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/9ac5652a5c1830f105de3a41aed0ea1eb0b59b99",
   "config_version": "sha256:42af212f30764fb01869759af731596a143c221352be23cdd228fb2a1823745d",
   "contract_version": "premarket_decision_contract_v1",
   "data_readiness_status": "not_ready_window_missed",
   "date": "2026-12-11",
   "decision": "official_no_pick",
-  "decision_id": "premarket_official_daily_pick:2026-12-11:NO_PICK:NO_PICK_WINDOW_MISSED:48802755079:2beae9906749",
+  "decision_id": "premarket_official_daily_pick:2026-12-11:NO_PICK:NO_PICK_WINDOW_MISSED:48804849408:9ac5652a5c18",
   "diagnostics": {
     "guard_cause": "NO_PICK_WINDOW_MISSED",
     "guard_reason": "No official premarket pick was generated because the workflow ran after the 09:20 ET official cutoff. The system must not fabricate a normal daily pick after the official window is missed.",
     "guard_skip": true,
-    "workflow_run_id": "48802755079"
+    "workflow_run_id": "48804849408"
   },
   "human_readable_summary": "No official premarket pick was generated because the workflow ran after the 09:20 ET official cutoff. The system must not fabricate a normal daily pick after the official window is missed.",
   "live_trading_enabled": false,
@@ -47,11 +47,11 @@
   "reason": "No official premarket pick was generated because the workflow ran after the 09:20 ET official cutoff. The system must not fabricate a normal daily pick after the official window is missed.",
   "scoring_version": "legacy_composite_v1",
   "secondary_causes": [],
-  "selection_time_et": "2026-12-11T09:30:42-05:00",
+  "selection_time_et": "2026-12-11T09:41:46-05:00",
   "strategy_lane": "premarket_official_daily_pick",
   "strategy_version": "premarket_official_v1",
-  "timestamp_utc": "2026-12-11T14:30:42Z",
+  "timestamp_utc": "2026-12-11T14:41:46Z",
   "watch_only_available": false,
-  "workflow_run_id": "48802755079",
-  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/48802755079"
+  "workflow_run_id": "48804849408",
+  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/48804849408"
 }
