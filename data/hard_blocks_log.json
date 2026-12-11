@@ -2920,5 +2920,20 @@
         "block_type": "sl_too_tight"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-11 13:21:03",
+    "weak_sectors": {
+      "SEMI": -5.02
+    },
+    "blocked_count": 1,
+    "passed_count": 4,
+    "blocked": [
+      {
+        "ticker": "HAS",
+        "reason": "recent pick (1d ago, cooldown 3d)",
+        "block_type": "recent_pick"
+      }
+    ]
   }
 ]
