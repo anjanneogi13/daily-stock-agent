@@ -2950,5 +2950,20 @@
         "block_type": "recent_pick"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-11 13:51:44",
+    "weak_sectors": {
+      "SEMI": -5.02
+    },
+    "blocked_count": 1,
+    "passed_count": 4,
+    "blocked": [
+      {
+        "ticker": "HAS",
+        "reason": "recent pick (1d ago, cooldown 3d)",
+        "block_type": "recent_pick"
+      }
+    ]
   }
 ]
