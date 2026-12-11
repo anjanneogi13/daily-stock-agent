@@ -25,7 +25,7 @@ Monitoring-only failure evidence. No official picks were generated.
 - universe_count: **519**
 
 ## Market Data Health
-- yfinance: attempts=**3189**, successes=**3189**, errors=**0**, rate_limited=**0**, unauthorized=**0**
+- yfinance: attempts=**4252**, successes=**4252**, errors=**0**, rate_limited=**0**, unauthorized=**0**
 
 ## Hard-Blocked Finalists
 - HAS: **recent_pick** — recent pick (1d ago, cooldown 3d)
