@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-14",
   "market": {
-    "spy_change_pct": 0.0,
-    "qqq_change_pct": 0.61,
-    "soxx_change_pct": 3.51,
-    "vix": 21.25,
+    "spy_change_pct": 0.25,
+    "qqq_change_pct": 1.26,
+    "soxx_change_pct": 3.89,
+    "vix": 23.63,
     "warnings": [
-      "\u26a0\ufe0f VIX at 21.2 \u2014 elevated volatility"
+      "\u26a0\ufe0f VIX at 23.6 \u2014 elevated volatility"
     ],
     "global_action": "half"
   },
   "picks": [
     {
-      "ticker": "HAS",
+      "ticker": "BR",
       "tag": "\u26a0\ufe0f HALF SIZE",
       "reason": "market caution \u2014 reduce size",
-      "current_price": 120.2,
-      "gap_pct": -0.0,
+      "current_price": 196.97,
+      "gap_pct": 0.0,
       "actionable": true
     }
   ]
