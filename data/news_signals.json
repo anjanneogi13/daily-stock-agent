@@ -8,24 +8,6 @@
     "expires": "2027-05-15T13:49:29.962944+00:00",
     "hard_block": true
   },
-  "SDM": {
-    "ticker": "SDM",
-    "score_delta": -1.0,
-    "catalyst": "BANKRUPTCY_RISK",
-    "headline": "Smart Digital Group To Be Delisted From Nasdaq On June 24, Unless The Company Appeals To A Listing Qualifications Hearings Panel",
-    "added_at": "2026-06-17T21:02:46.916462+00:00",
-    "expires": "2026-12-14T21:02:46.916469+00:00",
-    "hard_block": true
-  },
-  "QMMM": {
-    "ticker": "QMMM",
-    "score_delta": -1.0,
-    "catalyst": "BANKRUPTCY_RISK",
-    "headline": "QMMM Holdings To Be Delisted From Nasdaq On June 24, Unless The Company Appeals To A Listing Qualifications Hearings Panel",
-    "added_at": "2026-06-17T21:02:46.918261+00:00",
-    "expires": "2026-12-14T21:02:46.918268+00:00",
-    "hard_block": true
-  },
   "SGMO": {
     "ticker": "SGMO",
     "score_delta": -1.0,
@@ -789,6 +771,15 @@
     "headline": "LiveWire Group Files for Chapter 11 Bankruptcy; Harley-Davidson to Support Asset Sale Process",
     "added_at": "2026-12-10T12:43:01.052212+00:00",
     "expires": "2027-06-08T12:43:01.052220+00:00",
+    "hard_block": true
+  },
+  "APO": {
+    "ticker": "APO",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Apollo-Backed Brightspeed Files for Chapter 11 Bankruptcy",
+    "added_at": "2026-12-15T11:33:36.573463+00:00",
+    "expires": "2027-06-13T11:33:36.573470+00:00",
     "hard_block": true
   }
 }
