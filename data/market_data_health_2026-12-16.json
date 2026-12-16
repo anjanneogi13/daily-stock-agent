@@ -2,22 +2,28 @@
   "artifact": "market_data_health",
   "by_stage": {
     "info": {
-      "attempts": 519,
+      "attempts": 1038,
       "empty": 0,
       "errors": 3,
-      "successes": 516
+      "successes": 1035
     },
-    "ohlcv": {
-      "attempts": 524,
+    "monster_info": {
+      "attempts": 8,
       "empty": 0,
       "errors": 0,
-      "successes": 524
+      "successes": 8
+    },
+    "ohlcv": {
+      "attempts": 1048,
+      "empty": 0,
+      "errors": 0,
+      "successes": 1048
     }
   },
   "date": "2026-12-16",
   "providers": {
     "yfinance": {
-      "attempts": 1043,
+      "attempts": 2094,
       "empty": 0,
       "errors": 3,
       "failure_types": {
@@ -36,15 +42,15 @@
       "not_found": 0,
       "provider_error": 0,
       "rate_limited": 3,
-      "successes": 1040,
+      "successes": 2091,
       "timeout": 0,
       "unauthorized": 0
     }
   },
   "run": {
     "fetched_count": 519,
-    "final_pick_count": 0,
-    "scored_count": 0,
+    "final_pick_count": 1,
+    "scored_count": 8,
     "universe_count": 519
   },
   "samples": [
@@ -76,5 +82,5 @@
       "ticker": "SOXL"
     }
   ],
-  "timestamp_utc": "2026-12-16T13:15:53Z"
+  "timestamp_utc": "2026-12-16T13:26:32Z"
 }

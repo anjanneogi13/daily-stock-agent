@@ -3019,5 +3019,18 @@
         "block_type": "recent_pick"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-16 13:26:32",
+    "weak_sectors": {},
+    "blocked_count": 1,
+    "passed_count": 4,
+    "blocked": [
+      {
+        "ticker": "BR",
+        "reason": "recent pick (2d ago, cooldown 3d)",
+        "block_type": "recent_pick"
+      }
+    ]
   }
 ]
