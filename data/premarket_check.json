@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "market": {
-    "spy_change_pct": 0.25,
-    "qqq_change_pct": 1.26,
-    "soxx_change_pct": 3.89,
-    "vix": 23.63,
+    "spy_change_pct": 0.0,
+    "qqq_change_pct": -0.83,
+    "soxx_change_pct": -0.74,
+    "vix": 24.28,
     "warnings": [
-      "\u26a0\ufe0f VIX at 23.6 \u2014 elevated volatility"
+      "\u26a0\ufe0f VIX at 24.3 \u2014 elevated volatility"
     ],
     "global_action": "half"
   },
   "picks": [
     {
-      "ticker": "BR",
+      "ticker": "MLM",
       "tag": "\u26a0\ufe0f HALF SIZE",
       "reason": "market caution \u2014 reduce size",
-      "current_price": 196.97,
-      "gap_pct": 0.0,
+      "current_price": 546.62,
+      "gap_pct": -0.0,
       "actionable": true
     }
   ]
