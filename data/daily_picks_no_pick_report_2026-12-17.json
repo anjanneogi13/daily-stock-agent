@@ -1,6 +1,6 @@
 {
   "artifact": "daily_picks_no_pick_report",
-  "artifact_bundle_name": "official-decision-artifacts-50063367522",
+  "artifact_bundle_name": "official-decision-artifacts-50066555007",
   "candidate_diagnostics": {
     "diagnostics_available": true,
     "hard_blocked_candidates": [],
@@ -167,8 +167,8 @@
       "universe_count": 519
     }
   },
-  "commit_sha": "b66ba157cafdd18c9a66cd78f239755e9ed1190e",
-  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/b66ba157cafdd18c9a66cd78f239755e9ed1190e",
+  "commit_sha": "538ed9e0ddd5bf0918a50499f8d46420899324b7",
+  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/538ed9e0ddd5bf0918a50499f8d46420899324b7",
   "config_version": "sha256:42af212f30764fb01869759af731596a143c221352be23cdd228fb2a1823745d",
   "contract_version": "premarket_decision_contract_v1",
   "data_readiness_status": "readiness_uncertain",
@@ -346,28 +346,28 @@
     "artifact": "market_data_health",
     "by_stage": {
       "info": {
-        "attempts": 1038,
+        "attempts": 1557,
         "empty": 0,
         "errors": 0,
-        "successes": 1038
+        "successes": 1557
       },
       "monster_info": {
-        "attempts": 16,
+        "attempts": 24,
         "empty": 0,
         "errors": 0,
-        "successes": 16
+        "successes": 24
       },
       "ohlcv": {
-        "attempts": 1048,
+        "attempts": 1572,
         "empty": 0,
         "errors": 0,
-        "successes": 1048
+        "successes": 1572
       }
     },
     "date": "2026-12-17",
     "providers": {
       "yfinance": {
-        "attempts": 2102,
+        "attempts": 3153,
         "empty": 0,
         "errors": 0,
         "failure_types": {
@@ -386,7 +386,7 @@
         "not_found": 0,
         "provider_error": 0,
         "rate_limited": 0,
-        "successes": 2102,
+        "successes": 3153,
         "timeout": 0,
         "unauthorized": 0
       }
@@ -398,7 +398,7 @@
       "universe_count": 519
     },
     "samples": [],
-    "timestamp_utc": "2026-12-17T13:30:09Z"
+    "timestamp_utc": "2026-12-17T13:49:33Z"
   },
   "market_session_status": "premarket",
   "mode": "monitoring_only",
@@ -425,11 +425,11 @@
   "reason": "No official picks generated after scoring/filtering/gating. This is not safe to treat as a successful daily-picks run; check data-provider/rate-limit/no-candidate logs and use watch-only fallback if needed.",
   "scoring_version": "legacy_composite_v1",
   "secondary_causes": [],
-  "selection_time_et": "2026-12-17T08:30:09-05:00",
+  "selection_time_et": "2026-12-17T08:49:33-05:00",
   "strategy_lane": "premarket_official_daily_pick",
   "strategy_version": "premarket_official_v1",
-  "timestamp_utc": "2026-12-17T13:30:09Z",
+  "timestamp_utc": "2026-12-17T13:49:33Z",
   "watch_only_available": false,
-  "workflow_run_id": "50063367522",
-  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/50063367522"
+  "workflow_run_id": "50066555007",
+  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/50066555007"
 }
