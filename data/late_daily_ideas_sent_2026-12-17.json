@@ -1,0 +1,11 @@
+{
+  "artifact": "late_daily_ideas_sent",
+  "date": "2026-12-17",
+  "live_trading_enabled": false,
+  "message_sha256": "ad97382402b9656c730e758e4ce8b9d62eb67549c8554b5725a15712d7516bc1",
+  "mode": "monitoring_only",
+  "paper_trading_enabled": false,
+  "sent_at_utc": "2026-12-17T14:25:34Z",
+  "sent_count": 2,
+  "watch_only": true
+}
