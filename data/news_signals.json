@@ -799,5 +799,14 @@
     "added_at": "2026-12-16T10:04:02.159155+00:00",
     "expires": "2027-06-14T10:04:02.159163+00:00",
     "hard_block": true
+  },
+  "HEIM.PREF": {
+    "ticker": "HEIM.PREF",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "S&P Global Ratings Revises Heimstaden AB Outlook to Stable",
+    "added_at": "2026-12-17T08:05:48.026642+00:00",
+    "expires": "2027-06-15T08:05:48.026651+00:00",
+    "hard_block": true
   }
 }
