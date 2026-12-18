@@ -826,5 +826,14 @@
     "added_at": "2026-12-18T08:32:25.824400+00:00",
     "expires": "2027-06-16T08:32:25.824407+00:00",
     "hard_block": true
+  },
+  "INFRAC": {
+    "ticker": "INFRAC",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Infracore SA Potential Acquisition of GZO Spital Wetzikon Assets Following Bankruptcy Filing",
+    "added_at": "2026-12-18T16:32:35.860148+00:00",
+    "expires": "2027-06-16T16:32:35.860155+00:00",
+    "hard_block": true
   }
 }
