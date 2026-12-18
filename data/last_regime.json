@@ -1,10 +1,10 @@
 {
-  "regime": "bear",
-  "spy_close": 696.15,
-  "spy_sma200": 735.48,
-  "spy_sma_anchor": 735.48,
-  "sma_value": 735.48,
+  "regime": "chop",
+  "spy_close": 719.14,
+  "spy_sma200": 735.65,
+  "spy_sma_anchor": 735.65,
+  "sma_value": 735.65,
   "bullish": false,
-  "distance_pct": -5.35,
+  "distance_pct": -2.24,
   "sma_window": 200
 }
