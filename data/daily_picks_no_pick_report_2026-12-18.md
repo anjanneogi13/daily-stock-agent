@@ -25,4 +25,4 @@ Monitoring-only failure evidence. No official picks were generated.
 - universe_count: **519**
 
 ## Market Data Health
-- yfinance: attempts=**2098**, successes=**2098**, errors=**0**, rate_limited=**0**, unauthorized=**0**
+- yfinance: attempts=**3147**, successes=**3147**, errors=**0**, rate_limited=**0**, unauthorized=**0**
