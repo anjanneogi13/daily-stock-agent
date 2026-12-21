@@ -2,28 +2,28 @@
   "artifact": "market_data_health",
   "by_stage": {
     "info": {
-      "attempts": 2076,
+      "attempts": 2595,
       "empty": 0,
       "errors": 0,
-      "successes": 2076
+      "successes": 2595
     },
     "monster_info": {
-      "attempts": 56,
+      "attempts": 70,
       "empty": 0,
       "errors": 0,
-      "successes": 56
+      "successes": 70
     },
     "ohlcv": {
-      "attempts": 2095,
+      "attempts": 2619,
       "empty": 0,
       "errors": 0,
-      "successes": 2095
+      "successes": 2619
     }
   },
   "date": "2026-12-21",
   "providers": {
     "yfinance": {
-      "attempts": 4227,
+      "attempts": 5284,
       "empty": 0,
       "errors": 0,
       "failure_types": {
@@ -42,7 +42,7 @@
       "not_found": 0,
       "provider_error": 0,
       "rate_limited": 0,
-      "successes": 4227,
+      "successes": 5284,
       "timeout": 0,
       "unauthorized": 0
     }
@@ -54,5 +54,5 @@
     "universe_count": 519
   },
   "samples": [],
-  "timestamp_utc": "2026-12-21T13:56:07Z"
+  "timestamp_utc": "2026-12-21T14:02:36Z"
 }

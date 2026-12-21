@@ -25,7 +25,7 @@ Monitoring-only failure evidence. No official picks were generated.
 - universe_count: **519**
 
 ## Market Data Health
-- yfinance: attempts=**4227**, successes=**4227**, errors=**0**, rate_limited=**0**, unauthorized=**0**
+- yfinance: attempts=**5284**, successes=**5284**, errors=**0**, rate_limited=**0**, unauthorized=**0**
 
 ## Hard-Blocked Finalists
 - TDG: **sl_too_tight** — SL too tight (1.5% < 1.5% for $1268 stock)
