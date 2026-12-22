@@ -1,10 +1,10 @@
 {
   "regime": "transition",
-  "spy_close": 727.39,
-  "spy_sma200": 735.88,
-  "spy_sma_anchor": 735.88,
-  "sma_value": 735.88,
+  "spy_close": 731.48,
+  "spy_sma200": 736.18,
+  "spy_sma_anchor": 736.18,
+  "sma_value": 736.18,
   "bullish": false,
-  "distance_pct": -1.15,
+  "distance_pct": -0.64,
   "sma_window": 200
 }
