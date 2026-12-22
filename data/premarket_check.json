@@ -1,21 +1,43 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-22",
   "market": {
-    "spy_change_pct": 0.0,
-    "qqq_change_pct": -0.83,
-    "soxx_change_pct": -0.74,
-    "vix": 24.28,
-    "warnings": [
-      "\u26a0\ufe0f VIX at 24.3 \u2014 elevated volatility"
-    ],
-    "global_action": "half"
+    "spy_change_pct": 0.56,
+    "qqq_change_pct": 0.01,
+    "soxx_change_pct": -0.82,
+    "vix": 18.01,
+    "warnings": [],
+    "global_action": "normal"
   },
   "picks": [
     {
-      "ticker": "MLM",
-      "tag": "\u26a0\ufe0f HALF SIZE",
-      "reason": "market caution \u2014 reduce size",
-      "current_price": 546.62,
+      "ticker": "TRGP",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 308.51,
+      "gap_pct": 0.0,
+      "actionable": true
+    },
+    {
+      "ticker": "PCG",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 14.69,
+      "gap_pct": -0.0,
+      "actionable": true
+    },
+    {
+      "ticker": "PWR",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 662.64,
+      "gap_pct": 0.0,
+      "actionable": true
+    },
+    {
+      "ticker": "HONA",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 171.53,
       "gap_pct": -0.0,
       "actionable": true
     }
