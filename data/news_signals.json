@@ -844,5 +844,14 @@
     "added_at": "2026-12-23T14:32:42.541914+00:00",
     "expires": "2027-06-21T14:32:42.541922+00:00",
     "hard_block": true
+  },
+  "SUPR": {
+    "ticker": "SUPR",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Supermarket Income REIT Completes \u00a398 Million in Acquisitions and Agrees to \u00a332 Million Asset Disposal",
+    "added_at": "2026-12-23T17:32:43.864144+00:00",
+    "expires": "2027-06-21T17:32:43.864153+00:00",
+    "hard_block": true
   }
 }
