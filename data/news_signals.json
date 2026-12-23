@@ -835,5 +835,14 @@
     "added_at": "2026-12-23T09:04:41.747297+00:00",
     "expires": "2027-06-21T09:04:41.747304+00:00",
     "hard_block": true
+  },
+  "CRIS": {
+    "ticker": "CRIS",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Curis, Inc. Announces Review of Strategic Alternatives and Receipt of Nasdaq Delisting Determination",
+    "added_at": "2026-12-23T14:32:42.541914+00:00",
+    "expires": "2027-06-21T14:32:42.541922+00:00",
+    "hard_block": true
   }
 }
