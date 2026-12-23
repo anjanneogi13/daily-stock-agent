@@ -1,6 +1,6 @@
 {
   "artifact": "daily_picks_no_pick_report",
-  "artifact_bundle_name": "official-decision-artifacts-51348558514",
+  "artifact_bundle_name": "official-decision-artifacts-51352783163",
   "candidate_diagnostics": {
     "diagnostics_available": true,
     "hard_blocked_candidates": [],
@@ -46,8 +46,8 @@
       "universe_count": 519
     }
   },
-  "commit_sha": "2ae933faf673e7d4d32a1ad936d0de0faf649f1d",
-  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/2ae933faf673e7d4d32a1ad936d0de0faf649f1d",
+  "commit_sha": "d19788335db9d77c717bf4577908d7fce9bf5e52",
+  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/d19788335db9d77c717bf4577908d7fce9bf5e52",
   "config_version": "sha256:42af212f30764fb01869759af731596a143c221352be23cdd228fb2a1823745d",
   "contract_version": "premarket_decision_contract_v1",
   "data_readiness_status": "ready_no_qualified_candidates",
@@ -104,24 +104,24 @@
     "artifact": "market_data_health",
     "by_stage": {
       "info": {
-        "attempts": 1557,
+        "attempts": 2076,
         "empty": 0,
-        "errors": 0,
-        "successes": 1557
+        "errors": 3,
+        "successes": 2073
       },
       "ohlcv": {
-        "attempts": 1572,
+        "attempts": 2096,
         "empty": 0,
         "errors": 0,
-        "successes": 1572
+        "successes": 2096
       }
     },
     "date": "2026-12-23",
     "providers": {
       "yfinance": {
-        "attempts": 3129,
+        "attempts": 4172,
         "empty": 0,
-        "errors": 0,
+        "errors": 3,
         "failure_types": {
           "empty_response": 0,
           "market_closed": 0,
@@ -129,7 +129,7 @@
           "missing_intraday_bars": 0,
           "missing_quote": 0,
           "provider_exception": 0,
-          "rate_limited": 0,
+          "rate_limited": 3,
           "stale_data": 0,
           "symbol_not_found": 0,
           "timeout": 0,
@@ -137,8 +137,8 @@
         },
         "not_found": 0,
         "provider_error": 0,
-        "rate_limited": 0,
-        "successes": 3129,
+        "rate_limited": 3,
+        "successes": 4169,
         "timeout": 0,
         "unauthorized": 0
       }
@@ -149,8 +149,36 @@
       "scored_count": 0,
       "universe_count": 519
     },
-    "samples": [],
-    "timestamp_utc": "2026-12-23T13:55:55Z"
+    "samples": [
+      {
+        "error_type": "rate_limited",
+        "failure_type": "rate_limited",
+        "message": "Too Many Requests. Rate limited. Try after a while.",
+        "provider": "yfinance",
+        "result": "error",
+        "stage": "info",
+        "ticker": "SOXX"
+      },
+      {
+        "error_type": "rate_limited",
+        "failure_type": "rate_limited",
+        "message": "Too Many Requests. Rate limited. Try after a while.",
+        "provider": "yfinance",
+        "result": "error",
+        "stage": "info",
+        "ticker": "SMH"
+      },
+      {
+        "error_type": "rate_limited",
+        "failure_type": "rate_limited",
+        "message": "Too Many Requests. Rate limited. Try after a while.",
+        "provider": "yfinance",
+        "result": "error",
+        "stage": "info",
+        "ticker": "SOXL"
+      }
+    ],
+    "timestamp_utc": "2026-12-23T14:17:12Z"
   },
   "market_session_status": "premarket",
   "mode": "monitoring_only",
@@ -176,12 +204,14 @@
   "ready_for_paper_trading": false,
   "reason": "No official picks generated after scoring/filtering/gating. This is not safe to treat as a successful daily-picks run; check data-provider/rate-limit/no-candidate logs and use watch-only fallback if needed.",
   "scoring_version": "legacy_composite_v1",
-  "secondary_causes": [],
-  "selection_time_et": "2026-12-23T08:55:55-05:00",
+  "secondary_causes": [
+    "YFINANCE_PROVIDER_DEGRADED"
+  ],
+  "selection_time_et": "2026-12-23T09:17:12-05:00",
   "strategy_lane": "premarket_official_daily_pick",
   "strategy_version": "premarket_official_v1",
-  "timestamp_utc": "2026-12-23T13:55:55Z",
+  "timestamp_utc": "2026-12-23T14:17:12Z",
   "watch_only_available": false,
-  "workflow_run_id": "51348558514",
-  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/51348558514"
+  "workflow_run_id": "51352783163",
+  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/51352783163"
 }

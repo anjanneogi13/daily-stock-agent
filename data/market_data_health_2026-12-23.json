@@ -2,24 +2,24 @@
   "artifact": "market_data_health",
   "by_stage": {
     "info": {
-      "attempts": 1557,
+      "attempts": 2076,
       "empty": 0,
-      "errors": 0,
-      "successes": 1557
+      "errors": 3,
+      "successes": 2073
     },
     "ohlcv": {
-      "attempts": 1572,
+      "attempts": 2096,
       "empty": 0,
       "errors": 0,
-      "successes": 1572
+      "successes": 2096
     }
   },
   "date": "2026-12-23",
   "providers": {
     "yfinance": {
-      "attempts": 3129,
+      "attempts": 4172,
       "empty": 0,
-      "errors": 0,
+      "errors": 3,
       "failure_types": {
         "empty_response": 0,
         "market_closed": 0,
@@ -27,7 +27,7 @@
         "missing_intraday_bars": 0,
         "missing_quote": 0,
         "provider_exception": 0,
-        "rate_limited": 0,
+        "rate_limited": 3,
         "stale_data": 0,
         "symbol_not_found": 0,
         "timeout": 0,
@@ -35,8 +35,8 @@
       },
       "not_found": 0,
       "provider_error": 0,
-      "rate_limited": 0,
-      "successes": 3129,
+      "rate_limited": 3,
+      "successes": 4169,
       "timeout": 0,
       "unauthorized": 0
     }
@@ -47,6 +47,34 @@
     "scored_count": 0,
     "universe_count": 519
   },
-  "samples": [],
-  "timestamp_utc": "2026-12-23T13:55:55Z"
+  "samples": [
+    {
+      "error_type": "rate_limited",
+      "failure_type": "rate_limited",
+      "message": "Too Many Requests. Rate limited. Try after a while.",
+      "provider": "yfinance",
+      "result": "error",
+      "stage": "info",
+      "ticker": "SOXX"
+    },
+    {
+      "error_type": "rate_limited",
+      "failure_type": "rate_limited",
+      "message": "Too Many Requests. Rate limited. Try after a while.",
+      "provider": "yfinance",
+      "result": "error",
+      "stage": "info",
+      "ticker": "SMH"
+    },
+    {
+      "error_type": "rate_limited",
+      "failure_type": "rate_limited",
+      "message": "Too Many Requests. Rate limited. Try after a while.",
+      "provider": "yfinance",
+      "result": "error",
+      "stage": "info",
+      "ticker": "SOXL"
+    }
+  ],
+  "timestamp_utc": "2026-12-23T14:17:12Z"
 }
