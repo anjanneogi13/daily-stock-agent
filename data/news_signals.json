@@ -8,15 +8,6 @@
     "expires": "2027-05-15T13:49:29.962944+00:00",
     "hard_block": true
   },
-  "SGMO": {
-    "ticker": "SGMO",
-    "score_delta": -1.0,
-    "catalyst": "BANKRUPTCY_RISK",
-    "headline": "Sangamo Therapeutics Enters Into Asset Sale Agreements with Lilly and Astellas",
-    "added_at": "2026-06-25T23:51:44.271339+00:00",
-    "expires": "2026-12-22T23:51:44.271345+00:00",
-    "hard_block": true
-  },
   "TNMG": {
     "ticker": "TNMG",
     "score_delta": -1.0,
@@ -834,6 +825,15 @@
     "headline": "Infracore SA Potential Acquisition of GZO Spital Wetzikon Assets Following Bankruptcy Filing",
     "added_at": "2026-12-18T16:32:35.860148+00:00",
     "expires": "2027-06-16T16:32:35.860155+00:00",
+    "hard_block": true
+  },
+  "BRS": {
+    "ticker": "BRS",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Beacon Rise Holdings plc Announces Delay in Proposed Delisting and Acquisition",
+    "added_at": "2026-12-23T09:04:41.747297+00:00",
+    "expires": "2027-06-21T09:04:41.747304+00:00",
     "hard_block": true
   }
 }
