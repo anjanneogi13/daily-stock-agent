@@ -168,6 +168,18 @@
       "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-axon-enterprise-to-555-from-575-ce7959dbd981f123",
       "source": "alpaca",
       "added_at": "2026-12-24T15:03:52.357861+00:00"
+    },
+    {
+      "ticker": "COR",
+      "tradeable_score": 0.7,
+      "sentiment": "bullish",
+      "category": "upgrade",
+      "rationale": "Argus Research has upgraded its price target for Cencora, indicating a positive outlook from an analyst firm.",
+      "action_window": "next_day",
+      "headline": "Argus Adjusts Price Target on Cencora to $410 From $380",
+      "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-cencora-to-410-from-380-ce7959dbd880fe27",
+      "source": "alpaca",
+      "added_at": "2026-12-24T16:04:24.679503+00:00"
     }
   ]
 }
