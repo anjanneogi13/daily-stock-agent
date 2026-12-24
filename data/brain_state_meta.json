@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-23T23:07:43+00:00",
-  "run_id": "51460010121",
+  "last_run_utc": "2026-12-24T23:08:02+00:00",
+  "run_id": "51683506035",
   "steps": {
     "agent_memoir": {
       "status": "ok"
@@ -9,13 +9,7 @@
       "status": "ok"
     },
     "calibration_propose": {
-      "error": "AttributeError: 'str' object has no attribute 'get'",
-      "status": "failed",
-      "traceback": [
-        "    rmults = [r.get(\"r_multiple\") or 0.0 for r in rows]",
-        "              ^^^^^",
-        "AttributeError: 'str' object has no attribute 'get'"
-      ]
+      "status": "ok"
     },
     "lesson_gc": {
       "status": "ok"
@@ -33,6 +27,6 @@
       "status": "ok"
     }
   },
-  "steps_failed": 1,
-  "steps_ok": 7
+  "steps_failed": 0,
+  "steps_ok": 8
 }
