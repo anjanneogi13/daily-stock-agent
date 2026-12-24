@@ -8,15 +8,6 @@
     "expires": "2027-05-15T13:49:29.962944+00:00",
     "hard_block": true
   },
-  "TNMG": {
-    "ticker": "TNMG",
-    "score_delta": -1.0,
-    "catalyst": "BANKRUPTCY_RISK",
-    "headline": "TNL Mediagene Receives Nasdaq Determination Letter Stating That Its Securities Are Subject To Delisting From The Nasdaq; Co. Intends To Timely Request A Hearing Before A Nasdaq Hearings Panel  To Appe",
-    "added_at": "2026-06-26T21:09:08.824762+00:00",
-    "expires": "2026-12-23T21:09:08.824769+00:00",
-    "hard_block": true
-  },
   "MTX": {
     "ticker": "MTX",
     "score_delta": -1.0,
@@ -852,6 +843,119 @@
     "headline": "Supermarket Income REIT Completes \u00a398 Million in Acquisitions and Agrees to \u00a332 Million Asset Disposal",
     "added_at": "2026-12-23T17:32:43.864144+00:00",
     "expires": "2027-06-21T17:32:43.864153+00:00",
+    "hard_block": true
+  },
+  "MJS": {
+    "ticker": "MJS",
+    "score_delta": 0.05,
+    "catalyst": "ma_acquirer",
+    "sentiment": "bullish",
+    "tradeable_score": 0.7,
+    "action_window": "next_day",
+    "headline": "Majestic Gold Corp. Completes Strategic Joint Venture Transaction with Lion One Metals",
+    "added_at": "2026-12-24T14:04:35.599901+00:00",
+    "expires": "2027-01-07T14:04:35.599909+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "OGI": {
+    "ticker": "OGI",
+    "score_delta": 0.2,
+    "catalyst": "ma_target",
+    "sentiment": "bullish",
+    "tradeable_score": 0.85,
+    "action_window": "next_day",
+    "headline": "Organigram and Aurora Cannabis Secure Shareholder Approvals for Acquisition",
+    "added_at": "2026-12-24T14:04:35.601526+00:00",
+    "expires": "2027-01-23T14:04:35.601535+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "CABA": {
+    "ticker": "CABA",
+    "score_delta": -0.2,
+    "catalyst": "fda_rejection",
+    "sentiment": "bearish",
+    "tradeable_score": 0.9,
+    "action_window": "next_day",
+    "headline": "FDA Places Clinical Hold on Cabaletta Bio's Resecabtagene Autoleucel",
+    "added_at": "2026-12-24T14:04:35.602933+00:00",
+    "expires": "2027-01-23T14:04:35.602939+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "SRV.UN": {
+    "ticker": "SRV.UN",
+    "score_delta": 0.1,
+    "catalyst": "earnings_beat",
+    "sentiment": "bullish",
+    "tradeable_score": 0.7,
+    "action_window": "next_day",
+    "headline": "SIR Royalty Income Fund Announces Filing of SIR Corp. Fiscal 2027 First Quarter Results",
+    "added_at": "2026-12-24T14:04:35.604127+00:00",
+    "expires": "2026-12-31T14:04:35.604133+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "RGP": {
+    "ticker": "RGP",
+    "score_delta": 0.2,
+    "catalyst": "ma_target",
+    "sentiment": "bullish",
+    "tradeable_score": 0.8,
+    "action_window": "next_day",
+    "headline": "Resources Connection, Inc. Announces Agreement to Sell Countsy Business",
+    "added_at": "2026-12-24T14:04:35.605366+00:00",
+    "expires": "2027-01-23T14:04:35.605372+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "SSTK": {
+    "ticker": "SSTK",
+    "score_delta": -0.03,
+    "catalyst": "lawsuit",
+    "sentiment": "neutral",
+    "tradeable_score": 0.2,
+    "action_window": "ignore",
+    "headline": "New York Attorney General Secures $600,000 Settlement from Shutterstock",
+    "added_at": "2026-12-24T14:04:35.606735+00:00",
+    "expires": "2027-01-07T14:04:35.606742+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "RACC": {
+    "ticker": "RACC",
+    "score_delta": 0.2,
+    "catalyst": "ma_target",
+    "sentiment": "neutral",
+    "tradeable_score": 0.7,
+    "action_window": "next_day",
+    "headline": "OHB Pediatrics Ltd. Completes Business Combination with Research Alliance Corporation III to Form Oak Hill Bio Inc.",
+    "added_at": "2026-12-24T14:04:35.607976+00:00",
+    "expires": "2027-01-23T14:04:35.607983+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "COOK": {
+    "ticker": "COOK",
+    "score_delta": 0.2,
+    "catalyst": "ma_target",
+    "sentiment": "bullish",
+    "tradeable_score": 0.8,
+    "action_window": "next_day",
+    "headline": "Traeger, Inc. Announces Agreement to Sell MEATER Business to Typhur",
+    "added_at": "2026-12-24T14:04:35.609249+00:00",
+    "expires": "2027-01-23T14:04:35.609255+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "TMS": {
+    "ticker": "TMS",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Teamshares Inc. Files Form 25-NSE for Delisting",
+    "added_at": "2026-12-24T14:04:35.610463+00:00",
+    "expires": "2027-06-22T14:04:35.610471+00:00",
     "hard_block": true
   }
 }

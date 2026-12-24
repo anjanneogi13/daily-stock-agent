@@ -1,3 +1,124 @@
 {
-  "items": []
+  "items": [
+    {
+      "ticker": "ZVIA",
+      "tradeable_score": 0.75,
+      "sentiment": "bearish",
+      "category": "other",
+      "rationale": "Failure to meet NYSE minimum share price requirements signals significant investor concern and potential delisting risk, which is a strong negative catalyst.",
+      "action_window": "next_day",
+      "headline": "Zevia PBC Receives NYSE Notice Regarding Minimum Share Price Compliance",
+      "url": "https://ayondo.com/en/bwr/US98955K1043/zevia-pbc/zevia-receives-continued-listing-standard-notice-from-nyse-20261224163144r1",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:04:35.612068+00:00"
+    },
+    {
+      "ticker": "MJS",
+      "tradeable_score": 0.7,
+      "sentiment": "bullish",
+      "category": "ma_acquirer",
+      "rationale": "Majestic Gold Corp. acquiring a significant stake in a gold project subsidiary of Lion One Metals is a positive strategic move that could enhance future production and profitability.",
+      "action_window": "next_day",
+      "headline": "Majestic Gold Corp. Completes Strategic Joint Venture Transaction with Lion One Metals",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427142/0/en/lion-one-and-majestic-gold-corp-complete-strategic-joint-venture-transaction.html",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:04:35.612080+00:00"
+    },
+    {
+      "ticker": "OGI",
+      "tradeable_score": 0.85,
+      "sentiment": "bullish",
+      "category": "ma_target",
+      "rationale": "Shareholder approval for an acquisition is a significant step towards deal completion, generally viewed positively for the target company.",
+      "action_window": "next_day",
+      "headline": "Organigram and Aurora Cannabis Secure Shareholder Approvals for Acquisition",
+      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612231630BIZWIRE_USPR_____20261223_BW810040",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:04:35.612086+00:00"
+    },
+    {
+      "ticker": "RILY",
+      "tradeable_score": 0.5,
+      "sentiment": "neutral",
+      "category": "other",
+      "rationale": "BRC Group Holdings is offering to exchange existing senior notes for new, higher-interest secured notes, which could impact its capital structure and debt profile.",
+      "action_window": "this_week",
+      "headline": "BRC Group Holdings, Inc. Launches Exchange Offers for Senior Notes",
+      "url": "https://www.heygotrade.com/en/news/brc-group-launches-note-exchange-offers/",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:04:35.612090+00:00"
+    },
+    {
+      "ticker": "CABA",
+      "tradeable_score": 0.9,
+      "sentiment": "bearish",
+      "category": "fda_rejection",
+      "rationale": "A clinical hold by the FDA due to a fatal adverse event is a significant negative catalyst for a biotechnology company, directly impacting its lead drug candidate.",
+      "action_window": "next_day",
+      "headline": "FDA Places Clinical Hold on Cabaletta Bio's Resecabtagene Autoleucel",
+      "url": "https://www.moomoo.com/news/post/1008436908/fda-puts-clinical-hold-on-cabaletta-s-autoimmune-drug-application",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:04:35.612094+00:00"
+    },
+    {
+      "ticker": "SRV.UN",
+      "tradeable_score": 0.7,
+      "sentiment": "bullish",
+      "category": "earnings_beat",
+      "rationale": "The news indicates a positive revenue growth for SIR Corp.'s restaurant operations, which is a direct positive for SIR Royalty Income Fund.",
+      "action_window": "next_day",
+      "headline": "SIR Royalty Income Fund Announces Filing of SIR Corp. Fiscal 2027 First Quarter Results",
+      "url": "https://www.newswire.ca/news-releases/sir-royalty-income-fund-announces-filing-of-sir-corp-fiscal-2027-first-quarter-results-887540928.html",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:04:35.612098+00:00"
+    },
+    {
+      "ticker": "RGP",
+      "tradeable_score": 0.8,
+      "sentiment": "bullish",
+      "category": "ma_target",
+      "rationale": "The sale of a business for cash at a stated price is a positive event that can improve financial flexibility and focus for Resources Connection, Inc.",
+      "action_window": "next_day",
+      "headline": "Resources Connection, Inc. Announces Agreement to Sell Countsy Business",
+      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612231605BIZWIRE_USPR_____20261223_BW860162",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:04:35.612102+00:00"
+    },
+    {
+      "ticker": "RACC",
+      "tradeable_score": 0.7,
+      "sentiment": "neutral",
+      "category": "ma_target",
+      "rationale": "Completion of a SPAC business combination is a significant event that often leads to increased trading activity and potential price movement for the SPAC ticker.",
+      "action_window": "next_day",
+      "headline": "OHB Pediatrics Ltd. Completes Business Combination with Research Alliance Corporation III to Form Oak Hill Bio Inc.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427123/0/en/oak-hill-bio-debuts-as-publicly-traded-company-focused-on-clinical-development-of-aso-therapy-for-angelman-syndrome.html",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:04:35.612106+00:00"
+    },
+    {
+      "ticker": "BLU",
+      "tradeable_score": 0.5,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "The appointment of advisors for reserves evaluation and extensions of marketing agreements suggest potential positive developments for BluEnergies, though the share issuance for services is a dilutive factor.",
+      "action_window": "next_day",
+      "headline": "BluEnergies Ltd. Announces Appointment of Advisors, Agreement Extensions, and Shares for Services",
+      "url": "https://www.newswire.ca/news-releases/bluenergies-announces-appointment-of-advisors-extension-of-agreement-with-curzio-research-inc-and-shares-for-services-agreements-845614861.html",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:04:35.612109+00:00"
+    },
+    {
+      "ticker": "COOK",
+      "tradeable_score": 0.8,
+      "sentiment": "bullish",
+      "category": "ma_target",
+      "rationale": "The sale of a non-core asset like the MEATER business could allow Traeger to focus on its core grilling operations, potentially improving profitability and strategic direction, leading to a bullish outlook.",
+      "action_window": "next_day",
+      "headline": "Traeger, Inc. Announces Agreement to Sell MEATER Business to Typhur",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/trager-agrees-to-sell-meater-business-to-typhur-1036852541",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:04:35.612113+00:00"
+    }
+  ]
 }
