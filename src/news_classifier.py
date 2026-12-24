@@ -1,9 +1,11 @@
 """
-News Classifier — uses Claude Sonnet 4.5 to score headlines for trading impact.
+News Classifier — scores headlines for trading impact.
+Provider chain: Claude Sonnet 4.5 → Gemini (gemini-2.5-flash-lite) → keyword heuristics.
 Returns: sentiment, urgency, category, tradeable_score, rationale.
 """
 import os
 import json
+import time
 from typing import Dict, List
 from datetime import datetime
 
@@ -37,18 +39,53 @@ tradeable_score guide:
 """
 
 
-def classify_news(item: Dict) -> Dict:
-    """Classify a single news item using Claude. Returns enriched dict."""
-    try:
-        import anthropic
-    except ImportError:
-        return _heuristic_fallback(item)
+GEMINI_MODEL = "gemini-2.5-flash-lite"
+_GEMINI_MIN_INTERVAL = 4.0  # seconds; stays under the ~15 RPM free-tier limit
+_LAST_GEMINI_CALL = [0.0]
 
-    key = os.getenv("ANTHROPIC_API_KEY")
-    if not key:
-        return _heuristic_fallback(item)
+# Once a provider reports exhausted credits/quota, stop calling it for the rest
+# of the run. When Anthropic credits ran out, every 30-minute News Engine run
+# made 20 doomed Claude calls and classified every headline with keyword
+# heuristics even though the Gemini fallback key was configured.
+_CLAUDE_UNAVAILABLE = [False]
+_GEMINI_UNAVAILABLE = [False]
+
+
+def _parse_classification(text: str) -> Dict:
+    text = text.strip()
+    if text.startswith("```"):
+        text = text.split("```")[1]
+        if text.startswith("json"):
+            text = text[4:]
+    return json.loads(text.strip())
+
+
+def _claude_classify(prompt: str, key: str) -> str:
+    import anthropic
 
     client = anthropic.Anthropic(api_key=key)
+    resp = client.messages.create(
+        model="claude-sonnet-4-5",
+        max_tokens=400,
+        messages=[{"role": "user", "content": prompt}],
+    )
+    return resp.content[0].text
+
+
+def _gemini_classify(prompt: str) -> str:
+    from src.llm_agent import _gemini
+
+    wait = _GEMINI_MIN_INTERVAL - (time.time() - _LAST_GEMINI_CALL[0])
+    if wait > 0:
+        time.sleep(wait)
+    _LAST_GEMINI_CALL[0] = time.time()
+    return _gemini(prompt, GEMINI_MODEL)
+
+
+def classify_news(item: Dict) -> Dict:
+    """Classify a single news item: Claude → Gemini → keyword heuristics."""
+    from src.llm_agent import _is_quota_error
+
     prompt = CLASSIFIER_PROMPT.format(
         headline=item.get("headline", "")[:300],
         summary=item.get("summary", "")[:500],
@@ -57,27 +94,28 @@ def classify_news(item: Dict) -> Dict:
         published=item.get("published_at", ""),
     )
 
-    try:
-        resp = client.messages.create(
-            model="claude-sonnet-4-5",
-            max_tokens=400,
-            messages=[{"role": "user", "content": prompt}],
-        )
-        text = resp.content[0].text.strip()
-        # Strip markdown fences if present
-        if text.startswith("```"):
-            text = text.split("```")[1]
-            if text.startswith("json"):
-                text = text[4:]
-        result = json.loads(text.strip())
-        return {**item, "classification": result, "classified_at": datetime.now().isoformat()}
-    except Exception as e:
-        print(f"[news_classifier] Claude failed: {type(e).__name__}: {str(e)[:120]}")
-        return _heuristic_fallback(item)
+    providers = []
+    claude_key = os.getenv("ANTHROPIC_API_KEY")
+    if claude_key and not _CLAUDE_UNAVAILABLE[0]:
+        providers.append(("Claude", lambda: _claude_classify(prompt, claude_key), _CLAUDE_UNAVAILABLE))
+    if os.getenv("GEMINI_API_KEY") and not _GEMINI_UNAVAILABLE[0]:
+        providers.append(("Gemini", lambda: _gemini_classify(prompt), _GEMINI_UNAVAILABLE))
+
+    for name, call, unavailable in providers:
+        try:
+            result = _parse_classification(call())
+            return {**item, "classification": result, "classified_at": datetime.now().isoformat()}
+        except Exception as e:
+            print(f"[news_classifier] {name} failed: {type(e).__name__}: {str(e)[:120]}")
+            if isinstance(e, ImportError) or _is_quota_error(e):
+                unavailable[0] = True
+                print(f"[news_classifier] {name} unavailable — skipping it for the rest of this run")
+
+    return _heuristic_fallback(item)
 
 
 def _heuristic_fallback(item: Dict) -> Dict:
-    """Cheap keyword-based fallback when Claude unavailable."""
+    """Cheap keyword-based fallback when no LLM provider is available."""
     h = (item.get("headline", "") + " " + item.get("summary", "")).lower()
 
     bullish_kw = ["beats", "surge", "soars", "approval", "upgrade", "raises guidance",
@@ -109,7 +147,7 @@ def _heuristic_fallback(item: Dict) -> Dict:
             "category": "other",
             "tradeable_score": tradeable,
             "primary_ticker": (item.get("ticker_list") or [None])[0],
-            "rationale": "heuristic classification (Claude unavailable)",
+            "rationale": "heuristic classification (LLM unavailable)",
             "action_window": "next_day" if tradeable < 0.6 else "intraday",
         },
         "classified_at": datetime.now().isoformat(),

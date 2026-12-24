@@ -11,6 +11,7 @@ from .market_data_health import (
     write_market_data_run_summary,
 )
 from .market_data_providers.stooq_provider import fetch_stooq_ohlcv
+from .ohlcv_clean import drop_incomplete_bars
 
 try:
     from curl_cffi import requests as cf_requests
@@ -34,7 +35,7 @@ def _normalize_ohlcv(df: pd.DataFrame) -> pd.DataFrame:
     if isinstance(out.columns, pd.MultiIndex):
         out.columns = out.columns.get_level_values(0)
     out.columns = [str(c).lower() for c in out.columns]
-    return out
+    return drop_incomplete_bars(out)
 
 
 def _fetch_yfinance_ohlcv(ticker: str, period: str, interval: str) -> pd.DataFrame:
@@ -44,7 +45,7 @@ def _fetch_yfinance_ohlcv(ticker: str, period: str, interval: str) -> pd.DataFra
 
 
 def _fetch_stooq_fallback_ohlcv(ticker: str, period: str, interval: str) -> pd.DataFrame:
-    return fetch_stooq_ohlcv(ticker, period=period, interval=interval)
+    return drop_incomplete_bars(fetch_stooq_ohlcv(ticker, period=period, interval=interval))
 
 
 def fetch_ohlcv(ticker: str, period: str = "6mo", interval: str = "1d") -> pd.DataFrame:

@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from src.layman_translator import (
     pick_to_layman, header, footer_explainer, score_to_words
 )
-from src.dedup_sender import should_send, mark_sent
+from src.dedup_sender import should_send, mark_sent, should_send_report, mark_report_sent
 from scripts.validate_daily_no_pick import validate_no_pick_report
 from src.official_artifact_loader import (
     enrich_pick_rows_with_artifacts,
@@ -331,6 +331,15 @@ def main():
 
     msg = build_message(picks, no_pick_report=no_pick_report)
     print(msg); print("")
+    # The no-pick message embeds the run-specific decision_id, so its content
+    # hash changes on every retry run and the content dedup never matched
+    # (4 identical no-pick sends on 2026-12-23). Dedup per ET date + cause.
+    no_pick_report_type = None
+    if not picks and no_pick_report:
+        no_pick_report_type = f"official_no_pick:{no_pick_report.get('primary_no_pick_cause', 'unknown')}"
+        if not should_send_report(no_pick_report_type, _today_date()):
+            print("[dedup] official no-pick for this date and cause already sent — skipping")
+            return 0
     if not should_send(msg):
         print("[dedup] already sent — skipping")
         return 0
@@ -339,6 +348,8 @@ def main():
         return 1
 
     mark_sent(msg)
+    if no_pick_report_type:
+        mark_report_sent(no_pick_report_type, _today_date())
     return 0
 
 

@@ -134,7 +134,8 @@ def _safe_pct_change(ticker: str) -> float:
     if not YF_OK:
         return 0.0
     try:
-        h = yf.Ticker(ticker).history(period="3d", auto_adjust=False)
+        from .ohlcv_clean import drop_incomplete_bars
+        h = drop_incomplete_bars(yf.Ticker(ticker).history(period="5d", auto_adjust=False))
         if len(h) >= 2:
             prev = float(h["Close"].iloc[-2])
             curr = float(h["Close"].iloc[-1])

@@ -43,7 +43,7 @@ Restore procedure (manual, cannot be done from this repo):
 | Workflow | File | Purpose |
 |---|---|---|
 | Daily Stock Picks | `.github/workflows/daily-picks.yml` | Runs guarded official premarket pick generation attempts before the 09:20 ET cutoff |
-| Morning Run Watchdog | `.github/workflows/watchdog.yml` | Checks in the 08:30-11:00 ET window whether official picks were logged; rescues before cutoff and alerts if missing |
+| Morning Run Watchdog | `.github/workflows/watchdog.yml` | Checks in the 08:30-11:00 ET window whether an official decision (picks or a valid official no-pick) exists; rescues before cutoff and alerts if missing |
 | Late Watch-Only Daily Ideas | `.github/workflows/late_watch_only.yml` | After cutoff, sends clearly labeled watch-only fallback ideas only if official picks are missing |
 | Intraday Monitor | `.github/workflows/intraday_monitor.yml` | Runs intraday monitoring, opening-range checks, alerts, observations, and run-status artifacts |
 | News Engine | `.github/workflows/news_engine.yml` | Fetches/classifies news, updates watchlist/news evidence, and records run status |
@@ -93,7 +93,7 @@ Related artifacts include:
 
 ## Watchdog Safety Schedule
 
-The watchdog checks between 08:30 and 11:00 ET whether picks have been logged, and dedups to one successful alert per day.
+The watchdog checks between 08:30 and 11:00 ET whether picks have been logged or a valid official no-pick decision exists (`scripts/official_decision_state.py`), and dedups to one successful alert per day.
 
 It may:
 
@@ -109,7 +109,7 @@ It must not:
 
 ## Late Watch-Only Safety Schedule
 
-Late watch-only fallback ideas run only after the official window is missed, between the 09:20 ET cutoff and 12:00 ET, with sent-ledger dedup.
+Late watch-only fallback ideas run only after the official window is missed, between the 09:20 ET cutoff and 12:00 ET, with sent-ledger dedup. They are skipped when Daily Picks already made a final in-window official no-pick decision.
 
 They must:
 

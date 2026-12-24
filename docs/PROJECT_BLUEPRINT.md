@@ -56,6 +56,7 @@ The repo is healthy for monitoring mode:
 - All main.py hard-stop guards (market closed, agent paused, duplicate/multi-fire) now write official no-pick artifacts, so every scheduled day gets exactly one official decision outcome (Lane 1 Priority 17.2, 2026-09-13).
 - Theme signal validation harness (`scripts/validate_theme_signals.py`) can answer whether theme lifecycle signals have predictive value, with chronological train/test split and explicit overfitting warnings; observe-only (Reliability Plan Priority 17, 2026-09-13).
 - Lane 2 post-open watch-only opportunity lane v0 exists: read-only scanner + session-window runner + validators + safety tests; artifacts are watch-only, never counted in official stats, and never mutate Lane 1 state (Multi-lane roadmap Phase 3 v0, 2026-09-13). Outcome attribution and workflow scheduling deliberately deferred.
+- Production reliability repair (2026-12-24): incomplete/NaN OHLCV bars are dropped before scoring and market guards; append-only run-status ledgers use git union merge; a valid official no-pick is treated as the day's decision by the daily-picks guard, watchdog, and late-watch-only fallback (only data/runtime-failure no-picks retry before 09:20 ET); nightly calibration→weight proposals run again on official rows; news classification falls back to Gemini.
 
 The agent may recommend, monitor, explain, evaluate, report, and learn.
 

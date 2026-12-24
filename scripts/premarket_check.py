@@ -37,7 +37,8 @@ print(f"[premarket] Checking {len(picks)} picks...")
 # ---- Market-wide signals ----
 def safe_last(ticker):
     try:
-        h = yf.Ticker(ticker).history(period="5d", auto_adjust=False)
+        from src.ohlcv_clean import drop_incomplete_bars
+        h = drop_incomplete_bars(yf.Ticker(ticker).history(period="5d", auto_adjust=False))
         if len(h) >= 2:
             prev = float(h["Close"].iloc[-2])
             curr = float(h["Close"].iloc[-1])

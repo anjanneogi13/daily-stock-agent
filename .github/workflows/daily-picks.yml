@@ -99,10 +99,31 @@ jobs:
             fi
           fi
 
+          # A valid official no-pick is also an official decision. Quality /
+          # safety no-picks are final (first decision wins), so re-running
+          # every 15 minutes must not re-send Telegram or let a later
+          # post-cutoff run overwrite the real cause with WINDOW_MISSED.
+          # Only data/runtime-failure no-picks are retried before the cutoff.
+          DECISION_OUT=$(python scripts/official_decision_state.py --date "$ET_DATE")
+          DECISION_STATE=$(printf '%s\n' "$DECISION_OUT" | sed -n 's/^state=//p')
+          DECISION_CAUSE=$(printf '%s\n' "$DECISION_OUT" | sed -n 's/^cause=//p')
+          echo "Official decision state: ${DECISION_STATE:-unknown} ${DECISION_CAUSE}"
+          if [ "$DECISION_STATE" = "no_pick_decided" ]; then
+            echo "⏭ Official no-pick decision already made for $ET_DATE ($DECISION_CAUSE) — skipping"
+            python scripts/record_daily_picks_run_status.py --event official_no_pick_decided_skip --result skipped --reason "official no-pick decision already made for ET date ($DECISION_CAUSE)" --picks-logged 0
+            echo "should_run=false" >> $GITHUB_OUTPUT
+            exit 0
+          fi
+
           if [ $ET_MINUTES_OF_DAY -gt $OFFICIAL_CUTOFF ]; then
-            echo "Official premarket window missed after 09:20 ET — writing official no-pick artifact"
-            python scripts/write_guard_no_pick_artifact.py --date "$ET_DATE" --cause NO_PICK_WINDOW_MISSED
-            python scripts/record_daily_picks_run_status.py --event missed_window_skip --result skipped --reason "after 09:20 ET official cutoff; official no-pick artifact written"
+            if [ "$DECISION_STATE" = "no_pick_retryable" ] || [ "$DECISION_STATE" = "window_missed" ]; then
+              echo "Official premarket window closed after 09:20 ET — keeping existing official no-pick artifact ($DECISION_CAUSE)"
+              python scripts/record_daily_picks_run_status.py --event missed_window_skip --result skipped --reason "after 09:20 ET official cutoff; existing official no-pick artifact kept ($DECISION_CAUSE)"
+            else
+              echo "Official premarket window missed after 09:20 ET — writing official no-pick artifact"
+              python scripts/write_guard_no_pick_artifact.py --date "$ET_DATE" --cause NO_PICK_WINDOW_MISSED
+              python scripts/record_daily_picks_run_status.py --event missed_window_skip --result skipped --reason "after 09:20 ET official cutoff; official no-pick artifact written"
+            fi
             echo "should_run=false" >> $GITHUB_OUTPUT
             echo "missed_window=true" >> $GITHUB_OUTPUT
             exit 0
@@ -216,6 +237,7 @@ jobs:
           git commit -m "status: daily picks attempt $(TZ='America/New_York' date +%Y-%m-%dT%H:%M%z) [skip ci]"
           for i in 1 2 3; do
             git pull --rebase --autostash origin main && git push && exit 0
+            git rebase --abort >/dev/null 2>&1 || true
             echo "[status-push] retry $i/3"
             sleep $((i * 2))
           done
@@ -439,6 +461,7 @@ jobs:
             fi
 
             # Restore stash before retry
+            git rebase --abort >/dev/null 2>&1 || true
             [ "$STASHED" -eq 1 ] && git stash pop >/dev/null 2>&1 || true
             echo "[push] retry $i/5 after conflict — sleeping ${i}s"
             sleep $((i * 2))
@@ -537,6 +560,7 @@ jobs:
               break
             fi
 
+            git rebase --abort >/dev/null 2>&1 || true
             [ "$STASHED" -eq 1 ] && git stash pop >/dev/null 2>&1 || true
             echo "[push] post-send retry $i/5"
             sleep $((i * 2))

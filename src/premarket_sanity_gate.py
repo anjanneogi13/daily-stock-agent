@@ -54,7 +54,8 @@ def _extract_entry_stop(pick: dict) -> tuple[float | None, float | None]:
 
 def _yf_intraday(ticker: str) -> float | None:
     import yfinance as yf
-    hist = yf.Ticker(ticker).history(period="1d", interval="1m", auto_adjust=False)
+    from src.ohlcv_clean import drop_incomplete_bars
+    hist = drop_incomplete_bars(yf.Ticker(ticker).history(period="1d", interval="1m", auto_adjust=False))
     if len(hist):
         return float(hist["Close"].iloc[-1])
     return None
@@ -62,7 +63,8 @@ def _yf_intraday(ticker: str) -> float | None:
 
 def _yf_daily(ticker: str) -> float | None:
     import yfinance as yf
-    hist = yf.Ticker(ticker).history(period="5d", auto_adjust=False)
+    from src.ohlcv_clean import drop_incomplete_bars
+    hist = drop_incomplete_bars(yf.Ticker(ticker).history(period="5d", auto_adjust=False))
     if len(hist):
         return float(hist["Close"].iloc[-1])
     return None
@@ -298,7 +300,8 @@ def fetch_market_snapshot() -> dict:
     def _pct_change(ticker: str) -> float:
         try:
             import yfinance as yf
-            hist = yf.Ticker(ticker).history(period="5d", auto_adjust=False)
+            from src.ohlcv_clean import drop_incomplete_bars
+            hist = drop_incomplete_bars(yf.Ticker(ticker).history(period="5d", auto_adjust=False))
             if len(hist) >= 2:
                 prev = float(hist["Close"].iloc[-2])
                 curr = float(hist["Close"].iloc[-1])

@@ -139,10 +139,13 @@ def _step_calibration_propose() -> Dict:
     """Run calibration → generate proposals from per-factor accuracy."""
     from src import calibration as cal
     from src import weight_proposer as wp
+    from src.performance_source_separation import filter_official_performance_rows
     if not PICKS_LOG.exists():
         return {"skipped": "no picks_log"}
     with PICKS_LOG.open() as f:
-        rows = [r for r in csv.DictReader(f) if r.get("r_multiple") not in (None, "")]
+        rows = filter_official_performance_rows(
+            [r for r in csv.DictReader(f) if r.get("r_multiple") not in (None, "")]
+        )
     if len(rows) < 10:
         return {"skipped": f"only {len(rows)} closed picks (need 10)"}
     # Build per-factor report → proposals
@@ -153,7 +156,10 @@ def _step_calibration_propose() -> Dict:
         # crash (string CSV values fed to numeric comparisons).
         return {"skipped": f"calibration.per_factor_report failed: {type(e).__name__}: {e}"}
     run_id = f"nightly_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
-    proposals = wp.propose(report, run_id=run_id) if report else []
+    # propose() takes the pick rows and builds its own factor report; passing
+    # the report dict made it iterate factor-name strings and crash nightly
+    # with "'str' object has no attribute 'get'".
+    proposals = wp.propose(rows, run_id=run_id) if report else []
     n = wp.write_proposals(proposals) if proposals else 0
     return {"factors_analyzed": len(report), "proposals_written": n,
             "run_id": run_id}

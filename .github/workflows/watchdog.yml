@@ -71,6 +71,7 @@ jobs:
           STATUS_FILE="data/daily_picks_run_status_${ET_DATE}.jsonl"
           git fetch origin main --depth 1 2>/dev/null || true
           git checkout FETCH_HEAD -- data/picks_log.csv 2>/dev/null || true
+          git checkout FETCH_HEAD -- "data/daily_picks_no_pick_report_${ET_DATE}.json" 2>/dev/null || true
           REMOTE_STATUS=$(git show "FETCH_HEAD:$STATUS_FILE" 2>/dev/null || true)
           LEDGER_ALL=$(printf '%s\n' "$REMOTE_STATUS"; cat "$STATUS_FILE" 2>/dev/null || true)
 
@@ -83,6 +84,18 @@ jobs:
           if [ "$TODAY_ROWS" -gt 0 ]; then
             echo "✅ Picks already logged for $ET_DATE: $TODAY_ROWS row(s)"
             python scripts/record_daily_picks_run_status.py --workflow watchdog --event watchdog_checked --result picks_present --reason "picks already logged before cutoff" --picks-logged "$TODAY_ROWS"
+            exit 0
+          fi
+
+          # A valid official no-pick means Daily Picks DID run and decide.
+          # Alerting "picks missing" + rescue-dispatching on those days was a
+          # false alarm (2026-12-23).
+          DECISION_OUT=$(python scripts/official_decision_state.py --date "$ET_DATE")
+          DECISION_STATE=$(printf '%s\n' "$DECISION_OUT" | sed -n 's/^state=//p')
+          DECISION_CAUSE=$(printf '%s\n' "$DECISION_OUT" | sed -n 's/^cause=//p')
+          if [ "$DECISION_STATE" = "no_pick_decided" ] || [ "$DECISION_STATE" = "no_pick_retryable" ]; then
+            echo "✅ Official no-pick decision already recorded for $ET_DATE ($DECISION_CAUSE)"
+            python scripts/record_daily_picks_run_status.py --workflow watchdog --event watchdog_checked --result no_pick_decision_present --reason "official no-pick decision recorded ($DECISION_CAUSE)" --picks-logged 0
             exit 0
           fi
 
@@ -170,6 +183,7 @@ jobs:
           git commit -m "status: watchdog daily picks check $(TZ='America/New_York' date +%Y-%m-%dT%H:%M%z) [skip ci]"
           for i in 1 2 3; do
             git pull --rebase --autostash origin main && git push && exit 0
+            git rebase --abort >/dev/null 2>&1 || true
             echo "[watchdog-status-push] retry $i/3"
             sleep $((i * 2))
           done

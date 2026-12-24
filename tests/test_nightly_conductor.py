@@ -81,3 +81,31 @@ def test_run_nightly_executes_all_steps_with_isolation(monkeypatch, tmp_path):
     assert summary["ok_count"] == 0
     # All 8 steps appear in summary (added agent_memoir 2026-05-04)
     assert len(summary["steps"]) == 8
+
+
+def test_calibration_propose_runs_on_raw_csv_picks_log(tmp_path, monkeypatch):
+    """Nightly brain crashed every night with "'str' object has no attribute
+    'get'": the factor-report dict was passed to propose() instead of the
+    pick rows, and overall_summary() averaged raw CSV strings."""
+    import csv
+    from src import weight_proposer as wp
+
+    log = tmp_path / "picks_log.csv"
+    fields = ["pick_date", "ticker", "score", "rsi", "r_multiple", "status", "watch_only"]
+    with log.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        for i in range(80):
+            w.writerow({"pick_date": "2026-12-01", "ticker": f"T{i}", "score": "0.9" if i < 40 else "0.6",
+                        "rsi": "55", "r_multiple": "1.5" if i < 40 else "-1.0", "status": "tp_hit",
+                        "watch_only": ""})
+        w.writerow({"pick_date": "2026-12-01", "ticker": "WATCH", "score": "0.9", "rsi": "55",
+                    "r_multiple": "9.0", "status": "tp_hit", "watch_only": "true"})
+    monkeypatch.setattr(nc, "PICKS_LOG", log)
+    monkeypatch.setattr(wp, "PROPOSALS", tmp_path / "weight_proposals.jsonl")
+
+    result = nc._step_calibration_propose()
+
+    assert result["proposals_written"] >= 1
+    proposals = [json.loads(l) for l in (tmp_path / "weight_proposals.jsonl").read_text().splitlines()]
+    assert {p["n"] for p in proposals} == {40}  # watch-only row would make one bucket 41

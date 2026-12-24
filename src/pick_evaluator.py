@@ -16,6 +16,7 @@ from pathlib import Path
 import yfinance as yf
 import pandas as pd
 from .signal_journal import attach_outcome as _journal_attach
+from .ohlcv_clean import drop_incomplete_bars
 from .sector_benchmark import resolve_sector_etf
 from .price_sanity import plausible_bar
 from .trade_state import max_hold_days
@@ -70,7 +71,7 @@ def _fetch_ohlc(ticker: str, start: str) -> pd.DataFrame:
         # Flatten multi-index columns if present
         if isinstance(df.columns, pd.MultiIndex):
             df.columns = df.columns.get_level_values(0)
-        return df
+        return drop_incomplete_bars(df)
     except Exception as e:
         print(f"  [eval] {ticker} fetch error: {e}")
         return pd.DataFrame()
@@ -95,6 +96,7 @@ def _spy_close_on(date_str: str) -> float | None:
             return None
         if isinstance(df.columns, pd.MultiIndex):
             df.columns = df.columns.get_level_values(0)
+        df = drop_incomplete_bars(df)
         # Find the row at-or-before target date
         df = df[df.index.date <= target]
         if df.empty:

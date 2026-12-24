@@ -1,3 +1,30 @@
+## 2026-12-24 (Thu) — Production reliability repair: what changed and what to verify next
+
+Full details: `docs/WORK_LOG.md` (2026-12-24 entry).
+
+Fixed: NaN premarket bars crashing scoring / forcing BEAR regime; run-status push
+conflicts (union merge + `git rebase --abort` in retry loops); valid official no-picks
+now count as decisions in the daily-picks guard, watchdog, and late-watch-only
+(`scripts/official_decision_state.py`); per-date+cause no-pick Telegram dedup; nightly
+calibration→proposal crash; news classifier Gemini fallback; pinned intraday yfinance.
+
+**Verify on the next trading day:**
+
+1. Daily Stock Picks run log has no `[score] ...: ValueError: cannot convert float NaN to integer`
+   lines and the Market Regime panel shows a numeric SPY price.
+2. No red Daily Picks / Watchdog / Late Watch-Only runs caused by `CONFLICT` or
+   `rebase-merge directory` errors.
+3. On a no-pick day: one no-pick Telegram message, watchdog records
+   `no_pick_decision_present`, and the no-pick artifact keeps its in-window cause.
+4. Nightly Brain: `calibration_propose` OK; new rows in `data/weight_proposals.jsonl`.
+5. News Engine log shows `[news_classifier] Claude unavailable` once, then Gemini classifications.
+
+**Operator actions (outside code):** top up Anthropic credits or accept Gemini fallback;
+decide whether to pass `FINNHUB_API_KEY` to the official agent step (currently deferred);
+plan a streamlit + google-genai upgrade to clear the yanked `google-genai==0.3.0` / Pillow CVE.
+
+---
+
 ## 2026-09-13 (Sat) — Architecture gap closure session: what changed and what to do next
 
 **This session built the three verified gaps between the repo and the planned architecture:**

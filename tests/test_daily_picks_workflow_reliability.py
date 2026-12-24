@@ -258,3 +258,60 @@ def test_late_watch_only_ideas_are_deduped_after_sent_ledger_exists():
 
     assert "steps.late_guard.outputs.should_send == 'true'" in late_setup
     assert late_setup.count("steps.late_guard.outputs.should_send == 'true'") >= 4
+
+
+def _git(cwd, *args):
+    import subprocess
+
+    return subprocess.run(
+        ["git", "-c", "commit.gpgsign=false", "-c", "user.name=t", "-c", "user.email=t@t", *args],
+        cwd=cwd, capture_output=True, text=True,
+    )
+
+
+def test_concurrent_run_status_appends_rebase_without_conflict(tmp_path):
+    """2026-12-23: watchdog + daily-picks + late-watch-only appended to the
+    same run-status ledger; every `git pull --rebase` conflicted and the
+    official decision artifacts were never pushed."""
+    import shutil
+
+    origin = tmp_path / "origin.git"
+    _git(tmp_path, "init", "-q", "--bare", "-b", "main", str(origin))
+    a, b = tmp_path / "a", tmp_path / "b"
+    _git(tmp_path, "clone", "-q", str(origin), str(a))
+    shutil.copy(".gitattributes", a / ".gitattributes")
+    ledger = Path("data/daily_picks_run_status_2026-12-23.jsonl")
+    (a / "data").mkdir()
+    (a / ledger).write_text('{"event": "guard_started"}\n')
+    _git(a, "add", "-A")
+    _git(a, "commit", "-qm", "init")
+    assert _git(a, "push", "-q", "origin", "HEAD:main").returncode == 0
+    _git(tmp_path, "clone", "-q", str(origin), str(b))
+
+    with (a / ledger).open("a") as f:
+        f.write('{"event": "watchdog_alert"}\n')
+    _git(a, "commit", "-qam", "watchdog")
+    assert _git(a, "push", "-q", "origin", "HEAD:main").returncode == 0
+
+    with (b / ledger).open("a") as f:
+        f.write('{"event": "agent_completed"}\n')
+    _git(b, "commit", "-qam", "daily picks")
+    pull = _git(b, "pull", "--rebase", "--autostash", "origin", "main")
+
+    assert pull.returncode == 0, pull.stdout + pull.stderr
+    lines = (b / ledger).read_text().splitlines()
+    assert sorted(lines) == sorted([
+        '{"event": "guard_started"}',
+        '{"event": "watchdog_alert"}',
+        '{"event": "agent_completed"}',
+    ])
+
+
+def test_push_retry_loops_abort_failed_rebase_before_retrying():
+    """A conflicted rebase left .git/rebase-merge behind, so retries 2..5
+    failed instantly with "already a rebase-merge directory"."""
+    for wf in Path(".github/workflows").glob("*.yml"):
+        code = [ln for ln in wf.read_text().splitlines() if not ln.strip().startswith("#")]
+        loops = sum("git pull --rebase" in ln for ln in code)
+        aborts = sum("git rebase --abort" in ln for ln in code)
+        assert aborts >= loops, wf.name

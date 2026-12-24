@@ -280,3 +280,29 @@ def test_parallel_scorer_imports_watchlist():
         "parallel_scorer must import and use watchlist_score_boost"
     assert "watchlist_boost" in src_code, \
         "parallel_scorer must record watchlist_boost in scores dict"
+
+
+def test_classifier_falls_back_to_gemini_and_stops_retrying_exhausted_claude(monkeypatch):
+    """Claude credits ran out: every run made 20 failing Claude calls and used
+    keyword heuristics although a Gemini key was configured."""
+    from src import news_classifier as nc
+
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "k")
+    monkeypatch.setenv("GEMINI_API_KEY", "g")
+    monkeypatch.setattr(nc, "_CLAUDE_UNAVAILABLE", [False])
+    monkeypatch.setattr(nc, "_GEMINI_UNAVAILABLE", [False])
+    claude_calls = []
+
+    def claude(prompt, key):
+        claude_calls.append(prompt)
+        raise RuntimeError("Error code: 400 - Your credit balance is too low")
+
+    monkeypatch.setattr(nc, "_claude_classify", claude)
+    monkeypatch.setattr(nc, "_gemini_classify",
+                        lambda prompt: '```json\n{"sentiment": "bullish", "tradeable_score": 0.8}\n```')
+
+    items = [{"headline": f"news {i}", "ticker_list": ["MXL"]} for i in range(3)]
+    results = [nc.classify_news(it) for it in items]
+
+    assert len(claude_calls) == 1
+    assert all(r["classification"] == {"sentiment": "bullish", "tradeable_score": 0.8} for r in results)
