@@ -26,15 +26,16 @@
     },
     {
       "ticker": "OGI",
-      "tradeable_score": 0.85,
+      "tradeable_score": 0.95,
       "sentiment": "bullish",
       "category": "ma_target",
-      "rationale": "Shareholder approval for an acquisition is a significant step towards deal completion, generally viewed positively for the target company.",
+      "rationale": "Shareholder approval secured for an acquisition with a confirmed closing date significantly de-risks the transaction and is a major catalyst for the target company.",
       "action_window": "next_day",
-      "headline": "Organigram and Aurora Cannabis Secure Shareholder Approvals for Acquisition",
-      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612231630BIZWIRE_USPR_____20261223_BW810040",
+      "headline": "Organigram, Aurora Cannabis Secure Shareholder Approvals for Acquisition; January Closing Expected",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/organigram-aurora-cannabis-secure-shareholder-222415609.html?.tsrc=rss",
       "source": "alpaca",
-      "added_at": "2026-12-24T14:04:35.612086+00:00"
+      "added_at": "2026-12-24T14:04:35.612086+00:00",
+      "updated_at": "2026-12-24T15:33:21.866584+00:00"
     },
     {
       "ticker": "RILY",
