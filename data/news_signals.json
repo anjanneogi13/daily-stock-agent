@@ -957,5 +957,31 @@
     "added_at": "2026-12-24T14:04:35.610463+00:00",
     "expires": "2027-06-22T14:04:35.610471+00:00",
     "hard_block": true
+  },
+  "7010": {
+    "ticker": "7010",
+    "score_delta": -0.046,
+    "catalyst": "downgrade",
+    "sentiment": "bearish",
+    "tradeable_score": 0.65,
+    "action_window": "next_day",
+    "headline": "Al Rajhi Capital Lowers Saudi Telecom Company Price Target",
+    "added_at": "2026-12-24T14:33:04.755460+00:00",
+    "expires": "2026-12-29T14:33:04.755468+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "LAZ": {
+    "ticker": "LAZ",
+    "score_delta": 0.021,
+    "catalyst": "ma_acquirer",
+    "sentiment": "neutral",
+    "tradeable_score": 0.3,
+    "action_window": "ignore",
+    "headline": "Lazard Acts as Financial Advisor to NextEra Energy in XPLR Infrastructure Acquisition",
+    "added_at": "2026-12-24T14:33:04.756962+00:00",
+    "expires": "2027-01-07T14:33:04.756968+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }

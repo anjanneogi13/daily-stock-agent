@@ -119,6 +119,18 @@
       "url": "https://www.finanzen.ch/nachrichten/aktien/trager-agrees-to-sell-meater-business-to-typhur-1036852541",
       "source": "alpaca",
       "added_at": "2026-12-24T14:04:35.612113+00:00"
+    },
+    {
+      "ticker": "7010",
+      "tradeable_score": 0.65,
+      "sentiment": "bearish",
+      "category": "downgrade",
+      "rationale": "A price target reduction by a capital firm, even with a neutral rating, suggests a potential negative outlook for the stock.",
+      "action_window": "next_day",
+      "headline": "Al Rajhi Capital Lowers Saudi Telecom Company Price Target",
+      "url": "https://www.marketscreener.com/news/al-rajhi-capital-lowers-stc-pt-reiterates-neutral-rating-ce7959dbd88fff25",
+      "source": "alpaca",
+      "added_at": "2026-12-24T14:33:04.758531+00:00"
     }
   ]
 }
