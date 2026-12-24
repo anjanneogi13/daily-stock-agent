@@ -131,6 +131,42 @@
       "url": "https://www.marketscreener.com/news/al-rajhi-capital-lowers-stc-pt-reiterates-neutral-rating-ce7959dbd88fff25",
       "source": "alpaca",
       "added_at": "2026-12-24T14:33:04.758531+00:00"
+    },
+    {
+      "ticker": "1060",
+      "tradeable_score": 0.6,
+      "sentiment": "neutral",
+      "category": "downgrade",
+      "rationale": "A price target reduction from a reputable analyst firm, even with an maintained Overweight rating, suggests a potential moderation in near-term upside expectations.",
+      "action_window": "next_day",
+      "headline": "SNB Capital Adjusts Saudi Awwal Bank Price Target",
+      "url": "https://www.marketscreener.com/news/snb-capital-reduces-saudi-awwal-bank-pt-affirms-overweight-rating-ce7959dbd88fff20",
+      "source": "alpaca",
+      "added_at": "2026-12-24T15:03:52.357848+00:00"
+    },
+    {
+      "ticker": "1120",
+      "tradeable_score": 0.5,
+      "sentiment": "neutral",
+      "category": "downgrade",
+      "rationale": "A price target cut, even with a neutral rating affirmation, suggests potential headwinds for the stock.",
+      "action_window": "next_day",
+      "headline": "SNB Capital Cuts Al Rajhi Bank's Price Target, Affirms Neutral Rating",
+      "url": "https://www.marketscreener.com/news/snb-capital-cuts-al-rajhi-bank-s-pt-affirms-neutral-rating-ce7959dbd88ff020",
+      "source": "alpaca",
+      "added_at": "2026-12-24T15:03:52.357857+00:00"
+    },
+    {
+      "ticker": "AXON",
+      "tradeable_score": 0.75,
+      "sentiment": "bearish",
+      "category": "downgrade",
+      "rationale": "Goldman Sachs, a major investment bank, has lowered its price target for Axon Enterprise, suggesting a potentially negative outlook from a key analyst.",
+      "action_window": "next_day",
+      "headline": "Goldman Sachs Adjusts Price Target on Axon Enterprise",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-axon-enterprise-to-555-from-575-ce7959dbd981f123",
+      "source": "alpaca",
+      "added_at": "2026-12-24T15:03:52.357861+00:00"
     }
   ]
 }

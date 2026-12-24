@@ -983,5 +983,44 @@
     "expires": "2027-01-07T14:33:04.756968+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "1060": {
+    "ticker": "1060",
+    "score_delta": -0.043,
+    "catalyst": "downgrade",
+    "sentiment": "neutral",
+    "tradeable_score": 0.6,
+    "action_window": "next_day",
+    "headline": "SNB Capital Adjusts Saudi Awwal Bank Price Target",
+    "added_at": "2026-12-24T15:03:52.354914+00:00",
+    "expires": "2026-12-29T15:03:52.354920+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "1120": {
+    "ticker": "1120",
+    "score_delta": -0.036,
+    "catalyst": "downgrade",
+    "sentiment": "neutral",
+    "tradeable_score": 0.5,
+    "action_window": "next_day",
+    "headline": "SNB Capital Cuts Al Rajhi Bank's Price Target, Affirms Neutral Rating",
+    "added_at": "2026-12-24T15:03:52.355880+00:00",
+    "expires": "2026-12-29T15:03:52.355886+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "AXON": {
+    "ticker": "AXON",
+    "score_delta": -0.05,
+    "catalyst": "downgrade",
+    "sentiment": "bearish",
+    "tradeable_score": 0.75,
+    "action_window": "next_day",
+    "headline": "Goldman Sachs Adjusts Price Target on Axon Enterprise",
+    "added_at": "2026-12-24T15:03:52.356742+00:00",
+    "expires": "2026-12-29T15:03:52.356748+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
