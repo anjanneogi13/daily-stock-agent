@@ -1,0 +1,5 @@
+# Append-only run-status ledgers are written concurrently by several
+# workflows (daily-picks, watchdog, late-watch-only, intraday, news).
+# Union merge keeps both sides' appended lines instead of failing
+# `git pull --rebase` with a content conflict and losing the push.
+data/*_run_status_*.jsonl merge=union

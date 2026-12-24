@@ -2,10 +2,12 @@
 import yfinance as yf
 from datetime import datetime, timedelta
 
+from .ohlcv_clean import drop_incomplete_bars
+
 def vix_level() -> float:
     """Current VIX. Returns 0 on failure."""
     try:
-        v = yf.Ticker("^VIX").history(period="2d")
+        v = drop_incomplete_bars(yf.Ticker("^VIX").history(period="5d"))
         return float(v["Close"].iloc[-1]) if len(v) else 0.0
     except Exception:
         return 0.0
@@ -13,7 +15,7 @@ def vix_level() -> float:
 def spy_trend() -> dict:
     """Returns {'above_50dma': bool, 'above_200dma': bool, 'spy_close': float}."""
     try:
-        h = yf.Ticker("SPY").history(period="250d")
+        h = drop_incomplete_bars(yf.Ticker("SPY").history(period="250d"))
         if len(h) < 200:
             return {"above_50dma": True, "above_200dma": True, "spy_close": 0.0}
         c = h["Close"]
@@ -40,7 +42,7 @@ def sector_strength(sector_etfs: dict = None) -> dict:
     out = {}
     for sector, etf in sector_etfs.items():
         try:
-            h = yf.Ticker(etf).history(period="3d")
+            h = drop_incomplete_bars(yf.Ticker(etf).history(period="5d"))
             if len(h) < 2:
                 continue
             change = (h["Close"].iloc[-1] - h["Close"].iloc[-2]) / h["Close"].iloc[-2]

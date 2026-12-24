@@ -1,5 +1,13 @@
 """Position sizing + trade plan."""
+import math
 from typing import Dict, Optional
+
+
+def _finite_positive(x) -> bool:
+    try:
+        return math.isfinite(float(x)) and float(x) > 0
+    except (TypeError, ValueError):
+        return False
 
 
 # ═══════════════════════════════════════════════════════════════
@@ -36,7 +44,7 @@ def position_size(account_size: float, risk_pct: float,
                   entry: float, stop_loss: float) -> int:
     risk_dollars = account_size * (risk_pct / 100.0)
     risk_per_share = abs(entry - stop_loss)
-    if risk_per_share <= 0:
+    if not _finite_positive(risk_per_share) or not math.isfinite(risk_dollars):
         return 0
     return int(risk_dollars // risk_per_share)
 
@@ -44,7 +52,7 @@ def trade_plan(sig: dict, config: dict) -> Dict:
     risk_cfg = config["risk"]
     entry = sig.get("close")
     atr = sig.get("atr_14")
-    if not (entry and atr):
+    if not (_finite_positive(entry) and _finite_positive(atr)):
         return {}
     sl = round(entry - risk_cfg["stop_loss_atr_mult"] * atr, 2)
     tp = round(entry + risk_cfg["take_profit_atr_mult"] * atr, 2)
@@ -78,13 +86,13 @@ def atr_trade_plan(price: float, atr: float, capital: float,
     if trade_type == "day":
         atr_mult_sl, atr_mult_tp = 0.6, 1.0  # tight intraday stops
 
-    if not atr or atr <= 0:
+    if not _finite_positive(atr):
         atr = price * 0.02  # fallback: 2% if ATR missing
 
     sl = round(price - atr * atr_mult_sl, 2)
     tp = round(price + atr * atr_mult_tp, 2)
     risk_per_share = price - sl
-    if risk_per_share <= 0:
+    if not _finite_positive(risk_per_share):
         return {"entry": price, "stop_loss": sl, "take_profit": tp,
                 "risk_reward": 0, "quantity": 0, "trade_type": trade_type}
 

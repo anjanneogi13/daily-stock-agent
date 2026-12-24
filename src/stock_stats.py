@@ -26,6 +26,10 @@ import numpy as np
 import pandas as pd
 
 try:
+    from src.ohlcv_clean import drop_incomplete_bars
+except ImportError:  # executed directly as `python src/stock_stats.py`
+    from ohlcv_clean import drop_incomplete_bars
+try:
     import yfinance as yf
     YF_OK = True
 except ImportError:
@@ -53,6 +57,7 @@ def _fetch_history(ticker: str, days: int = HISTORY_DAYS) -> Optional[pd.DataFra
             end=end.strftime("%Y-%m-%d"),
             auto_adjust=False,
         )
+        df = drop_incomplete_bars(df)
         if df.empty or len(df) < 60:
             return None
         df = df.rename(columns=str.lower)  # close/open/high/low/volume

@@ -9,7 +9,7 @@ fails, and what to do when the scheduler PAT nears expiry.
 |---|---|---|
 | Primary | cron-job.org fires `workflow_dispatch` with a GitHub PAT | exact-time premarket trigger |
 | Backup | native GitHub Actions `schedule:` cron in `daily-picks.yml` (`5,20,35,50 11-14 * * 1-5`) | external scheduler down, PAT expired |
-| Guard | ET-window guard inside the workflow | duplicate/late fires — official picks only run 08:00–09:20 ET, dedup via `picks_log.csv` |
+| Guard | ET-window guard inside the workflow | duplicate/late fires — official picks only run 08:00–09:20 ET, dedup via `picks_log.csv` and final official no-pick artifacts (`scripts/official_decision_state.py`) |
 | Self-check | missed-window path → `scripts/send_missed_premarket_alert.py` sends one actionable alert; late ideas emitted watch-only | both triggers missed the window |
 | Audit | `scripts/record_daily_picks_run_status.py` appends every attempt to `data/daily_picks_run_status_<date>.jsonl`, classifying the cause (`NO_PICK_WINDOW_MISSED`, `NO_PICK_ALL_FINALISTS_HARD_BLOCKED`, …) | distinguishing "genuinely nothing qualified" from "data/scheduler failed" |
 

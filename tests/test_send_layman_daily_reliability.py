@@ -147,3 +147,28 @@ def test_build_message_marks_generic_watch_only_without_actionable_buy():
     assert "WATCH ONLY" in msg
     assert "news action window is intraday" in msg
     assert "Buy at:" not in msg
+
+
+def test_official_no_pick_sent_once_per_date_and_cause_across_retry_runs(monkeypatch, tmp_path):
+    """Each retry run embeds a new decision_id, so content-hash dedup never
+    matched: 2026-12-23 sent the same no-pick message 4 times."""
+    import scripts.send_layman_daily as sld
+    from src import dedup_sender
+
+    monkeypatch.setattr(dedup_sender, "DEDUP_PATH", tmp_path / "telegram_sent.json")
+    monkeypatch.setenv("PICK_DATE", "2026-12-23")
+    monkeypatch.delenv("FORCE_RESEND", raising=False)
+    monkeypatch.setattr(sld, "_today_picks", lambda: [])
+    monkeypatch.setattr(sld, "validate_official_user_output_state", lambda picks, no_pick_report=None: [])
+    sent = []
+    monkeypatch.setattr(sld, "_send", lambda msg: sent.append(msg) or True)
+
+    for run_id, cause in (("111", "NO_PICK_NO_SCORED_CANDIDATES"),
+                          ("222", "NO_PICK_NO_SCORED_CANDIDATES"),
+                          ("333", "NO_PICK_FILTERS_REMOVED_ALL")):
+        report = {"primary_no_pick_cause": cause, "decision_id": f"lane1:2026-12-23:NO_PICK:{cause}:{run_id}"}
+        monkeypatch.setattr(sld, "_today_no_pick_report", lambda r=report: r)
+        assert sld.main() == 0
+
+    assert len(sent) == 2
+    assert "NO_PICK_FILTERS_REMOVED_ALL" in sent[1]

@@ -3788,3 +3788,69 @@ Safety:
   - customer-facing trust assets,
   - promotion gates.
 - Reaffirmed that all lanes remain monitoring-only and that paper/live trading remain forbidden.
+
+## 2026-12-24 — Production reliability repair: NaN bars, push conflicts, no-pick decisions, learning loop
+
+Evidence came from GitHub Actions logs for 2026-12-04 → 2026-12-23. Daily Stock Picks,
+Morning Run Watchdog, and Late Watch-Only Daily Ideas failed on most trading days, and
+most days ended as `NO_PICK_WINDOW_MISSED` even though the agent had run in-window.
+
+Root causes and fixes:
+
+1. **NaN premarket bars crashed scoring.** Yahoo intermittently returns a placeholder
+   bar for the current session with `Close=NaN`. `latest_signals()` kept the truthy
+   NaN close and position sizing raised `ValueError: cannot convert float NaN to integer`
+   for 518/519 tickers (2026-12-16 08:11 ET, all four 2026-12-23 runs). The same bar
+   logged SPY as `$nan`, forced BEAR regime, and halved the pick count.
+   - New `src/ohlcv_clean.drop_incomplete_bars()` applied in `data_fetcher` (yfinance +
+     Stooq), `market_guard`, `hard_blocks`, `premarket_sanity_gate`, `main.py` sector
+     benchmark, `premarket_check.py`, `pick_evaluator`, `stock_stats`.
+   - `latest_signals()` returns `{}` for a non-finite close; `risk_manager` never calls
+     `int()` on NaN.
+2. **Concurrent run-status appends broke every push.** Daily-picks, watchdog, and
+   late-watch-only append to the same `data/daily_picks_run_status_*.jsonl`;
+   `git pull --rebase` conflicted and retry loops never aborted the rebase, so retries
+   2..5 failed with "rebase-merge directory already exists" and official decision
+   artifacts were lost.
+   - `.gitattributes`: `data/*_run_status_*.jsonl merge=union`.
+   - Every workflow retry loop now runs `git rebase --abort` after a failed attempt.
+3. **A valid official no-pick was not treated as a decision.** Guards only checked
+   `picks_log.csv`, so the agent re-ran every 15 minutes (4 identical no-pick Telegram
+   messages on 2026-12-23), the watchdog sent a false "picks missing" alert + rescue
+   dispatch, and the first post-cutoff run overwrote the real cause with
+   `NO_PICK_WINDOW_MISSED` and sent "PREMARKET WINDOW MISSED" late ideas.
+   - New `scripts/official_decision_state.py` (picks / no_pick_decided /
+     no_pick_retryable / window_missed / none). Data/runtime-failure no-picks remain
+     retryable before 09:20 ET; quality/safety no-picks are final (first decision wins).
+   - Daily-picks guard, watchdog, and late-watch-only use it; post-cutoff runs keep an
+     existing in-window no-pick artifact.
+   - `send_layman_daily.py` dedups official no-pick messages per ET date + cause.
+4. **Nightly calibration → weight proposal step crashed every night**
+   (`AttributeError: 'str' object has no attribute 'get'`): the conductor passed the
+   factor-report dict to `weight_proposer.propose()` (which expects pick rows), and
+   `calibration.overall_summary()` averaged raw CSV strings. Fixed both; calibration
+   now learns from official (non watch-only) closed rows only.
+5. **News classifier had no Gemini fallback.** With Anthropic credits exhausted every
+   News Engine run made 20 failing Claude calls and used keyword heuristics. Added
+   Claude → Gemini → heuristics with a per-run quota circuit breaker; News Engine
+   workflow now passes `GEMINI_API_KEY`.
+6. Intraday Monitor installed unpinned `yfinance` (1.9.0); pinned to the
+   `requirements.txt` versions.
+
+Not changed (operator decisions):
+- Anthropic account credit balance is exhausted (billing); Gemini fallback covers it.
+- `FINNHUB_API_KEY` is intentionally not passed to the official Daily Picks agent step
+  ("Do not add Finnhub yet"), so the market briefing reports "Unable to analyze."
+- `google-genai==0.3.0` is yanked (Pillow CVE); fixing needs a coordinated
+  streamlit/google-genai upgrade.
+
+Validation:
+- New regression tests: `tests/test_nan_trailing_bar.py`, `tests/test_official_decision_state.py`
+  (executes the real guard step with a fake clock), plus additions to
+  `test_daily_picks_workflow_reliability.py` (real-git union rebase),
+  `test_send_layman_daily_reliability.py`, `test_nightly_conductor.py`, `test_news_engine.py`.
+  Each fails on the pre-fix code.
+- Full suite: 1891 passed, 33 skipped, 1 xfailed.
+
+Safety: monitoring-only unchanged; no thresholds loosened; no forced picks; paper/live
+trading remain disabled.

@@ -57,7 +57,8 @@ def _yf_ticker_for_sector_benchmark(symbol: str):
 def _latest_close_for_sector_benchmark(symbol: str) -> float | None:
     """Fetch latest close for an ETF symbol, returning None on empty/error."""
     try:
-        hist = _yf_ticker_for_sector_benchmark(symbol).history(period="2d")
+        from src.ohlcv_clean import drop_incomplete_bars
+        hist = drop_incomplete_bars(_yf_ticker_for_sector_benchmark(symbol).history(period="5d"))
         if len(hist):
             return float(hist["Close"].iloc[-1])
     except Exception:

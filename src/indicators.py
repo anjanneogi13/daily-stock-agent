@@ -241,6 +241,10 @@ def latest_signals(df: pd.DataFrame) -> dict:
         return {}
     last = df.iloc[-1]
     close = float(last["close"])
+    # A NaN/inf close is truthy, so callers checking `if not sig.get("close")`
+    # would keep scoring it and later crash on int(nan) in position sizing.
+    if not np.isfinite(close) or close <= 0:
+        return {}
 
     def _f(col):
         v = last.get(col)

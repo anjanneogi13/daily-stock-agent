@@ -78,6 +78,7 @@ jobs:
           git fetch origin main --depth 1 2>/dev/null || true
           git checkout FETCH_HEAD -- data/picks_log.csv 2>/dev/null || true
           git checkout FETCH_HEAD -- "$SENT_FILE" 2>/dev/null || true
+          git checkout FETCH_HEAD -- "data/daily_picks_no_pick_report_${ET_DATE}.json" 2>/dev/null || true
           if [ -f data/picks_log.csv ]; then
             TODAY_ROWS=$(grep -c "^$ET_DATE" data/picks_log.csv 2>/dev/null || true)
             TODAY_ROWS="${TODAY_ROWS:-0}"
@@ -86,6 +87,19 @@ jobs:
           if [ "$TODAY_ROWS" -gt 0 ]; then
             echo "✅ Official picks already logged for $ET_DATE: $TODAY_ROWS row(s). Skipping late watch-only fallback."
             python scripts/record_daily_picks_run_status.py --workflow late_watch_only --event late_watch_only_official_picks_present_skip --result skipped --reason "official picks already logged" --picks-logged "$TODAY_ROWS"
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          # The premarket window was not missed if Daily Picks made a final
+          # in-window official no-pick decision; a "PREMARKET WINDOW MISSED"
+          # message would be false on those days.
+          DECISION_OUT=$(python scripts/official_decision_state.py --date "$ET_DATE")
+          DECISION_STATE=$(printf '%s\n' "$DECISION_OUT" | sed -n 's/^state=//p')
+          DECISION_CAUSE=$(printf '%s\n' "$DECISION_OUT" | sed -n 's/^cause=//p')
+          if [ "$DECISION_STATE" = "no_pick_decided" ]; then
+            echo "⏭ Official no-pick decision made in-window for $ET_DATE ($DECISION_CAUSE) — window was not missed, skipping late fallback"
+            python scripts/record_daily_picks_run_status.py --workflow late_watch_only --event late_watch_only_official_no_pick_decided_skip --result skipped --reason "official no-pick decision made in-window ($DECISION_CAUSE)"
             echo "should_run=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -158,6 +172,7 @@ jobs:
               echo "✅ Late watch-only artifact push succeeded"
               exit 0
             fi
+            git rebase --abort >/dev/null 2>&1 || true
             echo "[late-watch-only-push] retry $i/5"
             sleep $((i * 2))
           done
