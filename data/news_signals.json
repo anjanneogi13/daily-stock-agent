@@ -1061,5 +1061,31 @@
     "expires": "2027-01-01T09:33:02.712807+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "BAYN": {
+    "ticker": "BAYN",
+    "score_delta": -0.1,
+    "catalyst": "lawsuit",
+    "sentiment": "bearish",
+    "tradeable_score": 0.85,
+    "action_window": "next_day",
+    "headline": "Plaintiffs Challenge Bayer's $7.25 Billion Roundup Lawsuits Settlement",
+    "added_at": "2026-12-25T10:04:09.324320+00:00",
+    "expires": "2027-01-08T10:04:09.324326+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "2360": {
+    "ticker": "2360",
+    "score_delta": 0.046,
+    "catalyst": "product_launch",
+    "sentiment": "bullish",
+    "tradeable_score": 0.65,
+    "action_window": "this_week",
+    "headline": "Chroma ATE Adopts Advanced AI Chip Inspection Technology",
+    "added_at": "2026-12-25T10:04:09.325609+00:00",
+    "expires": "2027-01-01T10:04:09.325616+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }

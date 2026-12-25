@@ -336,6 +336,30 @@
       "url": "https://www.investegate.co.uk/announcement/rns/feedback--fdbk/proposed-fundraising/9941963",
       "source": "alpaca",
       "added_at": "2026-12-25T09:05:16.460609+00:00"
+    },
+    {
+      "ticker": "BAYN",
+      "tradeable_score": 0.85,
+      "sentiment": "bearish",
+      "category": "lawsuit",
+      "rationale": "Plaintiffs challenging a large settlement introduces significant uncertainty and potential financial downside for Bayer.",
+      "action_window": "next_day",
+      "headline": "Plaintiffs Challenge Bayer's $7.25 Billion Roundup Lawsuits Settlement",
+      "url": "https://www.marketscreener.com/news/plaintiffs-challenge-bayer-s-7-25-billion-roundup-lawsuits-settlement-ce7959dbda8af420",
+      "source": "alpaca",
+      "added_at": "2026-12-25T10:04:09.327032+00:00"
+    },
+    {
+      "ticker": "2360",
+      "tradeable_score": 0.65,
+      "sentiment": "bullish",
+      "category": "product_launch",
+      "rationale": "Chroma ATE's adoption of advanced AI chip inspection technology is a positive development that could enhance its competitive position and production efficiency.",
+      "action_window": "this_week",
+      "headline": "Chroma ATE Adopts Advanced AI Chip Inspection Technology",
+      "url": "https://www.lepersonnews.com.tw/%E7%B2%BE%E6%BA%96%E7%9C%8B%E8%A6%8Bai%E6%99%B6%E7%89%87%E5%BE%AE%E5%B0%8F%E7%A9%BF%E5%AD%94%E3%80%80%E6%B7%B1%E7%B4%AB%E5%A4%96%E5%85%89%E7%B5%90%E5%90%88%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92%E7%AA%81/",
+      "source": "alpaca",
+      "added_at": "2026-12-25T10:04:09.327044+00:00"
     }
   ]
 }
