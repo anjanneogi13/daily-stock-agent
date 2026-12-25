@@ -408,6 +408,18 @@
       "url": "https://www.moomoo.com/news/post/1008584182/global-research-picks-software-stocks-may-underperform-the-broader-market",
       "source": "alpaca",
       "added_at": "2026-12-25T16:04:27.839920+00:00"
+    },
+    {
+      "ticker": "ADM",
+      "tradeable_score": 0.65,
+      "sentiment": "bullish",
+      "category": "product_launch",
+      "rationale": "This partnership represents a significant new distribution channel for Admiral Group's insurance products, potentially leading to increased sales and market share.",
+      "action_window": "this_week",
+      "headline": "Admiral Group and Tesla Launch Embedded Insurance Partnership in the UK",
+      "url": "https://news.europawire.eu/teslas-uk-purchase-journey-adds-motor-insurance-through-an-admiral-app-integration/2026/12/25/15/47/04/197270/",
+      "source": "alpaca",
+      "added_at": "2026-12-25T18:04:59.468618+00:00"
     }
   ]
 }

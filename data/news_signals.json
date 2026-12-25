@@ -1113,5 +1113,18 @@
     "expires": "2026-12-30T16:04:27.838417+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "ADM": {
+    "ticker": "ADM",
+    "score_delta": 0.046,
+    "catalyst": "product_launch",
+    "sentiment": "bullish",
+    "tradeable_score": 0.65,
+    "action_window": "this_week",
+    "headline": "Admiral Group and Tesla Launch Embedded Insurance Partnership in the UK",
+    "added_at": "2026-12-25T18:04:59.465894+00:00",
+    "expires": "2027-01-01T18:04:59.465900+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
