@@ -1087,5 +1087,18 @@
     "expires": "2027-01-01T10:04:09.325616+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "SID": {
+    "ticker": "SID",
+    "score_delta": 0.2,
+    "catalyst": "ma_target",
+    "sentiment": "bullish",
+    "tradeable_score": 0.9,
+    "action_window": "next_day",
+    "headline": "CSN Agrees to Sell German Steel Producer SWT to Megasa",
+    "added_at": "2026-12-25T12:05:30.780741+00:00",
+    "expires": "2027-01-24T12:05:30.780747+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }

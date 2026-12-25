@@ -372,6 +372,30 @@
       "url": "https://www.finanzen.ch/nachrichten/aktien/toyota-names-yoichi-miyazaki-ceo-asia-region;-appoints-masando-hashimoto-as-evp-&-coo-toyota-asia-1036852958",
       "source": "alpaca",
       "added_at": "2026-12-25T11:03:50.812521+00:00"
+    },
+    {
+      "ticker": "SID",
+      "tradeable_score": 0.9,
+      "sentiment": "bullish",
+      "category": "ma_target",
+      "rationale": "CSN is divesting a non-core asset, which is generally positive for improving capital structure and focus.",
+      "action_window": "next_day",
+      "headline": "CSN Agrees to Sell German Steel Producer SWT to Megasa",
+      "url": "https://c-level.folha.uol.com.br/negocios/2026/12/csn-fecha-acordo-para-vender-siderurgica-alema-ao-grupo-espanhol-megasa.shtml",
+      "source": "alpaca",
+      "added_at": "2026-12-25T12:05:30.782893+00:00"
+    },
+    {
+      "ticker": "601288",
+      "tradeable_score": 0.65,
+      "sentiment": "bullish",
+      "category": "macro",
+      "rationale": "The identification of Agricultural Bank of China as a key component of the 'national team' market stabilization strategy suggests underlying support for the stock and broader market stability, implying a positive directional bias.",
+      "action_window": "next_day",
+      "headline": "Agricultural Bank of China Identified as Key Component of 'National Team' Market Stabilization Strategy",
+      "url": "https://www.moomoo.com/ja/news/post/1008567639/how-do-quasi-stabilization-funds-and-central-bank-tools-coordinate",
+      "source": "alpaca",
+      "added_at": "2026-12-25T12:05:30.782905+00:00"
     }
   ]
 }
