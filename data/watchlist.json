@@ -396,6 +396,18 @@
       "url": "https://www.moomoo.com/ja/news/post/1008567639/how-do-quasi-stabilization-funds-and-central-bank-tools-coordinate",
       "source": "alpaca",
       "added_at": "2026-12-25T12:05:30.782905+00:00"
+    },
+    {
+      "ticker": "SNOW",
+      "tradeable_score": 0.7,
+      "sentiment": "bullish",
+      "category": "upgrade",
+      "rationale": "Mizuho's designation as a top pick for 2027 suggests a positive long-term outlook and potential for increased investor interest in Snowflake.",
+      "action_window": "this_week",
+      "headline": "Mizuho Names Snowflake a Top Software Sector Pick for 2027",
+      "url": "https://www.moomoo.com/news/post/1008584182/global-research-picks-software-stocks-may-underperform-the-broader-market",
+      "source": "alpaca",
+      "added_at": "2026-12-25T16:04:27.839920+00:00"
     }
   ]
 }

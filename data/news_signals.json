@@ -1100,5 +1100,18 @@
     "expires": "2027-01-24T12:05:30.780747+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "SNOW": {
+    "ticker": "SNOW",
+    "score_delta": 0.05,
+    "catalyst": "upgrade",
+    "sentiment": "bullish",
+    "tradeable_score": 0.7,
+    "action_window": "this_week",
+    "headline": "Mizuho Names Snowflake a Top Software Sector Pick for 2027",
+    "added_at": "2026-12-25T16:04:27.838411+00:00",
+    "expires": "2026-12-30T16:04:27.838417+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
