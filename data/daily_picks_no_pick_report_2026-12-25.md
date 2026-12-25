@@ -4,7 +4,7 @@ Monitoring-only official no-pick artifact. Not buy instructions.
 
 - Date: **2026-12-25**
 - Primary no-pick cause: **NO_PICK_MARKET_CLOSED**
-- Decision ID: `premarket_official_daily_pick:2026-12-25:NO_PICK:NO_PICK_MARKET_CLOSED:51777171057:0f7fa1d9709a`
+- Decision ID: `premarket_official_daily_pick:2026-12-25:NO_PICK:NO_PICK_MARKET_CLOSED:51778889336:0c94203db3a6`
 - Artifact ID: `daily_picks_no_pick_report:2026-12-25:NO_PICK_MARKET_CLOSED`
 - Summary: **No official premarket pick was generated because the US market is closed for 2026-12-25 (holiday). Next trading day: 2026-12-28.**
 - Paper trading enabled: **false**
