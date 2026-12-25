@@ -1048,5 +1048,18 @@
     "expires": "2027-01-01T08:05:47.844787+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "IQ": {
+    "ticker": "IQ",
+    "score_delta": 0.021,
+    "catalyst": "product_launch",
+    "sentiment": "neutral",
+    "tradeable_score": 0.3,
+    "action_window": "ignore",
+    "headline": "iQIYI Launches New Original Comedy Variety Show 'The Big Laugh Show'",
+    "added_at": "2026-12-25T09:33:02.712801+00:00",
+    "expires": "2027-01-01T09:33:02.712807+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
