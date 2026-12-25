@@ -1035,5 +1035,18 @@
     "expires": "2026-12-29T16:04:24.677482+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "HZY": {
+    "ticker": "HZY",
+    "score_delta": -0.1,
+    "catalyst": "earnings_miss",
+    "sentiment": "bearish",
+    "tradeable_score": 0.75,
+    "action_window": "next_day",
+    "headline": "Homizy S.p.A. Reports First Consolidated Financial Results",
+    "added_at": "2026-12-25T08:05:47.844779+00:00",
+    "expires": "2027-01-01T08:05:47.844787+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }

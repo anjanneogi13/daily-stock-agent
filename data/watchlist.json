@@ -180,6 +180,78 @@
       "url": "https://www.marketscreener.com/news/argus-adjusts-price-target-on-cencora-to-410-from-380-ce7959dbd880fe27",
       "source": "alpaca",
       "added_at": "2026-12-24T16:04:24.679503+00:00"
+    },
+    {
+      "ticker": "GREAT",
+      "tradeable_score": 0.5,
+      "sentiment": "neutral",
+      "category": "other",
+      "rationale": "A change in CFO can impact financial strategy and investor confidence, but the immediate trading impact is typically moderate unless accompanied by further details.",
+      "action_window": "this_week",
+      "headline": "Greater Than Appoints New CFO",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d9a031cf-0219-4e3d-a9d8-618316ac4988",
+      "source": "alpaca",
+      "added_at": "2026-12-25T08:05:47.846804+00:00"
+    },
+    {
+      "ticker": "PILA",
+      "tradeable_score": 0.7,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "Positive news regarding study findings and a decision to escalate dosage suggests potential for future drug development success, which is a significant catalyst for a biotech company.",
+      "action_window": "next_day",
+      "headline": "Pila Pharma Management Interview on PP-CT04 Findings and Dose Escalation Decision",
+      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F17_ddca32f4-f253-449b-9f3c-c17e8e5be3fa",
+      "source": "alpaca",
+      "added_at": "2026-12-25T08:05:47.846815+00:00"
+    },
+    {
+      "ticker": "HILB.B",
+      "tradeable_score": 0.6,
+      "sentiment": "neutral",
+      "category": "other",
+      "rationale": "A rights issue can be dilutive to existing shareholders but also provides capital for growth, creating a mixed short-term impact.",
+      "action_window": "this_week",
+      "headline": "Hilbert Group AB Announces Extraordinary General Meeting and Rights Issue",
+      "url": "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/notice-of-extraordinary-general-meeting-of-hilbert-group-ab-publ-1564800",
+      "source": "alpaca",
+      "added_at": "2026-12-25T08:05:47.846821+00:00"
+    },
+    {
+      "ticker": "QCORE",
+      "tradeable_score": 0.5,
+      "sentiment": "neutral",
+      "category": "other",
+      "rationale": "The appointment of an interim CEO is a management change that could signal shifts in strategy or stability, but without further context, its immediate trading impact is uncertain.",
+      "action_window": "ignore",
+      "headline": "Qlucore Appoints New Interim CEO",
+      "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+      "source": "alpaca",
+      "added_at": "2026-12-25T08:05:47.846826+00:00"
+    },
+    {
+      "ticker": "ALHPI",
+      "tradeable_score": 0.6,
+      "sentiment": "neutral",
+      "category": "other",
+      "rationale": "A reverse stock split and ISIN change are significant corporate actions that can impact trading liquidity and perception, but their direct impact on fundamental value is neutral without further context.",
+      "action_window": "next_day",
+      "headline": "Hopium S.A. Announces ISIN Change and Reverse Stock Split",
+      "url": "https://www.finanznachrichten.de/nachrichten-medien/xetra-newsboard.htm",
+      "source": "alpaca",
+      "added_at": "2026-12-25T08:05:47.846830+00:00"
+    },
+    {
+      "ticker": "HZY",
+      "tradeable_score": 0.75,
+      "sentiment": "bearish",
+      "category": "earnings_miss",
+      "rationale": "The company reported its first consolidated financial results with a significant net loss, indicating potential financial distress.",
+      "action_window": "next_day",
+      "headline": "Homizy S.p.A. Reports First Consolidated Financial Results",
+      "url": "https://www.milanofinanza.it/news/piazza-affari-i-titoli-fantasma-20-societa-quotate-ma-senza-scambi-202612231830367250",
+      "source": "alpaca",
+      "added_at": "2026-12-25T08:05:47.846858+00:00"
     }
   ]
 }
