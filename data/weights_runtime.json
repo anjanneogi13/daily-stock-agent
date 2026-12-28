@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "_doc": "Brain-controlled knobs. Each entry is a per-factor-bucket multiplier (1.0 = neutral). weight_applier.py mutates these per proposal, capped at 5%/week per factor.",
   "factors": {
     "rsi": {
@@ -12,7 +12,7 @@
     },
     "score": {
       "score_>=0.85": 1.034,
-      "score_0.7-0.85": 1.0462
+      "score_0.7-0.85": 1.0945
     }
   }
 }
