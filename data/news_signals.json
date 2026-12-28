@@ -1265,5 +1265,18 @@
     "expires": "2027-01-11T10:03:54.971841+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "HO": {
+    "ticker": "HO",
+    "score_delta": 0.021,
+    "catalyst": "product_launch",
+    "sentiment": "bullish",
+    "tradeable_score": 0.3,
+    "action_window": "ignore",
+    "headline": "Thales Alenia Space Satellites Launched for Italian Iride Program",
+    "added_at": "2026-12-28T13:04:48.997562+00:00",
+    "expires": "2027-01-04T13:04:48.997568+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
