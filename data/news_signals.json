@@ -1187,5 +1187,57 @@
     "expires": "2027-01-11T08:35:35.543283+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "454910": {
+    "ticker": "454910",
+    "score_delta": 0.029,
+    "catalyst": "product_launch",
+    "sentiment": "bullish",
+    "tradeable_score": 0.4,
+    "action_window": "ignore",
+    "headline": "Doosan Robotics to Unveil Nvidia-Backed Agentic Sanding Solution at CES 2027",
+    "added_at": "2026-12-28T09:05:48.057925+00:00",
+    "expires": "2027-01-04T09:05:48.057933+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "068270": {
+    "ticker": "068270",
+    "score_delta": 0.15,
+    "catalyst": "fda_approval",
+    "sentiment": "bullish",
+    "tradeable_score": 0.85,
+    "action_window": "next_day",
+    "headline": "Celltrion Secures Japanese Approval for Truxima Biosimilar",
+    "added_at": "2026-12-28T09:05:48.059378+00:00",
+    "expires": "2027-01-27T09:05:48.059383+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "SEI": {
+    "ticker": "SEI",
+    "score_delta": -0.1,
+    "catalyst": "lawsuit",
+    "sentiment": "bearish",
+    "tradeable_score": 0.75,
+    "action_window": "next_day",
+    "headline": "Sintana Energy Affiliate Named in Appeals Against Uruguay Offshore Exploration Suspension",
+    "added_at": "2026-12-28T09:05:48.060533+00:00",
+    "expires": "2027-01-11T09:05:48.060540+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "NMR": {
+    "ticker": "NMR",
+    "score_delta": 0.05,
+    "catalyst": "ma_acquirer",
+    "sentiment": "neutral",
+    "tradeable_score": 0.8,
+    "action_window": "next_day",
+    "headline": "Marex Agrees to Acquire Nomura Subsidiary Laser Digital",
+    "added_at": "2026-12-28T09:05:48.061654+00:00",
+    "expires": "2027-01-11T09:05:48.061679+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
