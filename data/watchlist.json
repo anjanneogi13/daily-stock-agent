@@ -239,6 +239,66 @@
       "url": "https://www.finanzen.at/nachrichten/aktien/porr-aktie-ki-einsatz-ruestungsbau-und-schwacher-wohnbau-pragen-geschaft-1036853619",
       "source": "alpaca",
       "added_at": "2026-12-28T08:06:01.042708+00:00"
+    },
+    {
+      "ticker": "TWEKA",
+      "tradeable_score": 0.8,
+      "sentiment": "neutral",
+      "category": "ma_acquirer",
+      "rationale": "This is a material acquisition for Prysmian, impacting its fiber optic segment and potentially its future growth and profitability.",
+      "action_window": "next_day",
+      "headline": "Prysmian Acquires Fiber Optic Activities from TKH Group for \u20ac225 Million",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/prysmian-uebernimmt-glasfaseraktivitaeten-der-tkh-group-fuer-225-mio-eur-ce7959dbdf8ff72c",
+      "source": "alpaca",
+      "added_at": "2026-12-28T08:35:35.545106+00:00"
+    },
+    {
+      "ticker": "SCMN",
+      "tradeable_score": 0.6,
+      "sentiment": "bearish",
+      "category": "other",
+      "rationale": "A surge in cybersecurity incidents directly impacts operational costs, potential data breaches, and customer trust, which is bearish for Swisscom.",
+      "action_window": "next_day",
+      "headline": "Swisscom CEO Reports Surge in Cybersecurity Incidents",
+      "url": "https://www.marketscreener.com/news/swisscom-sees-more-cybersecurity-incidents-since-late-september-ceo-says-ce7959dbdf8ff62c",
+      "source": "alpaca",
+      "added_at": "2026-12-28T08:35:35.545117+00:00"
+    },
+    {
+      "ticker": "PRY",
+      "tradeable_score": 0.9,
+      "sentiment": "bullish",
+      "category": "ma_acquirer",
+      "rationale": "Prysmian's acquisition of TKH Group's optical fiber operations is a significant strategic move that is likely to boost its market position and future growth prospects.",
+      "action_window": "next_day",
+      "headline": "Prysmian to Acquire TKH Group's Optical Fiber Operations for EUR 225 Million",
+      "url": "https://www.marketscreener.com/news/prysmian-to-buy-tkh-group-s-optical-fiber-operations-in-eur225-million-deal-ce7959dbdf8ff72c",
+      "source": "alpaca",
+      "added_at": "2026-12-28T08:35:35.545123+00:00"
+    },
+    {
+      "ticker": "ISS",
+      "tradeable_score": 0.65,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "Securing a new international contract with a major technology company is a positive development that should contribute to revenue growth and profitability for ISS.",
+      "action_window": "next_day",
+      "headline": "ISS Secures New International Contract with Major US-Based Technology Company",
+      "url": "https://www.manilatimes.net/tmt-newswire/globenewswire",
+      "source": "alpaca",
+      "added_at": "2026-12-28T08:35:35.545128+00:00"
+    },
+    {
+      "ticker": "SMFG",
+      "tradeable_score": 0.85,
+      "sentiment": "bullish",
+      "category": "ma_acquirer",
+      "rationale": "Sumitomo Mitsui Financial Group is evaluating a significant acquisition, indicating potential strategic growth and increased market presence for the acquirer.",
+      "action_window": "next_day",
+      "headline": "Sumitomo Mitsui Financial Group Evaluates Potential Acquisition of Additional Shares in YES BANK",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/sumitomo-mitsui-financial-continues-to-consider-raising-stake-in-indias-yes-bank-1036853770",
+      "source": "alpaca",
+      "added_at": "2026-12-28T08:35:35.545133+00:00"
     }
   ]
 }

@@ -1148,5 +1148,44 @@
     "expires": "2027-01-04T08:06:01.041120+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "TWEKA": {
+    "ticker": "TWEKA",
+    "score_delta": 0.05,
+    "catalyst": "ma_acquirer",
+    "sentiment": "neutral",
+    "tradeable_score": 0.8,
+    "action_window": "next_day",
+    "headline": "Prysmian Acquires Fiber Optic Activities from TKH Group for \u20ac225 Million",
+    "added_at": "2026-12-28T08:35:35.540155+00:00",
+    "expires": "2027-01-11T08:35:35.540162+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "PRY": {
+    "ticker": "PRY",
+    "score_delta": 0.05,
+    "catalyst": "ma_acquirer",
+    "sentiment": "bullish",
+    "tradeable_score": 0.9,
+    "action_window": "next_day",
+    "headline": "Prysmian to Acquire TKH Group's Optical Fiber Operations for EUR 225 Million",
+    "added_at": "2026-12-28T08:35:35.541875+00:00",
+    "expires": "2027-01-11T08:35:35.541885+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "SMFG": {
+    "ticker": "SMFG",
+    "score_delta": 0.05,
+    "catalyst": "ma_acquirer",
+    "sentiment": "bullish",
+    "tradeable_score": 0.85,
+    "action_window": "next_day",
+    "headline": "Sumitomo Mitsui Financial Group Evaluates Potential Acquisition of Additional Shares in YES BANK",
+    "added_at": "2026-12-28T08:35:35.543277+00:00",
+    "expires": "2027-01-11T08:35:35.543283+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
