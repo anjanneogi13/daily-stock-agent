@@ -239,6 +239,18 @@
       "url": "https://www.streetinsider.com/SEC+Filings?before_id=27515503",
       "source": "alpaca",
       "added_at": "2026-12-28T17:32:50.497568+00:00"
+    },
+    {
+      "ticker": "GD",
+      "tradeable_score": 0.8,
+      "sentiment": "bullish",
+      "category": "macro",
+      "rationale": "Geopolitical events like military strikes often lead to increased defense spending, directly benefiting defense contractors such as General Dynamics.",
+      "action_window": "intraday",
+      "headline": "General Dynamics stock rises following U.S. military strike on Cuba",
+      "url": "https://www.moomoo.com/t/news/post/1008663183/Vn7eEfiVBe",
+      "source": "alpaca",
+      "added_at": "2026-12-28T20:03:42.188436+00:00"
     }
   ]
 }
