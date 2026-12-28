@@ -8,15 +8,6 @@
     "expires": "2027-05-15T13:49:29.962944+00:00",
     "hard_block": true
   },
-  "MTX": {
-    "ticker": "MTX",
-    "score_delta": -1.0,
-    "catalyst": "BANKRUPTCY_RISK",
-    "headline": "Minerals Technologies Files A Plan Of Reorganization In The Chapter 11 Cases Of Its Subsidiaries BMI Oldco And Its Affiliated Debtors, Pending Before The U.S. Bankruptcy Court For The Southern Distric",
-    "added_at": "2026-06-29T21:51:57.426504+00:00",
-    "expires": "2026-12-26T21:51:57.426510+00:00",
-    "hard_block": true
-  },
   "PTNM": {
     "ticker": "PTNM",
     "score_delta": -1.0,
@@ -1135,5 +1126,27 @@
     "added_at": "2026-12-25T23:03:34.817899+00:00",
     "expires": "2027-06-23T23:03:34.817907+00:00",
     "hard_block": true
+  },
+  "SOFF": {
+    "ticker": "SOFF",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Liquidation Process Initiated for Solstad Offshore Subsidiary Farstad Shipping",
+    "added_at": "2026-12-28T08:06:01.039767+00:00",
+    "expires": "2027-06-26T08:06:01.039774+00:00",
+    "hard_block": true
+  },
+  "ATIC": {
+    "ticker": "ATIC",
+    "score_delta": 0.021,
+    "catalyst": "product_launch",
+    "sentiment": "neutral",
+    "tradeable_score": 0.3,
+    "action_window": "ignore",
+    "headline": "Actic Group Launches New Communication Concept",
+    "added_at": "2026-12-28T08:06:01.041114+00:00",
+    "expires": "2027-01-04T08:06:01.041120+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
