@@ -1239,5 +1239,18 @@
     "expires": "2027-01-11T09:05:48.061679+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "MRX": {
+    "ticker": "MRX",
+    "score_delta": 0.05,
+    "catalyst": "ma_acquirer",
+    "sentiment": "bullish",
+    "tradeable_score": 0.85,
+    "action_window": "this_week",
+    "headline": "Marex Agrees to Acquire Institutional Digital Asset Platform Laser Digital",
+    "added_at": "2026-12-28T09:35:03.014266+00:00",
+    "expires": "2027-01-11T09:35:03.014272+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
