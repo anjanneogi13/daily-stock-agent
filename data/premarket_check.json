@@ -1,53 +1,53 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "market": {
-    "spy_change_pct": 0.79,
-    "qqq_change_pct": 1.21,
-    "soxx_change_pct": 1.79,
-    "vix": 15.56,
+    "spy_change_pct": 0.0,
+    "qqq_change_pct": 0.0,
+    "soxx_change_pct": 0.0,
+    "vix": null,
     "warnings": [],
     "global_action": "normal"
   },
   "picks": [
     {
+      "ticker": "MRX",
+      "tag": "\ud83d\udc40 WATCH ONLY",
+      "reason": "could not verify fresh price \u2014 require fresh quote before entry",
+      "current_price": null,
+      "gap_pct": null,
+      "actionable": false
+    },
+    {
+      "ticker": "SMFG",
+      "tag": "\ud83d\udc40 WATCH ONLY",
+      "reason": "could not verify fresh price \u2014 require fresh quote before entry",
+      "current_price": null,
+      "gap_pct": null,
+      "actionable": false
+    },
+    {
+      "ticker": "COR",
+      "tag": "\ud83d\udc40 WATCH ONLY",
+      "reason": "could not verify fresh price \u2014 require fresh quote before entry",
+      "current_price": null,
+      "gap_pct": null,
+      "actionable": false
+    },
+    {
+      "ticker": "HSBC",
+      "tag": "\ud83d\udc40 WATCH ONLY",
+      "reason": "could not verify fresh price \u2014 require fresh quote before entry",
+      "current_price": null,
+      "gap_pct": null,
+      "actionable": false
+    },
+    {
       "ticker": "BRK-B",
-      "tag": "\u2705 SAFE",
-      "reason": "normal entry",
-      "current_price": 585.42,
-      "gap_pct": -0.0,
-      "actionable": true
-    },
-    {
-      "ticker": "PEP",
-      "tag": "\u2705 SAFE",
-      "reason": "normal entry",
-      "current_price": 139.7,
-      "gap_pct": -0.0,
-      "actionable": true
-    },
-    {
-      "ticker": "CAH",
-      "tag": "\u2705 SAFE",
-      "reason": "normal entry",
-      "current_price": 278.11,
-      "gap_pct": -0.0,
-      "actionable": true
-    },
-    {
-      "ticker": "DG",
-      "tag": "\u2705 SAFE",
-      "reason": "normal entry",
-      "current_price": 140.65,
-      "gap_pct": -0.0,
-      "actionable": true
-    },
-    {
-      "ticker": "TRGP",
-      "tag": "\u2705 SAFE",
-      "reason": "normal entry",
-      "current_price": 311.17,
-      "gap_pct": 0.0,
-      "actionable": true
+      "tag": "\ud83d\udc40 WATCH ONLY",
+      "reason": "could not verify fresh price \u2014 require fresh quote before entry",
+      "current_price": null,
+      "gap_pct": null,
+      "actionable": false
     }
   ]
 }
