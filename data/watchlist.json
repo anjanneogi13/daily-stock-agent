@@ -287,6 +287,18 @@
       "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
       "source": "alpaca",
       "added_at": "2026-12-28T09:35:03.015859+00:00"
+    },
+    {
+      "ticker": "TCOM",
+      "tradeable_score": 0.75,
+      "sentiment": "bearish",
+      "category": "lawsuit",
+      "rationale": "A class action lawsuit creates significant legal and reputational risk for Trip.com, potentially impacting investor confidence and stock price.",
+      "action_window": "next_day",
+      "headline": "Class Action Lawsuit Filed Against Trip.com Group Limited",
+      "url": "https://www.newsfilecorp.com/release/330349/Kaplan-Fox-Encourages-Trip.com-Group-Limited-TCOM-Investors-Seeking-Recovery-to-Contact-the-Firm-Before-January-25-2027",
+      "source": "alpaca",
+      "added_at": "2026-12-28T10:03:54.973524+00:00"
     }
   ]
 }

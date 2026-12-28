@@ -1252,5 +1252,18 @@
     "expires": "2027-01-11T09:35:03.014272+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "TCOM": {
+    "ticker": "TCOM",
+    "score_delta": -0.1,
+    "catalyst": "lawsuit",
+    "sentiment": "bearish",
+    "tradeable_score": 0.75,
+    "action_window": "next_day",
+    "headline": "Class Action Lawsuit Filed Against Trip.com Group Limited",
+    "added_at": "2026-12-28T10:03:54.971835+00:00",
+    "expires": "2027-01-11T10:03:54.971841+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
