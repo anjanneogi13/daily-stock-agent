@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "ticker": "SNOW",
-      "tradeable_score": 0.7,
-      "sentiment": "bullish",
-      "category": "upgrade",
-      "rationale": "Mizuho's designation as a top pick for 2027 suggests a positive long-term outlook and potential for increased investor interest in Snowflake.",
-      "action_window": "this_week",
-      "headline": "Mizuho Names Snowflake a Top Software Sector Pick for 2027",
-      "url": "https://www.moomoo.com/news/post/1008584182/global-research-picks-software-stocks-may-underperform-the-broader-market",
-      "source": "alpaca",
-      "added_at": "2026-12-25T16:04:27.839920+00:00"
-    },
-    {
       "ticker": "ADM",
       "tradeable_score": 0.65,
       "sentiment": "bullish",
@@ -239,6 +227,18 @@
       "url": "https://www.newsfilecorp.com/release/330349/Kaplan-Fox-Encourages-Trip.com-Group-Limited-TCOM-Investors-Seeking-Recovery-to-Contact-the-Firm-Before-January-25-2027",
       "source": "alpaca",
       "added_at": "2026-12-28T10:03:54.973524+00:00"
+    },
+    {
+      "ticker": "ENLT",
+      "tradeable_score": 0.7,
+      "sentiment": "bearish",
+      "category": "other",
+      "rationale": "Insider selling can signal a lack of confidence in future stock performance and may precede price declines.",
+      "action_window": "next_day",
+      "headline": "Enlight Renewable Energy Insiders Report Multiple Share Sales",
+      "url": "https://ch.marketscreener.com/boerse-nachrichten/enlight-renewable-energy-insider-veraeusserte-laut-aktueller-sec-meldung-aktien-im-wert-von-2-829-746-ce7959dbd18bf225",
+      "source": "alpaca",
+      "added_at": "2026-12-28T16:04:40.551572+00:00"
     }
   ]
 }
