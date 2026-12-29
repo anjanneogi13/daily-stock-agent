@@ -1,53 +1,53 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "market": {
-    "spy_change_pct": 0.0,
-    "qqq_change_pct": 0.0,
-    "soxx_change_pct": 0.0,
-    "vix": null,
+    "spy_change_pct": -0.22,
+    "qqq_change_pct": -0.32,
+    "soxx_change_pct": 0.6,
+    "vix": 15.85,
     "warnings": [],
     "global_action": "normal"
   },
   "picks": [
     {
-      "ticker": "MRX",
-      "tag": "\ud83d\udc40 WATCH ONLY",
-      "reason": "could not verify fresh price \u2014 require fresh quote before entry",
-      "current_price": null,
-      "gap_pct": null,
-      "actionable": false
+      "ticker": "AVGO",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 404.12,
+      "gap_pct": -0.0,
+      "actionable": true
     },
     {
-      "ticker": "SMFG",
-      "tag": "\ud83d\udc40 WATCH ONLY",
-      "reason": "could not verify fresh price \u2014 require fresh quote before entry",
-      "current_price": null,
-      "gap_pct": null,
-      "actionable": false
+      "ticker": "XEL",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 79.64,
+      "gap_pct": -0.0,
+      "actionable": true
     },
     {
       "ticker": "COR",
-      "tag": "\ud83d\udc40 WATCH ONLY",
-      "reason": "could not verify fresh price \u2014 require fresh quote before entry",
-      "current_price": null,
-      "gap_pct": null,
-      "actionable": false
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 365.36,
+      "gap_pct": -0.0,
+      "actionable": true
     },
     {
-      "ticker": "HSBC",
-      "tag": "\ud83d\udc40 WATCH ONLY",
-      "reason": "could not verify fresh price \u2014 require fresh quote before entry",
-      "current_price": null,
-      "gap_pct": null,
-      "actionable": false
+      "ticker": "O",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 60.1,
+      "gap_pct": -0.0,
+      "actionable": true
     },
     {
-      "ticker": "BRK-B",
-      "tag": "\ud83d\udc40 WATCH ONLY",
-      "reason": "could not verify fresh price \u2014 require fresh quote before entry",
-      "current_price": null,
-      "gap_pct": null,
-      "actionable": false
+      "ticker": "CME",
+      "tag": "\u2705 SAFE",
+      "reason": "normal entry",
+      "current_price": 321.86,
+      "gap_pct": -0.0,
+      "actionable": true
     }
   ]
 }
