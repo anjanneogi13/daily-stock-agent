@@ -1287,5 +1287,18 @@
     "added_at": "2026-12-29T09:05:03.937964+00:00",
     "expires": "2027-06-27T09:05:03.937970+00:00",
     "hard_block": true
+  },
+  "AVGO": {
+    "ticker": "AVGO",
+    "score_delta": 0.046,
+    "catalyst": "product_launch",
+    "sentiment": "bullish",
+    "tradeable_score": 0.65,
+    "action_window": "this_week",
+    "headline": "Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs",
+    "added_at": "2026-12-29T11:33:04.653140+00:00",
+    "expires": "2027-01-05T11:33:04.653146+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
