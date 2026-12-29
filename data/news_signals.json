@@ -1300,5 +1300,18 @@
     "expires": "2027-01-05T11:33:04.653146+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "IONS": {
+    "ticker": "IONS",
+    "score_delta": -0.05,
+    "catalyst": "downgrade",
+    "sentiment": "bearish",
+    "tradeable_score": 0.7,
+    "action_window": "next_day",
+    "headline": "Citigroup Adjusts Price Target on Ionis Pharmaceuticals to $65 From $100",
+    "added_at": "2026-12-29T12:35:47.826018+00:00",
+    "expires": "2027-01-03T12:35:47.826025+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }

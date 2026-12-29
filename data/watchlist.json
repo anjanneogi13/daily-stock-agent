@@ -359,6 +359,18 @@
       "url": "https://www.marketscreener.com/news/broadcom-teams-up-with-frore-systems-to-cool-next-generation-ai-xpus-ce7959d8db8af024",
       "source": "alpaca",
       "added_at": "2026-12-29T11:33:04.655164+00:00"
+    },
+    {
+      "ticker": "IONS",
+      "tradeable_score": 0.7,
+      "sentiment": "bearish",
+      "category": "downgrade",
+      "rationale": "A significant price target reduction by a major analyst firm, despite maintaining a Buy rating, suggests a negative shift in near-term sentiment and potential for stock price decline.",
+      "action_window": "next_day",
+      "headline": "Citigroup Adjusts Price Target on Ionis Pharmaceuticals to $65 From $100",
+      "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-ionis-pharmaceuticals-to-65-from-100-keeps-buy-rating-ce7959d8db8cf324",
+      "source": "alpaca",
+      "added_at": "2026-12-29T12:35:47.828399+00:00"
     }
   ]
 }
