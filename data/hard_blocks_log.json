@@ -3153,5 +3153,23 @@
         "block_type": "sl_too_tight"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-29 13:17:44",
+    "weak_sectors": {},
+    "blocked_count": 2,
+    "passed_count": 8,
+    "blocked": [
+      {
+        "ticker": "XPEV",
+        "reason": "SL too tight (2.9% < 3.0% for $9 stock)",
+        "block_type": "sl_too_tight"
+      },
+      {
+        "ticker": "GD",
+        "reason": "SL too tight (1.0% < 1.5% for $381 stock)",
+        "block_type": "sl_too_tight"
+      }
+    ]
   }
 ]
