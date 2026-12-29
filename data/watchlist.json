@@ -371,6 +371,18 @@
       "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-ionis-pharmaceuticals-to-65-from-100-keeps-buy-rating-ce7959d8db8cf324",
       "source": "alpaca",
       "added_at": "2026-12-29T12:35:47.828399+00:00"
+    },
+    {
+      "ticker": "RYAAY",
+      "tradeable_score": 0.65,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "This headline indicates strong operational performance and passenger growth for Ryanair, suggesting positive underlying business momentum.",
+      "action_window": "next_day",
+      "headline": "Ryanair Reports Over 214 Million Passengers in 2026",
+      "url": "https://www.marketscreener.com/news/ryanair-expects-214-million-passengers-in-fy26-ce7959d8d881fe21",
+      "source": "alpaca",
+      "added_at": "2026-12-29T18:05:36.665841+00:00"
     }
   ]
 }
