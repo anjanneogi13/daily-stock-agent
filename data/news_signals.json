@@ -1278,5 +1278,14 @@
     "expires": "2027-01-04T13:04:48.997568+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "VRAX": {
+    "ticker": "VRAX",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Virax Biolabs Announces 1-for-4 Share Consolidation and Receipt of Nasdaq Staff Delisting Determination",
+    "added_at": "2026-12-29T09:05:03.937964+00:00",
+    "expires": "2027-06-27T09:05:03.937970+00:00",
+    "hard_block": true
   }
 }
