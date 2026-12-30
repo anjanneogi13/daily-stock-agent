@@ -1352,5 +1352,14 @@
     "expires": "2027-01-13T10:04:15.824632+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "HLAG": {
+    "ticker": "HLAG",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "Israeli Shipping Authority Recommends Rejection of Hapag-Lloyd's Revised ZIM Acquisition Offer",
+    "added_at": "2026-12-30T13:03:54.815544+00:00",
+    "expires": "2027-06-28T13:03:54.815553+00:00",
+    "hard_block": true
   }
 }
