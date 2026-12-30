@@ -575,6 +575,18 @@
       "url": "https://www.milanofinanza.it/news/auto-sorpasso-storico-negli-usa-toyota-honda-e-hyundai-vendono-piu-di-stellantis-gm-e-ford-202612301041089985",
       "source": "alpaca",
       "added_at": "2026-12-30T11:03:55.416548+00:00"
+    },
+    {
+      "ticker": "DORM",
+      "tradeable_score": 0.5,
+      "sentiment": "bearish",
+      "category": "other",
+      "rationale": "Significant insider selling can signal a lack of confidence from management regarding the company's future prospects.",
+      "action_window": "next_day",
+      "headline": "Dorman Products Insider Sold Shares Worth $784,989",
+      "url": "https://www.marketscreener.com/news/dorman-products-insider-sold-shares-worth-784-989-according-to-a-recent-sec-filing-ce7959d8df80fe20",
+      "source": "alpaca",
+      "added_at": "2026-12-30T12:35:51.668207+00:00"
     }
   ]
 }
