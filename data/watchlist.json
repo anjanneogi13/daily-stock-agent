@@ -539,6 +539,18 @@
       "url": "https://www.marketscreener.com/news/uk-government-reportedly-engages-adviser-to-monitor-capita-plc-ce7959d8da8bf226",
       "source": "alpaca",
       "added_at": "2026-12-30T09:05:00.805460+00:00"
+    },
+    {
+      "ticker": "RS1",
+      "tradeable_score": 0.6,
+      "sentiment": "bearish",
+      "category": "other",
+      "rationale": "A cybersecurity incident impacting significant operational regions and warning of potential financial impact warrants immediate attention and a bearish outlook.",
+      "action_window": "next_day",
+      "headline": "RS Group plc Reports Cybersecurity Incident Impacting EMEA and Asia Pacific Operations",
+      "url": "https://www.investegate.co.uk/announcement/rns/rs-group--rs1/statement-regarding-cyber-security-incident/9947372",
+      "source": "alpaca",
+      "added_at": "2026-12-30T09:32:54.937574+00:00"
     }
   ]
 }
