@@ -1379,5 +1379,18 @@
     "expires": "2027-01-13T16:04:37.782123+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "HUSQ.B": {
+    "ticker": "HUSQ.B",
+    "score_delta": -0.093,
+    "catalyst": "lawsuit",
+    "sentiment": "bullish",
+    "tradeable_score": 0.65,
+    "action_window": "this_week",
+    "headline": "Husqvarna Group Pursues Anti-Dumping Measures Against Chinese Robotic Mowers",
+    "added_at": "2026-12-30T16:32:55.248335+00:00",
+    "expires": "2027-01-13T16:32:55.248341+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }

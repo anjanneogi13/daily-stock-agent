@@ -599,6 +599,18 @@
       "url": "https://www.marketscreener.com/news/intel-ceo-hints-at-acquisition-of-startup-chip-firm-the-information-reports-ce7959d8d18ff520",
       "source": "alpaca",
       "added_at": "2026-12-30T16:04:37.785006+00:00"
+    },
+    {
+      "ticker": "HUSQ.B",
+      "tradeable_score": 0.65,
+      "sentiment": "bullish",
+      "category": "lawsuit",
+      "rationale": "The anti-dumping measures, if successful, could lead to increased pricing power and market share for Husqvarna by reducing competition from lower-cost Chinese imports.",
+      "action_window": "this_week",
+      "headline": "Husqvarna Group Pursues Anti-Dumping Measures Against Chinese Robotic Mowers",
+      "url": "https://www.roboterwelt.de/news/wirtschaft-startups/robotik-jahr-2026",
+      "source": "alpaca",
+      "added_at": "2026-12-30T16:32:55.249895+00:00"
     }
   ]
 }
