@@ -587,6 +587,18 @@
       "url": "https://www.marketscreener.com/news/dorman-products-insider-sold-shares-worth-784-989-according-to-a-recent-sec-filing-ce7959d8df80fe20",
       "source": "alpaca",
       "added_at": "2026-12-30T12:35:51.668207+00:00"
+    },
+    {
+      "ticker": "INTC",
+      "tradeable_score": 0.75,
+      "sentiment": "bullish",
+      "category": "ma_acquirer",
+      "rationale": "A potential acquisition by Intel suggests strategic growth and consolidation, which is generally viewed positively for the acquirer.",
+      "action_window": "next_day",
+      "headline": "Intel CEO Hints at Potential Acquisition of Startup Chip Firm",
+      "url": "https://www.marketscreener.com/news/intel-ceo-hints-at-acquisition-of-startup-chip-firm-the-information-reports-ce7959d8d18ff520",
+      "source": "alpaca",
+      "added_at": "2026-12-30T16:04:37.785006+00:00"
     }
   ]
 }

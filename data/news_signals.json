@@ -1027,19 +1027,6 @@
     "hard_block": false,
     "negative_reaction": false
   },
-  "SNOW": {
-    "ticker": "SNOW",
-    "score_delta": 0.05,
-    "catalyst": "upgrade",
-    "sentiment": "bullish",
-    "tradeable_score": 0.7,
-    "action_window": "this_week",
-    "headline": "Mizuho Names Snowflake a Top Software Sector Pick for 2027",
-    "added_at": "2026-12-25T16:04:27.838411+00:00",
-    "expires": "2026-12-30T16:04:27.838417+00:00",
-    "hard_block": false,
-    "negative_reaction": false
-  },
   "ADM": {
     "ticker": "ADM",
     "score_delta": 0.046,
@@ -1379,5 +1366,18 @@
     "added_at": "2026-12-30T14:03:50.641273+00:00",
     "expires": "2027-06-28T14:03:50.641281+00:00",
     "hard_block": true
+  },
+  "INTC": {
+    "ticker": "INTC",
+    "score_delta": 0.05,
+    "catalyst": "ma_acquirer",
+    "sentiment": "bullish",
+    "tradeable_score": 0.75,
+    "action_window": "next_day",
+    "headline": "Intel CEO Hints at Potential Acquisition of Startup Chip Firm",
+    "added_at": "2026-12-30T16:04:37.782114+00:00",
+    "expires": "2027-01-13T16:04:37.782123+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
