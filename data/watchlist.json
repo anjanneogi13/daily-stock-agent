@@ -527,6 +527,18 @@
       "url": "https://de.marketscreener.com/boerse-nachrichten/amper-group-tochter-gewinnt-6-mio-eur-projekt-zur-modernisierung-des-kritischen-kommunikationsnetze-ce7959d8db81f726",
       "source": "alpaca",
       "added_at": "2026-12-30T08:06:30.936230+00:00"
+    },
+    {
+      "ticker": "CPI",
+      "tradeable_score": 0.85,
+      "sentiment": "bearish",
+      "category": "other",
+      "rationale": "The government engaging an advisor to monitor Capita plc and assist with contingency planning signals significant financial distress and potential for further negative developments.",
+      "action_window": "next_day",
+      "headline": "UK Government Engages Adviser to Monitor Capita plc",
+      "url": "https://www.marketscreener.com/news/uk-government-reportedly-engages-adviser-to-monitor-capita-plc-ce7959d8da8bf226",
+      "source": "alpaca",
+      "added_at": "2026-12-30T09:05:00.805460+00:00"
     }
   ]
 }
