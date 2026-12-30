@@ -551,6 +551,18 @@
       "url": "https://www.investegate.co.uk/announcement/rns/rs-group--rs1/statement-regarding-cyber-security-incident/9947372",
       "source": "alpaca",
       "added_at": "2026-12-30T09:32:54.937574+00:00"
+    },
+    {
+      "ticker": "ASML",
+      "tradeable_score": 0.85,
+      "sentiment": "bullish",
+      "category": "ma_acquirer",
+      "rationale": "This is a significant capital expenditure by SK Hynix for critical manufacturing equipment, directly benefiting ASML's revenue and future order book.",
+      "action_window": "this_week",
+      "headline": "SK Hynix to Purchase DUV Lithography Equipment from ASML for 9.31 Trillion KRW",
+      "url": "https://www.marketscreener.com/news/sk-hynix-to-buy-asml-deep-ultraviolet-scanners-for-eur6-5-billion-ce7959d8df8ef520",
+      "source": "alpaca",
+      "added_at": "2026-12-30T10:04:15.827324+00:00"
     }
   ]
 }
