@@ -563,6 +563,18 @@
       "url": "https://www.marketscreener.com/news/sk-hynix-to-buy-asml-deep-ultraviolet-scanners-for-eur6-5-billion-ce7959d8df8ef520",
       "source": "alpaca",
       "added_at": "2026-12-30T10:04:15.827324+00:00"
+    },
+    {
+      "ticker": "TM",
+      "tradeable_score": 0.65,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "This news indicates a significant shift in market share for Toyota, potentially boosting its future revenue and profitability relative to its competitors.",
+      "action_window": "this_week",
+      "headline": "Toyota, Honda, and Hyundai Outpace Detroit Automakers in US Sales",
+      "url": "https://www.milanofinanza.it/news/auto-sorpasso-storico-negli-usa-toyota-honda-e-hyundai-vendono-piu-di-stellantis-gm-e-ford-202612301041089985",
+      "source": "alpaca",
+      "added_at": "2026-12-30T11:03:55.416548+00:00"
     }
   ]
 }
