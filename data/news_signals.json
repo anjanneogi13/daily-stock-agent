@@ -1392,5 +1392,18 @@
     "expires": "2027-01-13T16:32:55.248341+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "NEXA": {
+    "ticker": "NEXA",
+    "score_delta": 0.093,
+    "catalyst": "guidance_raise",
+    "sentiment": "bullish",
+    "tradeable_score": 0.65,
+    "action_window": "next_day",
+    "headline": "Nexa Resources S.A. Projects 6% Increase in 2026 Consolidated Zinc Production",
+    "added_at": "2026-12-30T20:33:00.762109+00:00",
+    "expires": "2027-01-13T20:33:00.762117+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
