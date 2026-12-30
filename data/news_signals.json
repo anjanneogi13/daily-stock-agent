@@ -1361,5 +1361,23 @@
     "added_at": "2026-12-30T13:03:54.815544+00:00",
     "expires": "2027-06-28T13:03:54.815553+00:00",
     "hard_block": true
+  },
+  "DIV": {
+    "ticker": "DIV",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "CIRO Implements Trading Halt on Diversified Royalty Corp. Debentures",
+    "added_at": "2026-12-30T14:03:50.640100+00:00",
+    "expires": "2027-06-28T14:03:50.640108+00:00",
+    "hard_block": true
+  },
+  "CHR": {
+    "ticker": "CHR",
+    "score_delta": -1.0,
+    "catalyst": "BANKRUPTCY_RISK",
+    "headline": "CIRO Imposes Trading Halt on Chorus Aviation Inc. 5.75% C Debentures",
+    "added_at": "2026-12-30T14:03:50.641273+00:00",
+    "expires": "2027-06-28T14:03:50.641281+00:00",
+    "hard_block": true
   }
 }
