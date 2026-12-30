@@ -1261,5 +1261,83 @@
     "expires": "2027-01-05T22:03:39.764450+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "XSPRAY": {
+    "ticker": "XSPRAY",
+    "score_delta": 0.15,
+    "catalyst": "fda_approval",
+    "sentiment": "bullish",
+    "tradeable_score": 0.75,
+    "action_window": "next_day",
+    "headline": "Xspray Pharma Resubmits NDA for Nilopki to FDA",
+    "added_at": "2026-12-30T08:06:30.927250+00:00",
+    "expires": "2027-01-29T08:06:30.927258+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "STRO": {
+    "ticker": "STRO",
+    "score_delta": 0.046,
+    "catalyst": "product_launch",
+    "sentiment": "bullish",
+    "tradeable_score": 0.65,
+    "action_window": "this_week",
+    "headline": "StrongPoint to Roll Out Retail Display Technology Across Sprinter Stores",
+    "added_at": "2026-12-30T08:06:30.928945+00:00",
+    "expires": "2027-01-06T08:06:30.928952+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "EXJ0": {
+    "ticker": "EXJ0",
+    "score_delta": 0.2,
+    "catalyst": "ma_target",
+    "sentiment": "bullish",
+    "tradeable_score": 0.85,
+    "action_window": "next_day",
+    "headline": "Readcrest Capital AG Acquires Shares in RC Industrie Immobilien SE",
+    "added_at": "2026-12-30T08:06:30.930311+00:00",
+    "expires": "2027-01-29T08:06:30.930317+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "BEZ": {
+    "ticker": "BEZ",
+    "score_delta": 0.2,
+    "catalyst": "ma_target",
+    "sentiment": "bullish",
+    "tradeable_score": 0.9,
+    "action_window": "next_day",
+    "headline": "Sazerac Germany Increases Stake in Berentzen-Gruppe to 88%",
+    "added_at": "2026-12-30T08:06:30.931674+00:00",
+    "expires": "2027-01-29T08:06:30.931680+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "TCM": {
+    "ticker": "TCM",
+    "score_delta": 0.05,
+    "catalyst": "ma_acquirer",
+    "sentiment": "bullish",
+    "tradeable_score": 0.8,
+    "action_window": "next_day",
+    "headline": "TCM Group A/S Announces Acquisition of Svane Store Assets",
+    "added_at": "2026-12-30T08:06:30.932994+00:00",
+    "expires": "2027-01-13T08:06:30.933000+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "IRC": {
+    "ticker": "IRC",
+    "score_delta": -0.1,
+    "catalyst": "lawsuit",
+    "sentiment": "bearish",
+    "tradeable_score": 0.85,
+    "action_window": "next_day",
+    "headline": "IRCE S.p.A. Fined by Italian Antitrust Regulator for Price-Fixing",
+    "added_at": "2026-12-30T08:06:30.934347+00:00",
+    "expires": "2027-01-13T08:06:30.934353+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
