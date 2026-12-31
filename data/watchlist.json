@@ -503,6 +503,18 @@
       "url": "https://www.businesswire.com/newsroom",
       "source": "alpaca",
       "added_at": "2026-12-31T10:33:11.973378+00:00"
+    },
+    {
+      "ticker": "INTR",
+      "tradeable_score": 0.5,
+      "sentiment": "bearish",
+      "category": "other",
+      "rationale": "A significant sale of common stock by a company director can signal a lack of confidence or a need for personal liquidity, potentially pressuring the stock price.",
+      "action_window": "next_day",
+      "headline": "Inter & Co Director Sells $5.41 Million in Common Stock",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/inter-co-insider-verkauft-laut-aktueller-sec-meldung-aktien-im-wert-von-5-411-299-usd-ce7959d8d080f02d",
+      "source": "alpaca",
+      "added_at": "2026-12-31T12:05:21.730778+00:00"
     }
   ]
 }
