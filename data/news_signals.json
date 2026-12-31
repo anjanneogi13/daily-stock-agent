@@ -1540,5 +1540,18 @@
     "added_at": "2026-12-31T17:03:35.782074+00:00",
     "expires": "2027-06-29T17:03:35.782083+00:00",
     "hard_block": true
+  },
+  "SAN": {
+    "ticker": "SAN",
+    "score_delta": 0.015,
+    "catalyst": "ma_acquirer",
+    "sentiment": "neutral",
+    "tradeable_score": 0.2,
+    "action_window": "ignore",
+    "headline": "Banco Santander, S.A. Confirms Hybrid Instrument Redemption Following Mobico Acquisition",
+    "added_at": "2026-12-31T18:05:02.791251+00:00",
+    "expires": "2027-01-14T18:05:02.791257+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
