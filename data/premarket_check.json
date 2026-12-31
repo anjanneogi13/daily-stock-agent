@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "market": {
     "spy_change_pct": 0.0,
-    "qqq_change_pct": -0.58,
-    "soxx_change_pct": -1.85,
-    "vix": 15.56,
+    "qqq_change_pct": -0.75,
+    "soxx_change_pct": -1.54,
+    "vix": 18.05,
     "warnings": [],
     "global_action": "normal"
   },
@@ -13,39 +13,31 @@
       "ticker": "RYAAY",
       "tag": "\u2705 SAFE",
       "reason": "normal entry",
-      "current_price": 58.28,
-      "gap_pct": -0.0,
-      "actionable": true
-    },
-    {
-      "ticker": "GD",
-      "tag": "\u2705 SAFE",
-      "reason": "normal entry",
-      "current_price": 380.47,
+      "current_price": 58.56,
       "gap_pct": 0.0,
       "actionable": true
     },
     {
-      "ticker": "O",
+      "ticker": "TM",
       "tag": "\u2705 SAFE",
       "reason": "normal entry",
-      "current_price": 59.71,
+      "current_price": 222.43,
       "gap_pct": -0.0,
       "actionable": true
     },
     {
-      "ticker": "ICE",
+      "ticker": "ASML",
       "tag": "\u2705 SAFE",
       "reason": "normal entry",
-      "current_price": 182.3,
+      "current_price": 1367.67,
       "gap_pct": 0.0,
       "actionable": true
     },
     {
-      "ticker": "BRK-B",
+      "ticker": "ESS",
       "tag": "\u2705 SAFE",
       "reason": "normal entry",
-      "current_price": 590.88,
+      "current_price": 275.63,
       "gap_pct": 0.0,
       "actionable": true
     }
