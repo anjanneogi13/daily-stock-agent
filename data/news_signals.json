@@ -1405,5 +1405,18 @@
     "expires": "2027-01-13T20:33:00.762117+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "700": {
+    "ticker": "700",
+    "score_delta": 0.029,
+    "catalyst": "product_launch",
+    "sentiment": "bullish",
+    "tradeable_score": 0.4,
+    "action_window": "this_week",
+    "headline": "Tencent Cloud Previews Cube Sandbox 1.0 for AI Agents",
+    "added_at": "2026-12-31T08:33:14.597535+00:00",
+    "expires": "2027-01-07T08:33:14.597542+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
