@@ -1,78 +1,6 @@
 {
   "items": [
     {
-      "ticker": "SOFF",
-      "tradeable_score": 0.7,
-      "sentiment": "bearish",
-      "category": "other",
-      "rationale": "The liquidation of a subsidiary indicates significant financial distress for the parent company, Solstad Offshore, likely negatively impacting its stock.",
-      "action_window": "this_week",
-      "headline": "Liquidation Process Initiated for Solstad Offshore Subsidiary Farstad Shipping",
-      "url": "https://www.manifoldtimes.com/news/singapore-farstad-shipping-pte-ltd-selects-liquidators-for-voluntary-winding-up/",
-      "source": "alpaca",
-      "added_at": "2026-12-28T08:06:01.042683+00:00"
-    },
-    {
-      "ticker": "PRIC.B",
-      "tradeable_score": 0.7,
-      "sentiment": "bullish",
-      "category": "other",
-      "rationale": "This news represents a significant contract win for Pricer, indicating substantial revenue growth potential from a large European retailer.",
-      "action_window": "this_week",
-      "headline": "Pricer to Digitalize Medi-Market's Stores in Europe",
-      "url": "https://www.marketscreener.com/news/pricer-to-digitalize-medi-market-s-stores-in-europe-ce7959dbdf88f121",
-      "source": "alpaca",
-      "added_at": "2026-12-28T08:06:01.042692+00:00"
-    },
-    {
-      "ticker": "WQEY",
-      "tradeable_score": 0.65,
-      "sentiment": "bullish",
-      "category": "other",
-      "rationale": "A significant capital allocation plan focused on expansion and advanced technology initiatives suggests positive future growth prospects for the company.",
-      "action_window": "next_day",
-      "headline": "SEALSQ Announces $150 Million Strategic Capital Allocation Plan",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/sealsq-to-allocate-$150-mln-toward-two-strategic-initiatives-1036853736",
-      "source": "alpaca",
-      "added_at": "2026-12-28T08:06:01.042697+00:00"
-    },
-    {
-      "ticker": "GABR",
-      "tradeable_score": 0.6,
-      "sentiment": "bullish",
-      "category": "other",
-      "rationale": "Share buybacks signal management's confidence in the company's valuation and can reduce outstanding shares, potentially boosting EPS.",
-      "action_window": "next_day",
-      "headline": "Gabriel Holding A/S Share Buyback Transaction Report",
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427586/0/en/share-buy-back-programme-transactions-week-52.html",
-      "source": "alpaca",
-      "added_at": "2026-12-28T08:06:01.042701+00:00"
-    },
-    {
-      "ticker": "LAES",
-      "tradeable_score": 0.6,
-      "sentiment": "bullish",
-      "category": "other",
-      "rationale": "The announcement of significant capital allocation towards U.S. operations and quantum technology initiatives for 2027 suggests a positive outlook and potential for future growth.",
-      "action_window": "this_week",
-      "headline": "SEALSQ Announces $150 Million Strategic Capital Allocation for 2027",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/sealsq-to-allocate-$150-mln-toward-two-strategic-initiatives-1036853736",
-      "source": "alpaca",
-      "added_at": "2026-12-28T08:06:01.042704+00:00"
-    },
-    {
-      "ticker": "POS",
-      "tradeable_score": 0.55,
-      "sentiment": "bullish",
-      "category": "other",
-      "rationale": "The CEO's discussion of current projects and reaffirmation of medium-term margin targets suggests positive operational performance and future outlook for PORR AG.",
-      "action_window": "next_day",
-      "headline": "PORR AG CEO Discusses Construction Market Outlook and Strategic Goals",
-      "url": "https://www.finanzen.at/nachrichten/aktien/porr-aktie-ki-einsatz-ruestungsbau-und-schwacher-wohnbau-pragen-geschaft-1036853619",
-      "source": "alpaca",
-      "added_at": "2026-12-28T08:06:01.042708+00:00"
-    },
-    {
       "ticker": "TWEKA",
       "tradeable_score": 0.8,
       "sentiment": "neutral",
@@ -623,6 +551,42 @@
       "url": "https://www.allpennystocks.com/newswires/9623527/can-nexa-maintain-its-zinc-production-momentum-in-upcoming-quarters",
       "source": "alpaca",
       "added_at": "2026-12-30T20:33:00.764701+00:00"
+    },
+    {
+      "ticker": "ORTIN",
+      "tradeable_score": 0.9,
+      "sentiment": "bearish",
+      "category": "lawsuit",
+      "rationale": "A bankruptcy hearing summons indicates a severe financial distress for the company, likely leading to a significant decline in its stock value.",
+      "action_window": "next_day",
+      "headline": "Ortelius International AB Summoned to Bankruptcy Hearing",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70482408-ortelius-international-ab-ortelius-has-been-summoned-to-a-hearing-on-a-bankruptcy-petition-399.htm",
+      "source": "alpaca",
+      "added_at": "2026-12-31T08:06:08.244382+00:00"
+    },
+    {
+      "ticker": "EXPRS2",
+      "tradeable_score": 0.55,
+      "sentiment": "neutral",
+      "category": "other",
+      "rationale": "The termination of key executives for cost-saving measures can be viewed as a mixed signal, potentially positive for long-term financial health but negative for immediate operational momentum.",
+      "action_window": "next_day",
+      "headline": "ExpreS2ion Biotech Announces Termination of CFO and CSO in Cost-Savings Initiative",
+      "url": "https://www.marketscreener.com/news/expres2ion-biotech-to-terminate-chief-financial-scientific-officers-in-cost-savings-push-ce7959d8df8cf42c",
+      "source": "alpaca",
+      "added_at": "2026-12-31T08:06:08.244403+00:00"
+    },
+    {
+      "ticker": "RN",
+      "tradeable_score": 0.7,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "The announcement of a new financial plan, a significant non-repayable contribution, and project restructuring suggests improved financial health and strategic direction for Risanamento S.p.A.",
+      "action_window": "next_day",
+      "headline": "Risanamento S.p.A. Announces New 2026-2029 Financial Plan and Milano Santa Giulia Project Restructuring",
+      "url": "https://www.milanofinanza.it/news/milano-santa-giulia-coima-entra-nel-progetto-di-rigenerazione-urbana-al-posto-di-lendlease-202612301909509771",
+      "source": "alpaca",
+      "added_at": "2026-12-31T08:06:08.244410+00:00"
     }
   ]
 }
