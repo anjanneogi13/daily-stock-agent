@@ -1418,5 +1418,18 @@
     "expires": "2027-01-07T08:33:14.597542+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "FLK": {
+    "ticker": "FLK",
+    "score_delta": 0.2,
+    "catalyst": "ma_target",
+    "sentiment": "bullish",
+    "tradeable_score": 0.9,
+    "action_window": "next_day",
+    "headline": "Fletcher King PLC Shareholders Approve Acquisition, Name Change to Arrowsmith PLC and Director Appointment",
+    "added_at": "2026-12-31T09:05:10.360888+00:00",
+    "expires": "2027-01-30T09:05:10.360894+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
