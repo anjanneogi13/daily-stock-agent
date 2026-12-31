@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "ticker": "PDD",
-      "tradeable_score": 0.5,
-      "sentiment": "bearish",
-      "category": "other",
-      "rationale": "An insider filing a Form 144 indicates a planned sale of company stock, which can be perceived as a bearish signal.",
-      "action_window": "next_day",
-      "headline": "PDD Holdings Inc. Insider Files Form 144",
-      "url": "https://www.streetinsider.com/SEC+Filings?before_id=27515503",
-      "source": "alpaca",
-      "added_at": "2026-12-28T17:32:50.497568+00:00"
-    },
-    {
       "ticker": "GD",
       "tradeable_score": 0.8,
       "sentiment": "bullish",
