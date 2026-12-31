@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "ticker": "ENLT",
-      "tradeable_score": 0.7,
-      "sentiment": "bearish",
-      "category": "other",
-      "rationale": "Insider selling can signal a lack of confidence in future stock performance and may precede price declines.",
-      "action_window": "next_day",
-      "headline": "Enlight Renewable Energy Insiders Report Multiple Share Sales",
-      "url": "https://ch.marketscreener.com/boerse-nachrichten/enlight-renewable-energy-insider-veraeusserte-laut-aktueller-sec-meldung-aktien-im-wert-von-2-829-746-ce7959dbd18bf225",
-      "source": "alpaca",
-      "added_at": "2026-12-28T16:04:40.551572+00:00"
-    },
-    {
       "ticker": "PDD",
       "tradeable_score": 0.5,
       "sentiment": "bearish",
