@@ -551,6 +551,30 @@
       "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-fifth-third-bancorp-to-57-from-63-ce7959d9db89ff2c",
       "source": "alpaca",
       "added_at": "2026-12-31T12:35:20.327158+00:00"
+    },
+    {
+      "ticker": "HER",
+      "tradeable_score": 0.8,
+      "sentiment": "bullish",
+      "category": "ma_acquirer",
+      "rationale": "Hera's acquisition of Gruppo Sostelia for \u20ac138 million is a significant expansion for its water treatment capabilities, likely to be viewed positively by investors.",
+      "action_window": "next_day",
+      "headline": "Hera Acquires Gruppo Sostelia for \u20ac138 Million",
+      "url": "https://www.milanofinanza.it/news/m-a-da-recordati-a-iveco-operazioni-per-74-miliardi-in-italia-nel-2026-i-big-deal-pesano-il-70-202612301605461658",
+      "source": "alpaca",
+      "added_at": "2026-12-31T13:03:38.521794+00:00"
+    },
+    {
+      "ticker": "EBRO",
+      "tradeable_score": 0.75,
+      "sentiment": "bullish",
+      "category": "ma_acquirer",
+      "rationale": "Ebro Foods' full acquisition of Bertagni 1882 signals strategic expansion and potential for increased market share and synergies, which is generally positive for the acquirer.",
+      "action_window": "next_day",
+      "headline": "Ebro Foods Acquires Remaining 30% Stake in Bertagni 1882",
+      "url": "https://www.milanofinanza.it/news/m-a-da-recordati-a-iveco-operazioni-per-74-miliardi-in-italia-nel-2026-i-big-deal-pesano-il-70-202612301605461658",
+      "source": "alpaca",
+      "added_at": "2026-12-31T13:03:38.521802+00:00"
     }
   ]
 }

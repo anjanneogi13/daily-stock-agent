@@ -1483,5 +1483,31 @@
     "expires": "2027-01-05T12:35:20.325385+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "HER": {
+    "ticker": "HER",
+    "score_delta": 0.05,
+    "catalyst": "ma_acquirer",
+    "sentiment": "bullish",
+    "tradeable_score": 0.8,
+    "action_window": "next_day",
+    "headline": "Hera Acquires Gruppo Sostelia for \u20ac138 Million",
+    "added_at": "2026-12-31T13:03:38.519109+00:00",
+    "expires": "2027-01-14T13:03:38.519115+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "EBRO": {
+    "ticker": "EBRO",
+    "score_delta": 0.05,
+    "catalyst": "ma_acquirer",
+    "sentiment": "bullish",
+    "tradeable_score": 0.75,
+    "action_window": "next_day",
+    "headline": "Ebro Foods Acquires Remaining 30% Stake in Bertagni 1882",
+    "added_at": "2026-12-31T13:03:38.520426+00:00",
+    "expires": "2027-01-14T13:03:38.520430+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
