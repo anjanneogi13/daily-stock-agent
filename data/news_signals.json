@@ -1522,5 +1522,18 @@
     "expires": "2027-01-07T13:33:00.270731+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "TALK": {
+    "ticker": "TALK",
+    "score_delta": 0.029,
+    "catalyst": "product_launch",
+    "sentiment": "bullish",
+    "tradeable_score": 0.4,
+    "action_window": "this_week",
+    "headline": "Talkspace Launches \"Bridge the Gap\" Integrated Marketing Campaign",
+    "added_at": "2026-12-31T14:03:41.324893+00:00",
+    "expires": "2027-01-07T14:03:41.324900+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
