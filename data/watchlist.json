@@ -1,42 +1,6 @@
 {
   "items": [
     {
-      "ticker": "MRX",
-      "tradeable_score": 0.85,
-      "sentiment": "bullish",
-      "category": "ma_acquirer",
-      "rationale": "Marex's acquisition of Laser Digital is a strategic move to enhance its prime services and expand into the institutional digital asset space, which is likely to be viewed positively by investors.",
-      "action_window": "this_week",
-      "headline": "Marex Agrees to Acquire Institutional Digital Asset Platform Laser Digital",
-      "url": "https://markets.financialcontent.com/stocks/news",
-      "source": "alpaca",
-      "added_at": "2026-12-28T09:35:03.015847+00:00"
-    },
-    {
-      "ticker": "HSBC",
-      "tradeable_score": 0.6,
-      "sentiment": "bullish",
-      "category": "other",
-      "rationale": "Share repurchases signal management's confidence in the company's valuation and can reduce outstanding shares, potentially boosting EPS.",
-      "action_window": "next_day",
-      "headline": "HSBC Holdings Repurchases Over 870,000 Shares",
-      "url": "https://www.finanznachrichten.de/nachrichten-index/europe-50.htm",
-      "source": "alpaca",
-      "added_at": "2026-12-28T09:35:03.015859+00:00"
-    },
-    {
-      "ticker": "TCOM",
-      "tradeable_score": 0.75,
-      "sentiment": "bearish",
-      "category": "lawsuit",
-      "rationale": "A class action lawsuit creates significant legal and reputational risk for Trip.com, potentially impacting investor confidence and stock price.",
-      "action_window": "next_day",
-      "headline": "Class Action Lawsuit Filed Against Trip.com Group Limited",
-      "url": "https://www.newsfilecorp.com/release/330349/Kaplan-Fox-Encourages-Trip.com-Group-Limited-TCOM-Investors-Seeking-Recovery-to-Contact-the-Firm-Before-January-25-2027",
-      "source": "alpaca",
-      "added_at": "2026-12-28T10:03:54.973524+00:00"
-    },
-    {
       "ticker": "ENLT",
       "tradeable_score": 0.7,
       "sentiment": "bearish",
