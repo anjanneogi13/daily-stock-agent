@@ -1,54 +1,6 @@
 {
   "items": [
     {
-      "ticker": "CDLR",
-      "tradeable_score": 0.75,
-      "sentiment": "bullish",
-      "category": "other",
-      "rationale": "Securing a new contract for foundation installation in offshore wind is a positive development that directly impacts Cadeler's revenue and growth prospects.",
-      "action_window": "next_day",
-      "headline": "Cadeler plc Secures New Offshore Wind Foundation Installation Contract in Europe",
-      "url": "https://ayondo.com/en/bwr/US12738K1097/cadeler/cadeler-secures-significant-foundation-transport-and-installation-contract-with-undisclosed-client-20261227170319r1",
-      "source": "alpaca",
-      "added_at": "2026-12-28T09:05:48.063249+00:00"
-    },
-    {
-      "ticker": "068270",
-      "tradeable_score": 0.85,
-      "sentiment": "bullish",
-      "category": "fda_approval",
-      "rationale": "Japanese approval for Truxima biosimilar opens a significant new market for Celltrion, driving potential revenue growth.",
-      "action_window": "next_day",
-      "headline": "Celltrion Secures Japanese Approval for Truxima Biosimilar",
-      "url": "https://www.marketscreener.com/news/celltrion-secures-japanese-approval-for-truxima-biosimilar-ce7959dbdf8ff024",
-      "source": "alpaca",
-      "added_at": "2026-12-28T09:05:48.063258+00:00"
-    },
-    {
-      "ticker": "SEI",
-      "tradeable_score": 0.75,
-      "sentiment": "bearish",
-      "category": "lawsuit",
-      "rationale": "A court-ordered suspension of exploration activities and an appeal directly impacts Sintana Energy's offshore exploration prospects, creating significant uncertainty and potential negative financial consequences.",
-      "action_window": "next_day",
-      "headline": "Sintana Energy Affiliate Named in Appeals Against Uruguay Offshore Exploration Suspension",
-      "url": "https://royaldutchshellplc.com/2026/12/27/shell-subsidiary-among-nine-private-companies-reportedly-appealing-uruguays-offshore-exploration-suspension-but-precautionary-order-remains-in-force/",
-      "source": "alpaca",
-      "added_at": "2026-12-28T09:05:48.063263+00:00"
-    },
-    {
-      "ticker": "NMR",
-      "tradeable_score": 0.8,
-      "sentiment": "neutral",
-      "category": "ma_acquirer",
-      "rationale": "Marex acquiring Nomura's digital asset platform is a significant M&A event for Nomura, potentially impacting its strategic focus and financial performance.",
-      "action_window": "next_day",
-      "headline": "Marex Agrees to Acquire Nomura Subsidiary Laser Digital",
-      "url": "https://www.manilatimes.net/tmt-newswire/globenewswire",
-      "source": "alpaca",
-      "added_at": "2026-12-28T09:05:48.063266+00:00"
-    },
-    {
       "ticker": "MRX",
       "tradeable_score": 0.85,
       "sentiment": "bullish",
@@ -563,6 +515,18 @@
       "url": "https://kalkine.co.uk/news/announcements/?page=2725",
       "source": "alpaca",
       "added_at": "2026-12-31T09:05:10.423916+00:00"
+    },
+    {
+      "ticker": "EDV",
+      "tradeable_score": 0.6,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "A major holding notification indicates significant buying activity from an institutional investor, suggesting increased confidence in the company's prospects.",
+      "action_window": "next_day",
+      "headline": "Endeavour Mining plc Receives Major Holding Notification",
+      "url": "https://www.manilatimes.net/globenewswire",
+      "source": "alpaca",
+      "added_at": "2026-12-31T09:32:42.354017+00:00"
     }
   ]
 }
