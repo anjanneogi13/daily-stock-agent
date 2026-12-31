@@ -551,6 +551,18 @@
       "url": "https://www.milanofinanza.it/news/m-a-da-recordati-a-iveco-operazioni-per-74-miliardi-in-italia-nel-2026-i-big-deal-pesano-il-70-202612301605461658",
       "source": "alpaca",
       "added_at": "2026-12-31T13:03:38.521802+00:00"
+    },
+    {
+      "ticker": "ARLP",
+      "tradeable_score": 0.6,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "A declared cash distribution is a positive signal for investors, indicating financial health and a commitment to shareholder returns, which can boost share price.",
+      "action_window": "next_day",
+      "headline": "Alliance Resource Partners, L.P. Announces Dividend Declaration",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494734-dividendenbekanntmachungen-31-12-2026-035.htm",
+      "source": "alpaca",
+      "added_at": "2026-12-31T19:03:31.006677+00:00"
     }
   ]
 }
