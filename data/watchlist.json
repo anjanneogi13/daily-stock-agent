@@ -515,6 +515,42 @@
       "url": "https://de.marketscreener.com/boerse-nachrichten/inter-co-insider-verkauft-laut-aktueller-sec-meldung-aktien-im-wert-von-5-411-299-usd-ce7959d8d080f02d",
       "source": "alpaca",
       "added_at": "2026-12-31T12:05:21.730778+00:00"
+    },
+    {
+      "ticker": "KEY",
+      "tradeable_score": 0.75,
+      "sentiment": "bearish",
+      "category": "downgrade",
+      "rationale": "A price target reduction from a major analyst firm like Citigroup suggests a negative outlook on the stock's future performance.",
+      "action_window": "next_day",
+      "headline": "Citigroup Adjusts Price Target on KeyCorp to $19 From $22",
+      "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-keycorp-to-19-from-22-ce7959d9db89f22c",
+      "source": "alpaca",
+      "added_at": "2026-12-31T12:35:20.327143+00:00"
+    },
+    {
+      "ticker": "CFR",
+      "tradeable_score": 0.7,
+      "sentiment": "bearish",
+      "category": "downgrade",
+      "rationale": "A significant price target reduction coupled with a 'Sell' rating from a major analyst firm indicates a negative outlook for Cullen/Frost Bankers.",
+      "action_window": "next_day",
+      "headline": "Citigroup Adjusts Price Target on Cullen/Frost Bankers to $120 From $145",
+      "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-cullen-frost-bankers-to-120-from-145-keeps-sell-rating-ce7959d9db8df025",
+      "source": "alpaca",
+      "added_at": "2026-12-31T12:35:20.327153+00:00"
+    },
+    {
+      "ticker": "FITB",
+      "tradeable_score": 0.75,
+      "sentiment": "bearish",
+      "category": "downgrade",
+      "rationale": "A price target reduction by a major analyst firm like Citigroup suggests a potentially negative outlook on Fifth Third Bancorp's future performance.",
+      "action_window": "next_day",
+      "headline": "Citigroup Adjusts Price Target on Fifth Third Bancorp to $57 From $63",
+      "url": "https://www.marketscreener.com/news/citigroup-adjusts-price-target-on-fifth-third-bancorp-to-57-from-63-ce7959d9db89ff2c",
+      "source": "alpaca",
+      "added_at": "2026-12-31T12:35:20.327158+00:00"
     }
   ]
 }

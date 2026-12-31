@@ -1444,5 +1444,44 @@
     "expires": "2027-01-14T10:33:11.970692+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "KEY": {
+    "ticker": "KEY",
+    "score_delta": -0.05,
+    "catalyst": "downgrade",
+    "sentiment": "bearish",
+    "tradeable_score": 0.75,
+    "action_window": "next_day",
+    "headline": "Citigroup Adjusts Price Target on KeyCorp to $19 From $22",
+    "added_at": "2026-12-31T12:35:20.322582+00:00",
+    "expires": "2027-01-05T12:35:20.322588+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "CFR": {
+    "ticker": "CFR",
+    "score_delta": -0.05,
+    "catalyst": "downgrade",
+    "sentiment": "bearish",
+    "tradeable_score": 0.7,
+    "action_window": "next_day",
+    "headline": "Citigroup Adjusts Price Target on Cullen/Frost Bankers to $120 From $145",
+    "added_at": "2026-12-31T12:35:20.324145+00:00",
+    "expires": "2027-01-05T12:35:20.324151+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "FITB": {
+    "ticker": "FITB",
+    "score_delta": -0.05,
+    "catalyst": "downgrade",
+    "sentiment": "bearish",
+    "tradeable_score": 0.75,
+    "action_window": "next_day",
+    "headline": "Citigroup Adjusts Price Target on Fifth Third Bancorp to $57 From $63",
+    "added_at": "2026-12-31T12:35:20.325380+00:00",
+    "expires": "2027-01-05T12:35:20.325385+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
