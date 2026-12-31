@@ -491,6 +491,18 @@
       "url": "https://www.manilatimes.net/globenewswire",
       "source": "alpaca",
       "added_at": "2026-12-31T09:32:42.354017+00:00"
+    },
+    {
+      "ticker": "BSBR",
+      "tradeable_score": 0.65,
+      "sentiment": "neutral",
+      "category": "ma_acquirer",
+      "rationale": "An adjustment to the exchange ratio in an M&A offer can impact the value for shareholders of the target company, warranting attention.",
+      "action_window": "next_day",
+      "headline": "Banco Santander Announces Adjustment to Exchange Ratio for Santander Brasil Offer",
+      "url": "https://www.businesswire.com/newsroom",
+      "source": "alpaca",
+      "added_at": "2026-12-31T10:33:11.973378+00:00"
     }
   ]
 }

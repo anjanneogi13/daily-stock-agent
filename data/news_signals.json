@@ -1431,5 +1431,18 @@
     "expires": "2027-01-30T09:05:10.360894+00:00",
     "hard_block": false,
     "negative_reaction": false
+  },
+  "BSBR": {
+    "ticker": "BSBR",
+    "score_delta": 0.046,
+    "catalyst": "ma_acquirer",
+    "sentiment": "neutral",
+    "tradeable_score": 0.65,
+    "action_window": "next_day",
+    "headline": "Banco Santander Announces Adjustment to Exchange Ratio for Santander Brasil Offer",
+    "added_at": "2026-12-31T10:33:11.970684+00:00",
+    "expires": "2027-01-14T10:33:11.970692+00:00",
+    "hard_block": false,
+    "negative_reaction": false
   }
 }
