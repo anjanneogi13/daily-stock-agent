@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "ticker": "XPEV",
-      "tradeable_score": 0.65,
-      "sentiment": "bullish",
-      "category": "other",
-      "rationale": "A strategic partnership to accelerate development in a key area like automotive technology is a positive signal for future growth and innovation.",
-      "action_window": "next_day",
-      "headline": "XPENG's XENITH Forms Strategic Partnership with SENIOR AUTO and JOYNEXT",
-      "url": "https://www.postregister.com/business/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the/article_eb054cec-1375-551a-ad94-4bf13dd4e0ed.html",
-      "source": "alpaca",
-      "added_at": "2026-12-29T10:03:50.007155+00:00"
-    },
-    {
       "ticker": "XEL",
       "tradeable_score": 0.6,
       "sentiment": "bullish",
