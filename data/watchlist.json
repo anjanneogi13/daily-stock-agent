@@ -600,6 +600,18 @@
       "url": "https://stockanalysis.com/private/sumup/",
       "source": "alpaca",
       "added_at": "2027-01-01T18:04:46.986713+00:00"
+    },
+    {
+      "ticker": "SCCO",
+      "tradeable_score": 0.8,
+      "sentiment": "bearish",
+      "category": "macro",
+      "rationale": "The imposition of tariffs on refined copper imports will increase costs for US consumers and manufacturers, potentially reducing demand and impacting profitability for domestic producers like SCCO, while also benefiting foreign producers not subject to the tariff.",
+      "action_window": "next_day",
+      "headline": "US Imposes 15% Tariff on Refined Copper Imports",
+      "url": "https://goachronicle.com/us-imposes-15-tariff-on-refined-copper-imports/",
+      "source": "alpaca",
+      "added_at": "2027-01-01T21:32:43.676305+00:00"
     }
   ]
 }
