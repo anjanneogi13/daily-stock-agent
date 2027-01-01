@@ -1,6 +1,6 @@
 {
   "artifact": "daily_picks_no_pick_report",
-  "artifact_bundle_name": "official-decision-artifacts-53137167791",
+  "artifact_bundle_name": "official-decision-artifacts-53138439866",
   "artifact_filename": "daily_picks_no_pick_report_2027-01-01.json",
   "artifact_id": "daily_picks_no_pick_report:2027-01-01:NO_PICK_MARKET_CLOSED",
   "artifact_path": "data/daily_picks_no_pick_report_2027-01-01.json",
@@ -8,21 +8,21 @@
     "guard_cause": "NO_PICK_MARKET_CLOSED",
     "guard_reason": "No official premarket pick was generated because the US market is closed for 2027-01-01 (holiday). Next trading day: 2027-01-04.",
     "guard_skip": true,
-    "workflow_run_id": "53137167791"
+    "workflow_run_id": "53138439866"
   },
-  "commit_sha": "8c1783b1976355281f01ac6ea01b347910447af2",
-  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/8c1783b1976355281f01ac6ea01b347910447af2",
+  "commit_sha": "497b0539a7f3f49042e0bb72d5db0d24c2725dac",
+  "commit_url": "https://github.com/anjanneogi13/daily-stock-agent/commit/497b0539a7f3f49042e0bb72d5db0d24c2725dac",
   "config_version": "sha256:42af212f30764fb01869759af731596a143c221352be23cdd228fb2a1823745d",
   "contract_version": "premarket_decision_contract_v1",
   "data_readiness_status": "not_ready_market_closed",
   "date": "2027-01-01",
   "decision": "official_no_pick",
-  "decision_id": "premarket_official_daily_pick:2027-01-01:NO_PICK:NO_PICK_MARKET_CLOSED:53137167791:8c1783b19763",
+  "decision_id": "premarket_official_daily_pick:2027-01-01:NO_PICK:NO_PICK_MARKET_CLOSED:53138439866:497b0539a7f3",
   "diagnostics": {
     "guard_cause": "NO_PICK_MARKET_CLOSED",
     "guard_reason": "No official premarket pick was generated because the US market is closed for 2027-01-01 (holiday). Next trading day: 2027-01-04.",
     "guard_skip": true,
-    "workflow_run_id": "53137167791"
+    "workflow_run_id": "53138439866"
   },
   "human_readable_summary": "No official premarket pick was generated because the US market is closed for 2027-01-01 (holiday). Next trading day: 2027-01-04.",
   "live_trading_enabled": false,
@@ -47,11 +47,11 @@
   "reason": "No official premarket pick was generated because the US market is closed for 2027-01-01 (holiday). Next trading day: 2027-01-04.",
   "scoring_version": "legacy_composite_v1",
   "secondary_causes": [],
-  "selection_time_et": "2027-01-01T07:18:01-05:00",
+  "selection_time_et": "2027-01-01T07:30:43-05:00",
   "strategy_lane": "premarket_official_daily_pick",
   "strategy_version": "premarket_official_v1",
-  "timestamp_utc": "2027-01-01T12:18:01Z",
+  "timestamp_utc": "2027-01-01T12:30:43Z",
   "watch_only_available": false,
-  "workflow_run_id": "53137167791",
-  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/53137167791"
+  "workflow_run_id": "53138439866",
+  "workflow_run_url": "https://github.com/anjanneogi13/daily-stock-agent/actions/runs/53138439866"
 }
