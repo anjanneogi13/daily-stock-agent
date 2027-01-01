@@ -600,6 +600,18 @@
       "url": "https://www.globenewswire.com/news-release/2027/01/01/3429009/0/en/why-most-green-hydrogen-projects-never-get-built-and-who-is-still-winning-in-2027.html",
       "source": "alpaca",
       "added_at": "2027-01-01T16:04:16.400230+00:00"
+    },
+    {
+      "ticker": "MANU",
+      "tradeable_score": 0.65,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "A club-record sponsorship deal provides a significant and positive revenue stream boost for Manchester United.",
+      "action_window": "next_day",
+      "headline": "Manchester United Agrees to Club-Record Sleeve Sponsorship Deal with SumUp",
+      "url": "https://stockanalysis.com/private/sumup/",
+      "source": "alpaca",
+      "added_at": "2027-01-01T18:04:46.986713+00:00"
     }
   ]
 }
