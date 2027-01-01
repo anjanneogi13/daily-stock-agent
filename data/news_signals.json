@@ -949,19 +949,6 @@
     "hard_block": false,
     "negative_reaction": false
   },
-  "HZY": {
-    "ticker": "HZY",
-    "score_delta": -0.1,
-    "catalyst": "earnings_miss",
-    "sentiment": "bearish",
-    "tradeable_score": 0.75,
-    "action_window": "next_day",
-    "headline": "Homizy S.p.A. Reports First Consolidated Financial Results",
-    "added_at": "2026-12-25T08:05:47.844779+00:00",
-    "expires": "2027-01-01T08:05:47.844787+00:00",
-    "hard_block": false,
-    "negative_reaction": false
-  },
   "IQ": {
     "ticker": "IQ",
     "score_delta": 0.021,
@@ -1551,6 +1538,71 @@
     "headline": "Banco Santander, S.A. Confirms Hybrid Instrument Redemption Following Mobico Acquisition",
     "added_at": "2026-12-31T18:05:02.791251+00:00",
     "expires": "2027-01-14T18:05:02.791257+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "HKD": {
+    "ticker": "HKD",
+    "score_delta": -0.1,
+    "catalyst": "earnings_miss",
+    "sentiment": "bearish",
+    "tradeable_score": 0.7,
+    "action_window": "next_day",
+    "headline": "AMTD Digital Inc. Announces Unaudited Financial Results for the Six Months Ended June 30, 2026",
+    "added_at": "2027-01-01T08:06:48.190256+00:00",
+    "expires": "2027-01-08T08:06:48.190265+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "SERI": {
+    "ticker": "SERI",
+    "score_delta": 0.171,
+    "catalyst": "ma_target",
+    "sentiment": "neutral",
+    "tradeable_score": 0.6,
+    "action_window": "next_day",
+    "headline": "Seri Industrial S.p.A. Reports Results of Shareholder Withdrawal Rights Following Merger Resolution",
+    "added_at": "2027-01-01T08:06:48.192034+00:00",
+    "expires": "2027-01-31T08:06:48.192052+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "LBIRD": {
+    "ticker": "LBIRD",
+    "score_delta": 0.2,
+    "catalyst": "ma_target",
+    "sentiment": "neutral",
+    "tradeable_score": 0.85,
+    "action_window": "next_day",
+    "headline": "Lumibird SA Completes Sale of Medical Division to IPG Photonics",
+    "added_at": "2027-01-01T08:06:48.193349+00:00",
+    "expires": "2027-01-31T08:06:48.193355+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "OCS": {
+    "ticker": "OCS",
+    "score_delta": -0.2,
+    "catalyst": "fda_rejection",
+    "sentiment": "bearish",
+    "tradeable_score": 0.9,
+    "action_window": "intraday",
+    "headline": "Oculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease",
+    "added_at": "2027-01-01T08:06:48.194658+00:00",
+    "expires": "2027-01-31T08:06:48.194664+00:00",
+    "hard_block": false,
+    "negative_reaction": false
+  },
+  "INCR": {
+    "ticker": "INCR",
+    "score_delta": 0.1,
+    "catalyst": "earnings_beat",
+    "sentiment": "bullish",
+    "tradeable_score": 0.75,
+    "action_window": "next_day",
+    "headline": "InterCure Ltd. Reports Financial Results for the First Half of 2026",
+    "added_at": "2027-01-01T08:06:48.195940+00:00",
+    "expires": "2027-01-08T08:06:48.195945+00:00",
     "hard_block": false,
     "negative_reaction": false
   }

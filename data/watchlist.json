@@ -302,15 +302,16 @@
     },
     {
       "ticker": "ASML",
-      "tradeable_score": 0.85,
+      "tradeable_score": 0.95,
       "sentiment": "bullish",
       "category": "ma_acquirer",
-      "rationale": "This is a significant capital expenditure by SK Hynix for critical manufacturing equipment, directly benefiting ASML's revenue and future order book.",
+      "rationale": "This news represents a significant, confirmed capital expenditure by a major player (SK hynix) on ASML's critical AI chip manufacturing equipment, indicating strong future demand and confidence in ASML's technology.",
       "action_window": "this_week",
-      "headline": "SK Hynix to Purchase DUV Lithography Equipment from ASML for 9.31 Trillion KRW",
-      "url": "https://www.marketscreener.com/news/sk-hynix-to-buy-asml-deep-ultraviolet-scanners-for-eur6-5-billion-ce7959d8df8ef520",
+      "headline": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence.",
+      "url": "https://www.barchart.com/story/news/9497970/sk-hynix-just-agreed-to-buy-7-billion-of-asml-equipment-to-boost-ai-chip-output-why-i-see-this-as-a-major-sign-of-confidence?.tsrc=rss",
       "source": "alpaca",
-      "added_at": "2026-12-30T10:04:15.827324+00:00"
+      "added_at": "2026-12-30T10:04:15.827324+00:00",
+      "updated_at": "2027-01-01T08:06:48.198977+00:00"
     },
     {
       "ticker": "TM",
@@ -551,6 +552,138 @@
       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494734-dividendenbekanntmachungen-31-12-2026-035.htm",
       "source": "alpaca",
       "added_at": "2026-12-31T19:03:31.006677+00:00"
+    },
+    {
+      "ticker": "HKD",
+      "tradeable_score": 0.7,
+      "sentiment": "bearish",
+      "category": "earnings_miss",
+      "rationale": "Despite a narrowed net loss, the decrease in revenue indicates a negative trend for AMTD Digital, suggesting a potential bearish reaction from the market.",
+      "action_window": "next_day",
+      "headline": "AMTD Digital Inc. Announces Unaudited Financial Results for the Six Months Ended June 30, 2026",
+      "url": "https://ayondo.com/en/market-news/newswire?isin=CA12570C1086",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198888+00:00"
+    },
+    {
+      "ticker": "SERI",
+      "tradeable_score": 0.6,
+      "sentiment": "neutral",
+      "category": "ma_target",
+      "rationale": "The exercise of withdrawal rights following a merger resolution indicates potential shareholder dissent or uncertainty, but the subsequent option offer to remaining shareholders introduces a neutralizing factor.",
+      "action_window": "next_day",
+      "headline": "Seri Industrial S.p.A. Reports Results of Shareholder Withdrawal Rights Following Merger Resolution",
+      "url": "https://www.milanofinanza.it/news/delisting-seri-industrial-recesso-da-47-milioni-perche-la-fusione-puo-essere-rimessa-in-discussione-202612311348041401",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198899+00:00"
+    },
+    {
+      "ticker": "ABLD",
+      "tradeable_score": 0.5,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "The private placement provides capital for growth and expansion, which is generally a positive signal for the company's future prospects.",
+      "action_window": "next_day",
+      "headline": "ABL Texcell Diagnostics S.A. Completes \u20ac2 Million Private Placement",
+      "url": "https://businessnewsthisweek.com/business/abl-texcell-finalizes-euro-2m-private-placement/",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198904+00:00"
+    },
+    {
+      "ticker": "LBIRD",
+      "tradeable_score": 0.85,
+      "sentiment": "neutral",
+      "category": "ma_target",
+      "rationale": "The sale of a division is a significant event for Lumibird SA, potentially impacting its future strategy and financial performance, making it a tradeable catalyst.",
+      "action_window": "next_day",
+      "headline": "Lumibird SA Completes Sale of Medical Division to IPG Photonics",
+      "url": "https://ayondo.com/en/market-news/newswire?isin=CA77929Q4051",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198908+00:00"
+    },
+    {
+      "ticker": "GDS",
+      "tradeable_score": 0.5,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "Share repurchases signal management's confidence in the company's valuation and can reduce outstanding shares, potentially boosting EPS.",
+      "action_window": "next_day",
+      "headline": "Ramsay G\u00e9n\u00e9rale de Sant\u00e9 SA Announces Share Repurchase Transactions",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428926/0/en/disclosure-of-transactions-in-own-shares.html",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198931+00:00"
+    },
+    {
+      "ticker": "OCS",
+      "tradeable_score": 0.9,
+      "sentiment": "bearish",
+      "category": "fda_rejection",
+      "rationale": "The trial failure for a key drug candidate in dry eye disease represents a significant negative catalyst for Oculis.",
+      "action_window": "intraday",
+      "headline": "Oculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198939+00:00"
+    },
+    {
+      "ticker": "AZ",
+      "tradeable_score": 0.5,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "Extending a share repurchase program signals management's confidence in the company's valuation and aims to reduce outstanding shares, which is generally positive for shareholders.",
+      "action_window": "next_day",
+      "headline": "A2Z Cust2Mate Solutions Corp. Extends Share Repurchase Program",
+      "url": "https://www.prnewswire.com/news-releases/a2z-extends-share-repurchase-program-302976977.html",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198952+00:00"
+    },
+    {
+      "ticker": "INCR",
+      "tradeable_score": 0.75,
+      "sentiment": "bullish",
+      "category": "earnings_beat",
+      "rationale": "The company's return to profitability and revenue growth in its H1 2026 results indicates a positive financial turnaround, suggesting strong operational performance.",
+      "action_window": "next_day",
+      "headline": "InterCure Ltd. Reports Financial Results for the First Half of 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428835/0/en/intercure-announces-first-half-of-2026-results-revenue-of-over-nis-137-million-and-adjusted-ebitda-of-nis-41-million.html",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198957+00:00"
+    },
+    {
+      "ticker": "EEZY",
+      "tradeable_score": 0.55,
+      "sentiment": "neutral",
+      "category": "other",
+      "rationale": "A VP leaving the company is a notable event that could impact strategy or operations, but without more context on the individual's importance or the reason for departure, the impact is uncertain.",
+      "action_window": "next_day",
+      "headline": "Eezy Plc Announces Management Team Change",
+      "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198961+00:00"
+    },
+    {
+      "ticker": "TRBG",
+      "tradeable_score": 0.55,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "Insider buying by an incoming CEO signals confidence in the company's future prospects.",
+      "action_window": "next_day",
+      "headline": "TurboGen Incoming CEO Arik Alcalay Purchases 25,817 Shares on Open Market",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428775/0/en/turbogen-s-incoming-ceo-arik-alcalay-purchases-25-817-shares-on-the-open-market.html",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198965+00:00"
+    },
+    {
+      "ticker": "ASPO",
+      "tradeable_score": 0.7,
+      "sentiment": "neutral",
+      "category": "other",
+      "rationale": "A demerger and rebranding event creates two distinct entities, potentially impacting investor perception and valuation for both the remaining and spun-off companies.",
+      "action_window": "next_day",
+      "headline": "Aspo Plc Completes Partial Demerger and Rebrands as Telko Group Plc",
+      "url": "https://www.globenewswire.com/en/news/industrials-utilities/industrials",
+      "source": "alpaca",
+      "added_at": "2027-01-01T08:06:48.198969+00:00"
     }
   ]
 }
