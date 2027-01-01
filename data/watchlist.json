@@ -612,6 +612,30 @@
       "url": "https://www.globenewswire.com/en/news/industrials-utilities/industrials",
       "source": "alpaca",
       "added_at": "2027-01-01T08:06:48.198969+00:00"
+    },
+    {
+      "ticker": "PDL",
+      "tradeable_score": 0.85,
+      "sentiment": "bearish",
+      "category": "other",
+      "rationale": "A subsidiary's default on a bond interest payment is a significant negative event indicating financial distress and increasing the risk of bankruptcy for the parent company.",
+      "action_window": "next_day",
+      "headline": "Petra Diamonds Subsidiary Defaults on December Bond Interest Payment",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/tochtergesellschaft-von-petra-diamonds-kann-dezember-zinsen-auf-anleihen-nicht-zahlen-ce7959d9dd81f626",
+      "source": "alpaca",
+      "added_at": "2027-01-01T09:05:20.792325+00:00"
+    },
+    {
+      "ticker": "KLDVK",
+      "tradeable_score": 0.7,
+      "sentiment": "bullish",
+      "category": "other",
+      "rationale": "A capital increase via private placement can be bullish as it provides funding for growth, but board changes introduce some uncertainty.",
+      "action_window": "next_day",
+      "headline": "Kaldv\u00edk AS Extraordinary General Meeting Approves Capital Increase and Board Changes",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428763/0/en/kaldvik-as-extraordinary-general-meeting-held.html",
+      "source": "alpaca",
+      "added_at": "2027-01-01T09:05:20.792338+00:00"
     }
   ]
 }
