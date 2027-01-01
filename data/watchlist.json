@@ -1,30 +1,6 @@
 {
   "items": [
     {
-      "ticker": "XEL",
-      "tradeable_score": 0.6,
-      "sentiment": "bullish",
-      "category": "other",
-      "rationale": "The acceptance of Xcel Energy's license renewal application for its Prairie Island plant provides long-term operational certainty and revenue stability, which is a positive development for the company.",
-      "action_window": "this_week",
-      "headline": "NRC Accepts Xcel Energy's Prairie Island License Renewal Application",
-      "url": "https://mlq.ai/news/nrc-dockets-xcels-bid-to-run-prairie-island-reactors-into-the-2050s/",
-      "source": "alpaca",
-      "added_at": "2026-12-29T11:33:04.655153+00:00"
-    },
-    {
-      "ticker": "AVGO",
-      "tradeable_score": 0.65,
-      "sentiment": "bullish",
-      "category": "product_launch",
-      "rationale": "This partnership signals Broadcom's commitment to advancing AI hardware capabilities through improved cooling technology, potentially boosting future product performance and market share.",
-      "action_window": "this_week",
-      "headline": "Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs",
-      "url": "https://www.marketscreener.com/news/broadcom-teams-up-with-frore-systems-to-cool-next-generation-ai-xpus-ce7959d8db8af024",
-      "source": "alpaca",
-      "added_at": "2026-12-29T11:33:04.655164+00:00"
-    },
-    {
       "ticker": "IONS",
       "tradeable_score": 0.7,
       "sentiment": "bearish",
